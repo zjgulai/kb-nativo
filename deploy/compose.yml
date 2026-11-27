@@ -36,3 +36,6 @@ services:
       # experience_drafter 产出（EXP_DIR=KB_ROOT/experience）跨重建持久化
       - /data/kb-nativo/experience:/app/docs/knowledge/nativo-agent-qa/experience
     command: ["python", "-m", "kb_bot.bot"]
+    # bot 无 HTTP 端口，镜像级 healthcheck 不适用；NONE 显式禁用避免误报 unhealthy
+    healthcheck:
+      test: ["NONE"]

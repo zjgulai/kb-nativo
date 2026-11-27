@@ -1,0 +1,271 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:src:n7",
+   "@type": "nao:SourceDoc",
+   "label": "N7 组织/岗位/管理层/生命周期层",
+   "props": {
+    "source": "internal-repo",
+    "desc": "四平面/管理层v2/五契约/Bundle/名册/部门映射/FACTS"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n8",
+   "@type": "nao:SourceDoc",
+   "label": "N8 场景/协同/自治/Playbook/实施门层",
+   "props": {
+    "source": "internal-repo",
+    "desc": "八阶段/Case绑定/Emergency Guard/自治异常/9+4价值流/20场景/9 Playbook/品牌方法论/实施门"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:concept:four-plane-org",
+   "@type": "nao:Concept",
+   "label": "四平面组织（5/35/5/5）",
+   "props": {
+    "desc": "经营管理5+业务运营35+独立控制5+平台5；责任性质视图非行政层级"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:management-layer",
+   "@type": "nao:Role",
+   "label": "管理层 v2（1CEO+2二级负责人）",
+   "props": {
+    "desc": "MGT-001天時CEO+MGT-002地利增长官38岗+MGT-003人和治理官12岗；决策权平面"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:management-domain-contract",
+   "@type": "nao:Contract",
+   "label": "MDC/GOC 管理域契约",
+   "props": {
+    "contract_kind": "management-domain/global-constraint",
+    "desc": "第六类契约；管理层权力只经版本化契约与配额生效"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-001",
+   "@type": "nao:Role",
+   "label": "AGT-001 衡远 经营目标与资源统筹",
+   "props": {
+    "desc": "FLOW-08/BVS-08 默认主人格；Business Contract 提案方之一"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-021",
+   "@type": "nao:Role",
+   "label": "AGT-021 北辰 Amazon业务经营",
+   "props": {
+    "desc": "FLOW-01 Amazon 实例默认主人格"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-023",
+   "@type": "nao:Role",
+   "label": "AGT-023 自航 独立站经营与转化",
+   "props": {
+    "desc": "Shopify 首个试点主人格；FLOW-01 DTC 实例"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-029",
+   "@type": "nao:Role",
+   "label": "AGT-029 立言 品牌战略与传播",
+   "props": {
+    "desc": "FLOW-09/BVS-09 主人格；品牌定义版本权威"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-047",
+   "@type": "nao:Role",
+   "label": "AGT-047 接桥 系统集成与业务工具",
+   "props": {
+    "desc": "FLOW-06/BVS-06 与 CVS-03 主人格"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-050",
+   "@type": "nao:Role",
+   "label": "AGT-050 门卫 信息安全与权限",
+   "props": {
+    "desc": "独立控制平面；Access Contract 提案；凭据不交模型"
+   },
+   "src": [
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-01",
+   "@type": "nao:ValueStream",
+   "label": "BVS-01 存量GMV增长",
+   "props": {
+    "desc": "FLOW-01；行动包+逐对象回执+增量归因"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-02",
+   "@type": "nao:ValueStream",
+   "label": "BVS-02 新品证据工厂",
+   "props": {
+    "desc": "FLOW-02；继续/转向/停止决定"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-03",
+   "@type": "nao:ValueStream",
+   "label": "BVS-03 供需履约控制塔",
+   "props": {
+    "desc": "FLOW-03；计划/单据/入仓/可售一致"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-04",
+   "@type": "nao:ValueStream",
+   "label": "BVS-04 市场准入发布器",
+   "props": {
+    "desc": "FLOW-04；准入范围内可售+上线回执"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-05",
+   "@type": "nao:ValueStream",
+   "label": "BVS-05 客户旅程修复台",
+   "props": {
+    "desc": "FLOW-05；问题解决+根因改进+复购验证"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-06",
+   "@type": "nao:ValueStream",
+   "label": "BVS-06 数据产品工作台",
+   "props": {
+    "desc": "FLOW-06；数据/工具/访问/SLO/使用效果验收"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-07",
+   "@type": "nao:ValueStream",
+   "label": "BVS-07 重大事件控制室",
+   "props": {
+    "desc": "FLOW-07；范围/保护/根因/CAPA/恢复闭合"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-08",
+   "@type": "nao:ValueStream",
+   "label": "BVS-08 经营复盘与能力组合台",
+   "props": {
+    "desc": "FLOW-08；版本化决定执行或冻结"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:bvs-09",
+   "@type": "nao:ValueStream",
+   "label": "BVS-09 品牌资产经营舱",
+   "props": {
+    "desc": "FLOW-09；D-078新增；品牌资产+GMV双层指标"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:valuestream:cvs-supply",
+   "@type": "nao:ValueStream",
+   "label": "CVS 能力供应流（4条）",
+   "props": {
+    "desc": "CVS-01岗位编译/CVS-02 Skill供应/CVS-03连接器工厂/CVS-04 Release控制塔"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-018",
+   "@type": "nao:Scenario",
+   "label": "SCN-018 店铺账号健康与渠道规则",
+   "props": {
+    "desc": "风险信号核实处置复盘；FLOW-07 紧急保护主要场景"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-011",
+   "@type": "nao:Scenario",
+   "label": "SCN-011 广告投放与预算调整",
+   "props": {
+    "desc": "投放动作对应可解释增量经营结果；兼容 FLOW-01/09"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:playbook:pb-009",
+   "@type": "nao:Playbook",
+   "label": "PB-009 品牌资产经营 Playbook",
+   "props": {
+    "desc": "FLOW-09 业务规则基线；双层KPI+异常回放清单"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  }
+ ]
+}

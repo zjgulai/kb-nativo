@@ -1,0 +1,72 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:methodology:brand-growth",
+   "@type": "nao:Methodology",
+   "label": "品牌增长方法论",
+   "props": {
+    "desc": "弱品牌强品牌蒸馏：以人为本+技术赋能/三赛场/赢法五认知/双层KPI；书中倍数仅方向判断"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:implementation-gates",
+   "@type": "nao:Methodology",
+   "label": "实施门禁体系",
+   "props": {
+    "desc": "SHOP-G0~7/ORG-G0~5/PILOT-G0~4/RP-G0~8 四套门；当前设计完成未实例化未授权"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:rp-m2-compiler",
+   "@type": "nao:Methodology",
+   "label": "RP-M2 preset compiler",
+   "props": {
+    "desc": "Magpie-Horch generate/verify-lossless；50 preset 重生成 L1-L12 5106 断言通过；非目标Host验证"
+   },
+   "src": [
+    "raw:n4-role-presets.md"
+   ]
+  },
+  {
+   "@id": "nao:concept:shopify-greenfield",
+   "@type": "nao:Concept",
+   "label": "Shopify 绿地试点",
+   "props": {
+    "desc": "空白新店无上线产品；治理底座方案→授权后G2~G5→30完整销售日→FLOW-01 Shadow(AGT-023,gross_sales)"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md",
+    "raw:n7-org-layer.md"
+   ]
+  },
+  {
+   "@id": "nao:metric:dual-kpi",
+   "@type": "nao:Metric",
+   "label": "品牌资产+GMV双层KPI",
+   "props": {
+    "desc": "品牌资产长周期归因+GMV护栏短周期核对；不以单次GMV/点击替代资产结论"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:benchmark:five-stage-eval",
+   "@type": "nao:Benchmark",
+   "label": "eval两级测试分工",
+   "props": {
+    "desc": "pnpm test验代码/eval验判断；150例数据集；机制可信≠产出可用"
+   },
+   "src": [
+    "raw:n5-agent-field.md",
+    "raw:n6-agent-playbook.md"
+   ]
+  }
+ ]
+}

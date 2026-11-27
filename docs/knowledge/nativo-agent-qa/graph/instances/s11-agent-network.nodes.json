@@ -1,0 +1,169 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:agentcomponent:case-control",
+   "@type": "nao:AgentComponent",
+   "label": "Case Control（模型外）",
+   "props": {
+    "desc": "信号建单/选Lead/固定Bundle/装配/阶段推进/异常账；AGT-002只提供制度能力不做LLM路由"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:agentcomponent:assurance-gate",
+   "@type": "nao:AgentComponent",
+   "label": "Assurance Gate",
+   "props": {
+    "desc": "STG-06确定性门禁；Evaluator Delegate只读不能扩权/批准资产动作"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:stageartifact:artifact-envelope",
+   "@type": "nao:StageArtifact",
+   "label": "ArtifactEnvelope",
+   "props": {
+    "desc": "Worker→Lead已验收阶段产物交接单元；含hash/scope/acceptance_status/expires_at"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:autonomy-exception-baseline",
+   "@type": "nao:Methodology",
+   "label": "自治异常基线（候选）",
+   "props": {
+    "desc": "无策略/工具拒绝/回执不明/数据冲突/复核否决/外部未响应六类处置；冻结限对象不整单重跑；待R04-Q3"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:deferred-hitl",
+   "@type": "nao:Methodology",
+   "label": "后置HITL",
+   "props": {
+    "desc": "初始运行不设真人负责人/HITL常规节点；实物资质经受控外部主体取回执"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-01",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-01 信号接收",
+   "props": {
+    "desc": "Signal Envelope；触发ID/来源/时间/去重键/数据分类"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-02",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-02 范围与建单",
+   "props": {
+    "desc": "Case Charter；唯一主流+主场景+去重键；Emergency Guard嵌入点"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-03",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-03 上下文装配",
+   "props": {
+    "desc": "Context Manifest；单主岗位+固定Bundle+Skill/Tool允许清单"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-04",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-04 证据与诊断",
+   "props": {
+    "desc": "Evidence Pack+Diagnosis Record；来源/版本/新鲜度/冲突/缺口"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-05",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-05 方案产物",
+   "props": {
+    "desc": "Decision Package；符合流程产物schema"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-06",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-06 Assurance门禁",
+   "props": {
+    "desc": "Assurance Decision；硬校验+独立复核"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-07",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-07 受控动作",
+   "props": {
+    "desc": "Action Intent→Policy Decision→Execution Attempt/NoActionRecord"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:workflowstage:stg-08",
+   "@type": "nao:WorkflowStage",
+   "label": "STG-08 回执核验与关闭",
+   "props": {
+    "desc": "Verified Receipt+Case Closure；异步学习提取"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:failuremode:receipt-unknown",
+   "@type": "nao:FailureMode",
+   "label": "回执不明重跑",
+   "props": {
+    "desc": "超时/中断后整单重跑导致重复动作；须先查外部状态按幂等键处置"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:no-implicit-peer-chat",
+   "@type": "nao:Rule",
+   "label": "禁岗位间隐式通信",
+   "props": {
+    "desc": "图谱无岗位到岗位运行通信边；交接只走已验收ArtifactEnvelope"
+   },
+   "src": [
+    "raw:n8-orchestration-playbook.md"
+   ]
+  }
+ ]
+}

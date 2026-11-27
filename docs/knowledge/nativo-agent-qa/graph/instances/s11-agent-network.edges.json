@@ -1,0 +1,364 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:agentcomponent:case-control",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:agentcomponent:assurance-gate",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:autonomy-exception-baseline",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:deferred-hitl",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:no-implicit-peer-chat",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:failuremode:receipt-unknown",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:stageartifact:artifact-envelope",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-01",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-02",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-03",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-04",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-05",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-06",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-07",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:workflowstage:stg-08",
+   "target": "nao:src:n8",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-01",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-02",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-03",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-04",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-05",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-06",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-07",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:workflowstage:stg-08",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:consumes",
+   "source": "nao:workflowstage:stg-06",
+   "target": "nao:stageartifact:artifact-envelope",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:produces",
+   "source": "nao:agent:case-agent",
+   "target": "nao:stageartifact:artifact-envelope",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:agent:case-agent",
+   "target": "nao:agentcomponent:case-control",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:agent:case-agent",
+   "target": "nao:agentcomponent:assurance-gate",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:agent:case-agent",
+   "target": "nao:agentcomponent:policy-gate",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:triggers",
+   "source": "nao:agentcomponent:policy-gate",
+   "target": "nao:agentcomponent:execution-broker",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:implements",
+   "source": "nao:agentcomponent:assurance-gate",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:implements",
+   "source": "nao:agentcomponent:case-control",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:triggers",
+   "source": "nao:agentcomponent:emergency-guard",
+   "target": "nao:workflowstage:stg-02",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:applies_when",
+   "source": "nao:methodology:autonomy-exception-baseline",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:recommends",
+   "source": "nao:methodology:deferred-hitl",
+   "target": "nao:methodology:autonomy-exception-baseline",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:fails_as",
+   "source": "nao:agentcomponent:execution-broker",
+   "target": "nao:failuremode:receipt-unknown",
+   "ref": "card:agent-network/autonomy-exceptions.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:applies_when",
+   "source": "nao:rule:no-implicit-peer-chat",
+   "target": "nao:agent:case-agent",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  }
+ ]
+}

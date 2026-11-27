@@ -33,9 +33,15 @@ source: human+ai
 - mas_router_method 一手仓库的实现细节（field 轨已蒸馏方法论，未蒸馏代码级细节）
 - AI组织变革 docs/ 中未列入 P0 语料的过程稿、评审记录、访谈原文
 
-## P1 计划扩展
+## P1 已扩展（2026-11-28）
 
-- 20 个候选场景逐个建卡（SCN-001~019+）
-- 50 岗位预设索引卡 + agent-network 集群拓扑卡
-- agent-field/playbook 全节点卡（P0-P8 逐节点）
+已覆盖新增：四平面组织与管理层 v2、五契约+Bundle 七状态、13 条价值流（9 BVS+4 CVS）、20 候选场景目录、Case Agent/Lead-Worker/ArtifactEnvelope、八阶段协议全阶段、自治异常基线+Policy Gate/Broker/Emergency Guard、品牌增长方法论、四套实施门与当前状态。
+
+仍未覆盖（P2+ 候选）：
+
+- 50 岗位逐个建卡（现有名册级覆盖，岗位级 Soul/Playbook 细节未逐卡）
+- 20 场景逐个规格卡（现有目录级覆盖）
+- agent-field F1-F6 / playbook P0-P8 逐节点卡（现有方法论全景级覆盖）
 - failure-atlas 六失败模式逐卡
+- VIS-G0~G6 视觉身份资产细节、BP 经济模型参数、Magpie-Horch RP-M3/M4 适配细节
+- SCN-001~020 单场景规格全文、角色卡 AGT-001~050 逐个全文

@@ -1,0 +1,134 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:brand-growth",
+   "target": "nao:src:n8",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:implementation-gates",
+   "target": "nao:src:n8",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:rp-m2-compiler",
+   "target": "nao:src:n4",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:concept:shopify-greenfield",
+   "target": "nao:src:n8",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:metric:dual-kpi",
+   "target": "nao:src:n8",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:benchmark:five-stage-eval",
+   "target": "nao:src:n5",
+   "ref": "card:methodology/native-agent-0to1-overview.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:brand-growth",
+   "target": "nao:playbook:pb-009",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:measures",
+   "source": "nao:methodology:brand-growth",
+   "target": "nao:metric:dual-kpi",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:affects",
+   "source": "nao:metric:dual-kpi",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:applies_when",
+   "source": "nao:methodology:brand-growth",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:valuestream:bvs-01",
+   "target": "nao:concept:shopify-greenfield",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:implements",
+   "source": "nao:methodology:rp-m2-compiler",
+   "target": "nao:contract:release-bundle",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:recommends",
+   "source": "nao:methodology:implementation-gates",
+   "target": "nao:methodology:eight-stage",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  }
+ ]
+}

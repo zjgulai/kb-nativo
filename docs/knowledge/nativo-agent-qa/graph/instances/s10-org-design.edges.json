@@ -1,0 +1,324 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:concept:four-plane-org",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:management-layer",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:management-domain-contract",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-001",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-021",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-023",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-029",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-047",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-050",
+   "target": "nao:src:n7",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:scenario:scn-018",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/scenario-catalog.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:scenario:scn-011",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/scenario-catalog.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:playbook:pb-009",
+   "target": "nao:src:n8",
+   "ref": "card:methodology/brand-growth.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-01",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-02",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-03",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-04",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-05",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-06",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-07",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-08",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:bvs-09",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:valuestream:cvs-supply",
+   "target": "nao:src:n8",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:role:management-layer",
+   "target": "nao:concept:four-plane-org",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:bound_by",
+   "source": "nao:role:management-layer",
+   "target": "nao:contract:management-domain-contract",
+   "ref": "card:org-design/four-plane-org.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-001",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-047",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/value-streams-13.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:scenario:scn-018",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/scenario-catalog.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:scenario:scn-011",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/scenario-catalog.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:scenario:scn-011",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/scenario-catalog.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  }
+ ]
+}

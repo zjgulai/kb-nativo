@@ -15,7 +15,9 @@ WORKDIR /app
 # 服务器在国内，pypi.org 不可达 → 默认清华镜像，可用 --build-arg 覆盖
 ARG PIP_INDEX_URL=https://pypi.tuna.tsinghua.edu.cn/simple
 COPY requirements.txt .
-RUN pip install --no-cache-dir -i "$PIP_INDEX_URL" -r requirements.txt
+COPY src/kb_bot/requirements.txt ./src/kb_bot/requirements.txt
+RUN pip install --no-cache-dir -i "$PIP_INDEX_URL" -r requirements.txt \
+    && pip install --no-cache-dir -i "$PIP_INDEX_URL" -r src/kb_bot/requirements.txt
 
 COPY src/ ./src/
 COPY docs/knowledge/nativo-agent-qa/ ./docs/knowledge/nativo-agent-qa/

@@ -1,0 +1,263 @@
+{
+  "edges": [
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:concept:ai-native-org",
+      "target": "nao:src:n1",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:role:50-digital-clones",
+      "target": "nao:src:n1",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:scenario:catalog-20",
+      "target": "nao:src:n3",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:valuestream:flow-07",
+      "target": "nao:src:n3",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:methodology:native-agent-dev",
+      "target": "nao:src:n5",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:methodology:anb",
+      "target": "nao:src:n5",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:methodology:capability-graph",
+      "target": "nao:src:n5",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:methodology:failure-atlas",
+      "target": "nao:src:n5",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:sourced_from",
+      "source": "nao:methodology:eval-spec",
+      "target": "nao:src:n6",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:bound_by",
+      "source": "nao:role:50-digital-clones",
+      "target": "nao:contract:soul-contract",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "每岗位独立 Soul Contract",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:bound_by",
+      "source": "nao:role:50-digital-clones",
+      "target": "nao:contract:release-bundle",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "五契约绑定为不可变发布束",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:depends_on",
+      "source": "nao:contract:release-bundle",
+      "target": "nao:contract:five-versioned",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "Bundle 由五份契约绑定而成",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:part_of",
+      "source": "nao:contract:soul-contract",
+      "target": "nao:role:50-digital-clones",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:handles",
+      "source": "nao:agent:case-agent",
+      "target": "nao:scenario:catalog-20",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:involves",
+      "source": "nao:agent:case-agent",
+      "target": "nao:role:lead-worker",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "Lead/Worker 受控组队",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:delegates_to",
+      "source": "nao:role:lead-worker",
+      "target": "nao:agent:case-agent",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "Case Control 编排 Lead→Worker",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:triggers",
+      "source": "nao:agentcomponent:emergency-guard",
+      "target": "nao:agentcomponent:policy-gate",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "FLOW-07: Guard→Gate→Broker→Outbox",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:triggers",
+      "source": "nao:agentcomponent:policy-gate",
+      "target": "nao:agentcomponent:execution-broker",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:part_of_value_stream",
+      "source": "nao:agentcomponent:emergency-guard",
+      "target": "nao:valuestream:flow-07",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:applies_when",
+      "source": "nao:methodology:eight-stage",
+      "target": "nao:valuestream:flow-07",
+      "ref": "card:org-design/ai-native-org-overview.md",
+      "note": "Emergency Guard 不得跳过八阶段（D-026）",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:recommends",
+      "source": "nao:methodology:native-agent-dev",
+      "target": "nao:methodology:eval-spec",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:depends_on",
+      "source": "nao:methodology:anb",
+      "target": "nao:methodology:native-agent-dev",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "note": "两流程共享运行时",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:validates",
+      "source": "nao:methodology:eval-spec",
+      "target": "nao:methodology:native-agent-dev",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:fails_as",
+      "source": "nao:methodology:native-agent-dev",
+      "target": "nao:failuremode:mechanism-not-output",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    },
+    {
+      "@type": "nao:cross_domain_ref",
+      "source": "nao:methodology:capability-graph",
+      "target": "nao:methodology:native-agent-dev",
+      "ref": "card:methodology/native-agent-0to1-overview.md",
+      "note": "编排实证属工程方法域",
+      "status": "stable",
+      "confidence": "high",
+      "freshness": "2026-11-28",
+      "last_verified": "2026-11-28"
+    }
+  ]
+}

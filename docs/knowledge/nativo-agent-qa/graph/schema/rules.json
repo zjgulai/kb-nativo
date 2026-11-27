@@ -1,0 +1,116 @@
+{
+  "schema_version": "0.1.0",
+  "domain": "native-agent-org",
+  "updated": "2026-11-28",
+  "note": "契约规则层 v0.1：铁律/门禁/权限。status: stable=已确认决策或多源一致；pending_business=等业务口径；pending_data=等数据回填。",
+  "rules": [
+    {
+      "id": "nao:rule:single-case-agent",
+      "type": "nao:IronRule",
+      "statement": "每张紧耦合场景工单只运行一个 Case Agent，绑定一个主岗位人格，不采用 LLM 多 Agent 路由或岗位 Agent 互聊",
+      "source": "D-020/D-053",
+      "applies_to": [
+        "nao:Case",
+        "nao:Agent"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:envelope-only",
+      "type": "nao:IronRule",
+      "statement": "Worker 只通过已验收 ArtifactEnvelope 交接；Lead 持有 Case 结果责任",
+      "source": "D-053",
+      "applies_to": [
+        "nao:StageArtifact",
+        "nao:Case"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:action-intent",
+      "type": "nao:PermissionRule",
+      "statement": "模型只提出 Action Intent，资产动作由模型外 Policy Gate 与 Execution Broker 控制；提示词约束不等于服务端权限",
+      "source": "D-020",
+      "applies_to": [
+        "nao:AgentComponent",
+        "nao:Action"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:single-value-stream",
+      "type": "nao:IronRule",
+      "statement": "每张 Case 只绑定一条主价值流和一个主场景；跨价值流信号拆 correlation_id、状态独立、只引用已验收 Stage Artifact",
+      "source": "D-025",
+      "applies_to": [
+        "nao:Case",
+        "nao:ValueStream"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:eight-stage-gate",
+      "type": "nao:IronRule",
+      "statement": "全部 8 条价值流与场景使用统一八阶段、产物驱动、门禁推进协同协议；Emergency Guard 不得跳过八阶段",
+      "source": "D-024/D-026",
+      "applies_to": [
+        "nao:WorkflowStage",
+        "nao:Case"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:five-contracts",
+      "type": "nao:IronRule",
+      "statement": "每个岗位以 Business/Skill/Runtime/Access/Assurance 五份版本化契约管理，绑定为不可变 Role Release Bundle，七状态生命周期，不允许 AI 自发布",
+      "source": "D-022/D-023",
+      "applies_to": [
+        "nao:Contract",
+        "nao:Role"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:eval-is-spec",
+      "type": "nao:IronRule",
+      "statement": "eval set is the spec：spec 无 eval case 即愿望；pnpm test 验代码、eval 验判断，两级测试缺一不可",
+      "source": "mas_router_method",
+      "applies_to": [
+        "nao:Methodology",
+        "nao:DiagnosisCheck"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:rule:mechanism-not-output",
+      "type": "nao:IronRule",
+      "statement": "机制可信≠产出可用：全绿测试/合规链路不等于产出可用，须以真实产出验收",
+      "source": "agent-field F3",
+      "applies_to": [
+        "nao:Methodology",
+        "nao:FailureMode"
+      ],
+      "status": "stable"
+    }
+  ],
+  "pending_data": [
+    {
+      "id": "nao:pd:scenario-final",
+      "what": "20 个候选场景的最终取舍与优先级",
+      "blocked_by": "业务确认",
+      "conflict_ref": null
+    },
+    {
+      "id": "nao:pd:value-stream-map",
+      "what": "8 条价值流与场景的最终映射明细",
+      "blocked_by": "业务确认",
+      "conflict_ref": null
+    },
+    {
+      "id": "nao:pd:role-roster",
+      "what": "50 岗位最终名单与职责边界",
+      "blocked_by": "业务确认",
+      "conflict_ref": null
+    }
+  ]
+}

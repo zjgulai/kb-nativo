@@ -1,0 +1,126 @@
+{
+  "schema_version": "0.1.0",
+  "domain": "native-agent-org",
+  "updated": "2026-11-28",
+  "note": "v0.1 初版：覆盖 AI Native 组织设计（岗位/场景/契约/价值流/Case/八阶段）与 Native Agent 工程方法（组件/流程/失败模式）两域。类名沿用 AD schema 结构，领域类型按本域重写；nao:term 为 SKOS-lite 术语虚拟类（terms.json 实例）。",
+  "classes": [
+    {
+      "id": "nao:Agent",
+      "label": "数字分身/Agent",
+      "description": "50 个可独立寻址的 AI 岗位分身；也泛指工程意义上的 Agent 实例"
+    },
+    {
+      "id": "nao:Role",
+      "label": "岗位角色",
+      "description": "AI 岗位人格：职责/Soul/权限边界；真人角色（HITL）也归此类"
+    },
+    {
+      "id": "nao:Scenario",
+      "label": "业务场景",
+      "description": "SCN-xxx 场景：触发/对象/输入输出/指标/验收"
+    },
+    {
+      "id": "nao:ValueStream",
+      "label": "价值流",
+      "description": "8 条经营价值流；每张 Case 只绑定一条主价值流"
+    },
+    {
+      "id": "nao:Contract",
+      "label": "契约",
+      "description": "Soul Contract / Role Playbook / Preset Blueprint / Role Release Bundle / 五份版本化契约（Business/Skill/Runtime/Access/Assurance）",
+      "properties": [
+        "contract_kind"
+      ]
+    },
+    {
+      "id": "nao:Case",
+      "label": "工单/Case",
+      "description": "一次场景执行实例：八阶段产物驱动、门禁推进、单一结果责任"
+    },
+    {
+      "id": "nao:StageArtifact",
+      "label": "阶段产物",
+      "description": "八阶段协同协议产物；Worker 只经已验收 ArtifactEnvelope 交接"
+    },
+    {
+      "id": "nao:WorkflowStage",
+      "label": "工作流阶段",
+      "description": "八阶段协同协议的阶段节点"
+    },
+    {
+      "id": "nao:AgentComponent",
+      "label": "Agent 组件",
+      "description": "Native Agent 内部件：loop/tools/harness/budget/eval/ports/schema 边界；以及模型外控制件 Policy Gate / Execution Broker / Emergency Guard"
+    },
+    {
+      "id": "nao:Methodology",
+      "label": "方法论/流程",
+      "description": "工程过程序与纪律：from-zero 决策杠杆序、P0-P8、六阶段门禁流、ANB、capability-graph 编排"
+    },
+    {
+      "id": "nao:Playbook",
+      "label": "Playbook/手册",
+      "description": "成体系操作手册：场景 playbook、工程 playbook"
+    },
+    {
+      "id": "nao:FailureMode",
+      "label": "失败模式",
+      "description": "failure-atlas 失败类型学：机制可信≠产出可用"
+    },
+    {
+      "id": "nao:Metric",
+      "label": "指标",
+      "description": "经营/工程指标：GMV、eval 分、预算、覆盖度、成本"
+    },
+    {
+      "id": "nao:Benchmark",
+      "label": "基准/阈值",
+      "description": "指标分档阈值与判据"
+    },
+    {
+      "id": "nao:Symptom",
+      "label": "异常症状/条件",
+      "description": "可判定异常状态"
+    },
+    {
+      "id": "nao:Action",
+      "label": "动作",
+      "description": "可执行处置"
+    },
+    {
+      "id": "nao:Rule",
+      "label": "规则/契约规则",
+      "description": "铁律、门禁、权限、契约规则"
+    },
+    {
+      "id": "nao:DiagnosisCheck",
+      "label": "检查/判定点",
+      "description": "eval 检查、门禁判定点、验收判据"
+    },
+    {
+      "id": "nao:HITLGate",
+      "label": "人工门",
+      "description": "HITL 确认点"
+    },
+    {
+      "id": "nao:KnowledgeAsset",
+      "label": "知识资产",
+      "description": "卡片/QA/术语条目"
+    },
+    {
+      "id": "nao:SourceDoc",
+      "label": "源文档",
+      "description": "溯源锚点（SOURCES.md 登记的源）"
+    },
+    {
+      "id": "nao:Concept",
+      "label": "概念",
+      "description": "一般概念节点"
+    },
+    {
+      "id": "nao:term",
+      "label": "术语",
+      "description": "SKOS-lite 术语（terms.json 实例，虚拟类）"
+    }
+  ]
+}

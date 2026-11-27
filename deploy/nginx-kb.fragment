@@ -1,0 +1,29 @@
+# kb-nativo workbench 挂载片段 —— 追加到 /etc/nginx/conf.d/agent.sagegogo.com.conf
+# 的 server { listen 443 ssl; ... } 块内（与 location / 并列，location / 仍走 127.0.0.1:8091 静态站）
+#
+# SPA 资源与 API 均为相对路径（已改），前缀剥离后 workbench 看到的仍是 /api/* 与 /*
+# 安装后: nginx -t && systemctl reload nginx
+# 回滚: 删除本 location 块后 reload
+
+location = /kb { return 301 /kb/; }
+
+location /kb/ {
+    proxy_pass http://127.0.0.1:8011/;   # /kb/api/x → /api/x；/kb/app.js → /app.js
+    proxy_http_version 1.1;
+    proxy_set_header Host $http_host;
+    proxy_set_header X-Real-IP $remote_addr;
+    proxy_set_header X-Forwarded-Proto https;
+    proxy_set_header X-Forwarded-Prefix /kb;
+    proxy_connect_timeout 5s;
+    proxy_read_timeout 60s;
+    proxy_send_timeout 60s;
+    proxy_next_upstream off;
+
+    # 摄入上传走更长超时
+    location ~ ^/kb/api/ingest {
+        client_max_body_size 55m;
+        proxy_pass http://127.0.0.1:8011/api/ingest;
+        proxy_read_timeout 300s;
+        proxy_send_timeout 300s;
+    }
+}

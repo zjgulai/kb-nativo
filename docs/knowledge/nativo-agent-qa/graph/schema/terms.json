@@ -1,0 +1,236 @@
+{
+  "schema_version": "0.1.0",
+  "domain": "native-agent-org",
+  "updated": "2026-11-28",
+  "note": "SKOS-lite 术语种子 v0.1（非全量）。字段：id/type/zh/en/alt_labels/definition/disambiguation/sources/status。同名异义必建 disambiguation。",
+  "terms": [
+    {
+      "id": "nao:term:digital-clone",
+      "type": "skos:Concept",
+      "zh": "数字分身",
+      "en": "Digital Clone / AI 岗位分身",
+      "alt_labels": [
+        "AI岗位",
+        "岗位分身",
+        "50 Agent"
+      ],
+      "definition": "可独立寻址的 AI 岗位人格实例，绑定独立 Soul Contract / Role Playbook / Preset Blueprint",
+      "sources": [
+        "AI组织变革 D-053"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:case-agent",
+      "type": "skos:Concept",
+      "zh": "Case Agent",
+      "en": "Case Agent",
+      "alt_labels": [
+        "工单 Agent"
+      ],
+      "definition": "每张紧耦合场景工单只运行一个 Case Agent，绑定一个主岗位人格，按需加载 Skills",
+      "disambiguation": "≠ 多 Agent 路由编排；D-020/D-053 明确不采用 LLM 多 Agent 互聊",
+      "sources": [
+        "AI组织变革 D-020/D-053"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:lead-worker",
+      "type": "skos:Concept",
+      "zh": "Lead/Worker 组队",
+      "en": "Lead/Worker Teaming",
+      "alt_labels": [
+        "受控组队"
+      ],
+      "definition": "模型外 Case Control 编排的 Lead/Worker 模式；Worker 只通过已验收 ArtifactEnvelope 交接，Lead 持有 Case 结果责任",
+      "sources": [
+        "AI组织变革 D-053"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:artifact-envelope",
+      "type": "skos:Concept",
+      "zh": "ArtifactEnvelope",
+      "en": "Artifact Envelope",
+      "alt_labels": [
+        "产物信封"
+      ],
+      "definition": "Worker→Lead 的已验收阶段产物交接单元；八阶段协议的核心数据结构",
+      "sources": [
+        "AI组织变革 八阶段协议"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:policy-gate",
+      "type": "skos:Concept",
+      "zh": "Policy Gate",
+      "en": "Policy Gate",
+      "alt_labels": [
+        "策略门"
+      ],
+      "definition": "模型外控制组件：模型只提出 Action Intent，资产动作由 Policy Gate 与 Execution Broker 执行",
+      "disambiguation": "≠ 提示词约束；是模型外的服务端控制",
+      "sources": [
+        "AI组织变革 D-020"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:execution-broker",
+      "type": "skos:Concept",
+      "zh": "Execution Broker",
+      "en": "Execution Broker",
+      "alt_labels": [],
+      "definition": "模型外执行代理：Policy Gate 批准后由 Broker 执行原子动作（如 Outbox 建单）",
+      "sources": [
+        "AI组织变革 D-020/D-026"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:emergency-guard",
+      "type": "skos:Concept",
+      "zh": "Emergency Guard",
+      "en": "Emergency Guard",
+      "alt_labels": [
+        "紧急护栏"
+      ],
+      "definition": "FLOW-07 专用：已发布确定性规则命中且 Case 绑定唯一时，经 Policy Gate 执行固定最小保护动作",
+      "sources": [
+        "AI组织变革 D-026"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:release-bundle",
+      "type": "skos:Concept",
+      "zh": "Role Release Bundle",
+      "en": "Role Release Bundle",
+      "alt_labels": [
+        "发布束"
+      ],
+      "definition": "五份版本化契约（Business/Skill/Runtime/Access/Assurance）绑定为不可变发布单元，七状态生命周期",
+      "sources": [
+        "AI组织变革 D-022/D-023"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:eight-stage",
+      "type": "skos:Concept",
+      "zh": "八阶段协同协议",
+      "en": "Eight-Stage Protocol",
+      "alt_labels": [
+        "八阶段"
+      ],
+      "definition": "全部 8 条价值流与场景统一的产物驱动、门禁推进协同协议",
+      "sources": [
+        "AI组织变革 D-024"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:value-stream",
+      "type": "skos:Concept",
+      "zh": "价值流",
+      "en": "Value Stream",
+      "alt_labels": [
+        "经营价值流"
+      ],
+      "definition": "8 条经营价值流；Case 只绑定一条主价值流，跨流信号拆 correlation_id 独立 Case",
+      "sources": [
+        "AI组织变革 D-025"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:p0-p8",
+      "type": "skos:Concept",
+      "zh": "P0–P8",
+      "en": "Playbook Nodes P0-P8",
+      "alt_labels": [
+        "P 节点"
+      ],
+      "definition": "agent-playbook 的八节点过程序列：从澄清到发布的阶段门禁",
+      "disambiguation": "≠ AI组织变革的阶段编号；属工程方法域",
+      "sources": [
+        "agent-playbook"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:eval-spec",
+      "type": "skos:Concept",
+      "zh": "eval set is the spec",
+      "en": "Eval Set Is The Spec",
+      "alt_labels": [
+        "评估集即规格"
+      ],
+      "definition": "没有 eval case 的 spec 是愿望；质量争论退化为意见。两级测试：pnpm test 验代码，eval 验判断",
+      "sources": [
+        "mas_router_method CLAUDE.md"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:anb",
+      "type": "skos:Concept",
+      "zh": "ANB",
+      "en": "Agent Native Builder",
+      "alt_labels": [
+        "ANB 流程"
+      ],
+      "definition": "面向非工程师产品构建者的六阶段流程（idea→runs→judgeable→shipable→observable→reusable）+ 五项检查",
+      "sources": [
+        "mas_router_method ANB-README"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:capability-graph",
+      "type": "skos:Concept",
+      "zh": "capability-graph",
+      "en": "Capability Graph",
+      "alt_labels": [
+        "能力图"
+      ],
+      "definition": "mas_router consult 包的编排实证：20 节点 / 15 路由 / grounded answer 契约 / 150 例评测",
+      "sources": [
+        "agent-field F4"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:failure-atlas",
+      "type": "skos:Concept",
+      "zh": "failure-atlas",
+      "en": "Failure Atlas",
+      "alt_labels": [
+        "失败图鉴"
+      ],
+      "definition": "六事故→六类失败模式：机制可信≠产出可用；ANB 七阶段/七检查",
+      "sources": [
+        "agent-field F3"
+      ],
+      "status": "stable"
+    },
+    {
+      "id": "nao:term:soul-contract",
+      "type": "skos:Concept",
+      "zh": "Soul Contract",
+      "en": "Soul Contract",
+      "alt_labels": [
+        "灵魂契约"
+      ],
+      "definition": "岗位人格的行为原则契约：判断标准与协作行为，可检验化",
+      "disambiguation": "人格≠权限；行为风格、业务职责、可执行权限分别定义",
+      "sources": [
+        "AI组织变革 D-053"
+      ],
+      "status": "stable"
+    }
+  ]
+}

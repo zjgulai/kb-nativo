@@ -1,0 +1,36 @@
+# KB-Nativo 生产编排（服务器 /opt/kb-nativo/compose.yml）
+# 镜像由 deploy.sh 在服务器侧 docker build 产出；bot 与 workbench 共用镜像不同 CMD。
+name: kb-nativo
+
+services:
+  workbench:
+    image: kb-nativo:${KB_TAG:-latest}
+    container_name: kb-nativo-workbench
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8011:8000"
+    volumes:
+      - /data/kb-nativo/staging:/data/staging
+    environment:
+      KB_ROOT: /app/docs/knowledge/nativo-agent-qa
+      STAGING_DIR: /data/staging
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys;sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/api/health',timeout=4).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3
+
+  bot:
+    image: kb-nativo:${KB_TAG:-latest}
+    container_name: kb-nativo-bot
+    restart: unless-stopped
+    # 飞书 WS 长连接纯出站，无端口、无公网入口
+    env_file:
+      - /data/kb-nativo/bot.env
+    environment:
+      KB_ROOT: /app/docs/knowledge/nativo-agent-qa
+    volumes:
+      # qa/fb JSONL 日志持久化（bot.py 写到 src/kb_bot/logs）
+      - /data/kb-nativo/logs:/app/src/kb_bot/logs
+    command: ["python", "-m", "kb_bot.bot"]

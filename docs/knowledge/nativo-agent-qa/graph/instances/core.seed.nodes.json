@@ -1,0 +1,291 @@
+{
+  "nodes": [
+    {
+      "@id": "nao:src:n1",
+      "@type": "nao:SourceDoc",
+      "label": "N1 AI组织变革项目决策与设计树",
+      "props": {
+        "source": "internal-repo",
+        "desc": "DECISIONS D-020~D-053 / DESIGN-TREE / STATUS"
+      },
+      "src": [
+        "raw:n1-project-decisions.md"
+      ]
+    },
+    {
+      "@id": "nao:src:n2",
+      "@type": "nao:SourceDoc",
+      "label": "N2 发现事实与上下文",
+      "props": {
+        "source": "internal-repo",
+        "desc": "FACTS/CONTEXT 企业事实与证据等级"
+      },
+      "src": [
+        "raw:n2-discovery-facts.md"
+      ]
+    },
+    {
+      "@id": "nao:src:n3",
+      "@type": "nao:SourceDoc",
+      "label": "N3 场景与价值流目录",
+      "props": {
+        "source": "internal-repo",
+        "desc": "CATALOG/FLOW-CATALOG/SCN-001~019+"
+      },
+      "src": [
+        "raw:n3-scenario-catalog.md"
+      ]
+    },
+    {
+      "@id": "nao:src:n4",
+      "@type": "nao:SourceDoc",
+      "label": "N4 岗位预设实现",
+      "props": {
+        "source": "internal-repo",
+        "desc": "ROLE-PRESET-IMPLEMENTATION-TODO + 资产索引"
+      },
+      "src": [
+        "raw:n4-role-presets.md"
+      ]
+    },
+    {
+      "@id": "nao:src:n5",
+      "@type": "nao:SourceDoc",
+      "label": "N5 Agent Field Guide F1-F6",
+      "props": {
+        "source": "public-site",
+        "desc": "agent.sagegogo.com/agent-field/ 蒸馏自 mas_router_method@962e064"
+      },
+      "src": [
+        "raw:n5-agent-field.md"
+      ]
+    },
+    {
+      "@id": "nao:src:n6",
+      "@type": "nao:SourceDoc",
+      "label": "N6 Agent Playbook P0-P8",
+      "props": {
+        "source": "public-site",
+        "desc": "agent.sagegogo.com/agent-playbook/"
+      },
+      "src": [
+        "raw:n6-agent-playbook.md"
+      ]
+    },
+    {
+      "@id": "nao:concept:ai-native-org",
+      "@type": "nao:Concept",
+      "label": "AI Native 组织变革方案",
+      "props": {
+        "desc": "以经营场景组织 50 个 AI 岗位分身；GMV 第一优先级；方案设计非生产承诺"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:role:50-digital-clones",
+      "@type": "nao:Role",
+      "label": "50 岗位分身网络",
+      "props": {
+        "desc": "逻辑 AI 岗位分身与责任契约；四平面：经营管理5+业务运营35+独立控制5+数据与Agent平台5",
+        "count": 50
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:agent:case-agent",
+      "@type": "nao:Agent",
+      "label": "Case Agent 机制",
+      "props": {
+        "desc": "每张紧耦合场景工单只运行一个 Case Agent，绑一个主岗位人格，按需加载 Skills；不采用多 Agent 路由互聊"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:role:lead-worker",
+      "@type": "nao:Role",
+      "label": "Lead/Worker 组队角色",
+      "props": {
+        "desc": "模型外 Case Control 编排；Worker 只经已验收 ArtifactEnvelope 交接，Lead 持 Case 结果责任"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:agentcomponent:policy-gate",
+      "@type": "nao:AgentComponent",
+      "label": "Policy Gate",
+      "props": {
+        "desc": "模型外控制：模型只提 Action Intent，资产动作由 Gate+Broker 执行"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:agentcomponent:execution-broker",
+      "@type": "nao:AgentComponent",
+      "label": "Execution Broker",
+      "props": {
+        "desc": "Gate 批准后的原子执行代理（如 Outbox 建单）"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:agentcomponent:emergency-guard",
+      "@type": "nao:AgentComponent",
+      "label": "Emergency Guard",
+      "props": {
+        "desc": "FLOW-07 专用：确定性规则命中+Case 绑定唯一时执行固定最小保护动作"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:contract:soul-contract",
+      "@type": "nao:Contract",
+      "label": "Soul Contract",
+      "props": {
+        "contract_kind": "soul",
+        "desc": "岗位人格行为原则契约；人格≠权限三分离"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:contract:five-versioned",
+      "@type": "nao:Contract",
+      "label": "五份版本化契约",
+      "props": {
+        "contract_kind": "business+skill+runtime+access+assurance",
+        "desc": "Business/Skill/Runtime/Access/Assurance"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:contract:release-bundle",
+      "@type": "nao:Contract",
+      "label": "Role Release Bundle",
+      "props": {
+        "contract_kind": "release",
+        "desc": "五契约绑定为不可变发布单元，七状态生命周期，不允许 AI 自发布"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:eight-stage",
+      "@type": "nao:Methodology",
+      "label": "八阶段协同协议",
+      "props": {
+        "desc": "8 价值流+场景统一：产物驱动、门禁推进"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:scenario:catalog-20",
+      "@type": "nao:Scenario",
+      "label": "场景目录（20 候选）",
+      "props": {
+        "desc": "SCN-001~019+ 候选场景；最终取舍待业务确认",
+        "status": "pending_business"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:valuestream:flow-07",
+      "@type": "nao:ValueStream",
+      "label": "FLOW-07 价值流",
+      "props": {
+        "desc": "Emergency Guard 绑定的价值流；8 条价值流之一",
+        "status": "partial"
+      },
+      "src": [
+        "card:org-design/ai-native-org-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:native-agent-dev",
+      "@type": "nao:Methodology",
+      "label": "native-agent-dev 工程师流",
+      "props": {
+        "desc": "clarify→spec→tickets→build→eval→release 六阶段门禁流"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:anb",
+      "@type": "nao:Methodology",
+      "label": "ANB 非工程师流",
+      "props": {
+        "desc": "idea→runs→judgeable→shipable→observable→reusable 六阶段+五检查；与工程师流共享运行时"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:eval-spec",
+      "@type": "nao:Methodology",
+      "label": "eval set is the spec",
+      "props": {
+        "desc": "无 eval case 的 spec 是愿望；两级测试：test 验代码/eval 验判断"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:failure-atlas",
+      "@type": "nao:Methodology",
+      "label": "failure-atlas 失败图鉴",
+      "props": {
+        "desc": "六事故→六类失败模式；机制可信≠产出可用"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:methodology:capability-graph",
+      "@type": "nao:Methodology",
+      "label": "capability-graph 编排实证",
+      "props": {
+        "desc": "20 节点/15 路由/grounded answer/150 例评测（文档曾写 17 路由，实测 15）"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    },
+    {
+      "@id": "nao:failuremode:mechanism-not-output",
+      "@type": "nao:FailureMode",
+      "label": "机制可信≠产出可用",
+      "props": {
+        "desc": "全绿测试/合规链路不等于产出可用；含恒假死代码型失败"
+      },
+      "src": [
+        "card:methodology/native-agent-0to1-overview.md"
+      ]
+    }
+  ]
+}

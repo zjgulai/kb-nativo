@@ -1,0 +1,507 @@
+{
+  "schema_version": "0.1.0",
+  "domain": "native-agent-org",
+  "updated": "2026-11-28",
+  "note": "v0.1：沿用 AD 关系结构。通用关系保留；广告域专属移除；新增 bound_by/part_of_value_stream/produces/consumes/handles/delegates_to/validates/fails_as。",
+  "relations": [
+    {
+      "id": "nao:checks",
+      "label": "检查",
+      "domain": [
+        "nao:DiagnosisCheck",
+        "nao:Scenario",
+        "nao:AgentComponent"
+      ],
+      "range": [
+        "nao:Metric",
+        "nao:Symptom",
+        "nao:AgentComponent",
+        "nao:Scenario"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:has_threshold",
+      "label": "阈值",
+      "domain": [
+        "nao:Metric",
+        "nao:Benchmark",
+        "nao:Rule"
+      ],
+      "range": [
+        "nao:Benchmark",
+        "nao:ValueStream",
+        "nao:Case"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:triggers",
+      "label": "触发",
+      "domain": [
+        "nao:Scenario",
+        "nao:Symptom",
+        "nao:Rule",
+        "nao:StageArtifact",
+        "nao:AgentComponent",
+        "nao:Case"
+      ],
+      "range": [
+        "nao:Case",
+        "nao:Scenario",
+        "nao:Action",
+        "nao:WorkflowStage",
+        "nao:AgentComponent",
+        "nao:HITLGate"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:applies_when",
+      "label": "适用条件",
+      "domain": [
+        "nao:Rule",
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Contract"
+      ],
+      "range": [
+        "nao:Scenario",
+        "nao:Case",
+        "nao:ValueStream",
+        "nao:Agent"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:affects",
+      "label": "影响",
+      "domain": [
+        "nao:Action",
+        "nao:Rule",
+        "nao:Metric",
+        "nao:FailureMode"
+      ],
+      "range": [
+        "nao:Metric",
+        "nao:Case",
+        "nao:Scenario",
+        "nao:ValueStream"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:belongs_to",
+      "label": "归属",
+      "domain": [
+        "nao:Agent",
+        "nao:Role",
+        "nao:Scenario",
+        "nao:Contract",
+        "nao:Case"
+      ],
+      "range": [
+        "nao:ValueStream",
+        "nao:Methodology",
+        "nao:SourceDoc",
+        "nao:Concept"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:part_of",
+      "label": "属于",
+      "domain": [
+        "nao:Role",
+        "nao:Scenario",
+        "nao:Contract",
+        "nao:StageArtifact",
+        "nao:WorkflowStage"
+      ],
+      "range": [
+        "nao:Agent",
+        "nao:Case",
+        "nao:Methodology",
+        "nao:Playbook",
+        "nao:Role",
+        "nao:Contract"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:conflicts_with",
+      "label": "冲突",
+      "domain": [
+        "nao:Rule",
+        "nao:Contract",
+        "nao:Methodology",
+        "nao:Benchmark",
+        "nao:term"
+      ],
+      "range": [
+        "nao:Rule",
+        "nao:Contract",
+        "nao:Methodology",
+        "nao:Benchmark",
+        "nao:term"
+      ],
+      "symmetric": true
+    },
+    {
+      "id": "nao:variant_of",
+      "label": "口径变体",
+      "domain": [
+        "nao:Benchmark",
+        "nao:Rule",
+        "nao:Metric",
+        "nao:Contract"
+      ],
+      "range": [
+        "nao:Benchmark",
+        "nao:Rule",
+        "nao:Metric",
+        "nao:Contract"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:sourced_from",
+      "label": "来源",
+      "domain": [
+        "nao:KnowledgeAsset",
+        "nao:Rule",
+        "nao:Contract",
+        "nao:Scenario",
+        "nao:Methodology",
+        "nao:Playbook",
+        "nao:FailureMode",
+        "nao:Concept",
+        "nao:Role",
+        "nao:ValueStream",
+        "nao:Agent",
+        "nao:AgentComponent",
+        "nao:Case",
+        "nao:StageArtifact",
+        "nao:WorkflowStage",
+        "nao:Metric",
+        "nao:Benchmark",
+        "nao:Symptom",
+        "nao:Action",
+        "nao:HITLGate",
+        "nao:DiagnosisCheck"
+      ],
+      "range": [
+        "nao:SourceDoc"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:defined_in",
+      "label": "定义于",
+      "domain": [
+        "nao:term",
+        "nao:Rule",
+        "nao:Contract",
+        "nao:Scenario"
+      ],
+      "range": [
+        "nao:SourceDoc",
+        "nao:Playbook",
+        "nao:Methodology"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:recommends",
+      "label": "推荐",
+      "domain": [
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Rule",
+        "nao:DiagnosisCheck"
+      ],
+      "range": [
+        "nao:Action",
+        "nao:AgentComponent",
+        "nao:Contract",
+        "nao:Methodology"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:implements",
+      "label": "实现",
+      "domain": [
+        "nao:AgentComponent",
+        "nao:Methodology",
+        "nao:Playbook"
+      ],
+      "range": [
+        "nao:Methodology",
+        "nao:Contract",
+        "nao:Scenario"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:depends_on",
+      "label": "依赖",
+      "domain": [
+        "nao:Case",
+        "nao:StageArtifact",
+        "nao:Agent",
+        "nao:Contract",
+        "nao:Methodology"
+      ],
+      "range": [
+        "nao:StageArtifact",
+        "nao:Contract",
+        "nao:AgentComponent",
+        "nao:SourceDoc",
+        "nao:ValueStream",
+        "nao:Methodology",
+        "nao:Agent",
+        "nao:Role"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:escalates_to",
+      "label": "升级",
+      "domain": [
+        "nao:Symptom",
+        "nao:Case",
+        "nao:StageArtifact",
+        "nao:AgentComponent"
+      ],
+      "range": [
+        "nao:HITLGate",
+        "nao:Role",
+        "nao:Case",
+        "nao:WorkflowStage"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:supersedes",
+      "label": "取代",
+      "domain": [
+        "nao:Contract",
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Rule"
+      ],
+      "range": [
+        "nao:Contract",
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Rule"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:deprecated_by",
+      "label": "被弃用",
+      "domain": [
+        "nao:Contract",
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Rule"
+      ],
+      "range": [
+        "nao:Contract",
+        "nao:Playbook",
+        "nao:Methodology",
+        "nao:Rule"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:pending_data",
+      "label": "待数据",
+      "domain": [
+        "nao:Rule",
+        "nao:Benchmark",
+        "nao:Scenario",
+        "nao:Contract"
+      ],
+      "range": [
+        "nao:SourceDoc",
+        "nao:ValueStream",
+        "nao:Case"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:cross_domain_ref",
+      "label": "跨域引用",
+      "domain": [
+        "nao:Methodology",
+        "nao:Playbook",
+        "nao:Scenario",
+        "nao:FailureMode"
+      ],
+      "range": [
+        "nao:Methodology",
+        "nao:Playbook",
+        "nao:Scenario",
+        "nao:SourceDoc"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:involves",
+      "label": "涉及",
+      "domain": [
+        "nao:Case",
+        "nao:Scenario",
+        "nao:Agent",
+        "nao:ValueStream"
+      ],
+      "range": [
+        "nao:Role",
+        "nao:Agent",
+        "nao:Scenario",
+        "nao:Contract",
+        "nao:Concept",
+        "nao:ValueStream"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:measures",
+      "label": "度量",
+      "domain": [
+        "nao:DiagnosisCheck",
+        "nao:Scenario",
+        "nao:Case",
+        "nao:Methodology"
+      ],
+      "range": [
+        "nao:Metric",
+        "nao:Benchmark"
+      ],
+      "symmetric": false
+    },
+    {
+      "id": "nao:bound_by",
+      "label": "契约绑定",
+      "domain": [
+        "nao:Role",
+        "nao:Agent"
+      ],
+      "range": [
+        "nao:Contract"
+      ],
+      "symmetric": false,
+      "note": "岗位人格↔契约资产绑定"
+    },
+    {
+      "id": "nao:part_of_value_stream",
+      "label": "价值流归属",
+      "domain": [
+        "nao:Scenario",
+        "nao:Case",
+        "nao:AgentComponent",
+        "nao:Agent",
+        "nao:Role"
+      ],
+      "range": [
+        "nao:ValueStream"
+      ],
+      "symmetric": false,
+      "note": "每 Case 只绑一条主价值流（D-025）"
+    },
+    {
+      "id": "nao:produces",
+      "label": "产出",
+      "domain": [
+        "nao:Case",
+        "nao:WorkflowStage",
+        "nao:Agent"
+      ],
+      "range": [
+        "nao:StageArtifact"
+      ],
+      "symmetric": false,
+      "note": "八阶段产物驱动；Worker 只经已验收 ArtifactEnvelope 交接"
+    },
+    {
+      "id": "nao:consumes",
+      "label": "消费",
+      "domain": [
+        "nao:Case",
+        "nao:WorkflowStage",
+        "nao:Agent"
+      ],
+      "range": [
+        "nao:StageArtifact"
+      ],
+      "symmetric": false,
+      "note": "只引用已验收 Stage Artifact"
+    },
+    {
+      "id": "nao:handles",
+      "label": "承接",
+      "domain": [
+        "nao:Agent",
+        "nao:Role"
+      ],
+      "range": [
+        "nao:Scenario",
+        "nao:Case"
+      ],
+      "symmetric": false,
+      "note": "岗位分身承接场景/工单"
+    },
+    {
+      "id": "nao:delegates_to",
+      "label": "委派",
+      "domain": [
+        "nao:Agent",
+        "nao:Role",
+        "nao:Case",
+        "nao:AgentComponent"
+      ],
+      "range": [
+        "nao:Agent",
+        "nao:Role"
+      ],
+      "symmetric": false,
+      "note": "Lead/Worker 受控组队；模型外 Case Control 编排"
+    },
+    {
+      "id": "nao:validates",
+      "label": "验证",
+      "domain": [
+        "nao:DiagnosisCheck",
+        "nao:Rule",
+        "nao:Methodology"
+      ],
+      "range": [
+        "nao:AgentComponent",
+        "nao:Scenario",
+        "nao:Contract",
+        "nao:Case",
+        "nao:Methodology",
+        "nao:Role"
+      ],
+      "symmetric": false,
+      "note": "eval 检查/门禁判定点验证组件或契约"
+    },
+    {
+      "id": "nao:fails_as",
+      "label": "失败形态",
+      "domain": [
+        "nao:AgentComponent",
+        "nao:Methodology",
+        "nao:Case"
+      ],
+      "range": [
+        "nao:FailureMode"
+      ],
+      "symmetric": false,
+      "note": "组件/流程/工单的典型失败模式（failure-atlas）"
+    }
+  ]
+}

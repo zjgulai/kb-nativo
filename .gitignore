@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.env
+*.pem
+key_*.pem
+logs/
+tmp/
+staging/inbox/*
+staging/extracted/*
+staging/briefs/*
+!staging/inbox/.gitkeep
+!staging/extracted/.gitkeep
+!staging/briefs/.gitkeep
+docs/knowledge/nativo-agent-qa/graph/dist/
+.playwright-mcp/

@@ -33,4 +33,6 @@ services:
     volumes:
       # qa/fb JSONL 日志持久化（bot.py 写到 src/kb_bot/logs）
       - /data/kb-nativo/logs:/app/src/kb_bot/logs
+      # experience_drafter 产出（EXP_DIR=KB_ROOT/experience）跨重建持久化
+      - /data/kb-nativo/experience:/app/docs/knowledge/nativo-agent-qa/experience
     command: ["python", "-m", "kb_bot.bot"]

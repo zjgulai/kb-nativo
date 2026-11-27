@@ -1,0 +1,1054 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:business-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:skill-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:runtime-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:access-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:assurance-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:soul-contract",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:role-playbook",
+   "target": "nao:src:n11",
+   "ref": "card:methodology/role-playbook-anatomy.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:preset-blueprint",
+   "target": "nao:src:n11",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:five-contract-management",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:role-asset-triad",
+   "target": "nao:src:n11",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:rp-gates",
+   "target": "nao:src:n11",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:flow09-roadmap",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:pilot-gate-review",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:shopify-governance",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:magpie-injection",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:prd-v23",
+   "target": "nao:src:n13",
+   "ref": "card:methodology/prd-overview.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:operating-model",
+   "target": "nao:src:n13",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:methodology:implementation-charter",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/implementation-charter.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:pilot-g0",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:pilot-g1",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:pilot-g2",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:pilot-g3",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:pilot-g4",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-01",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-02",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-03",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-04",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-05",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:rule:sg-06",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:agent:standalone-role-preset",
+   "target": "nao:src:n13",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:agent:lead-case-preset",
+   "target": "nao:src:n13",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:agent:bounded-role-worker",
+   "target": "nao:src:n13",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:stageartifact:coverage-audit-report",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:stageartifact:segmentation-hypothesis-pack",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:concept:no-action-record",
+   "target": "nao:src:n12",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:business-contract",
+   "target": "nao:methodology:five-contract-management",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:skill-contract",
+   "target": "nao:methodology:five-contract-management",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:runtime-contract",
+   "target": "nao:methodology:five-contract-management",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:access-contract",
+   "target": "nao:methodology:five-contract-management",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:assurance-contract",
+   "target": "nao:methodology:five-contract-management",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:soul-contract",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:role-playbook",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:preset-blueprint",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:contract:business-contract",
+   "ref": "card:org-design/role-lifecycle-bundle.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:contract:skill-contract",
+   "ref": "card:org-design/role-lifecycle-bundle.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:contract:runtime-contract",
+   "ref": "card:org-design/role-lifecycle-bundle.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:contract:access-contract",
+   "ref": "card:org-design/role-lifecycle-bundle.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:release-bundle",
+   "target": "nao:contract:assurance-contract",
+   "ref": "card:org-design/role-lifecycle-bundle.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:preset-blueprint",
+   "target": "nao:contract:soul-contract",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:preset-blueprint",
+   "target": "nao:contract:role-playbook",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:contract:role-playbook",
+   "target": "nao:contract:soul-contract",
+   "ref": "card:methodology/role-playbook-anatomy.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:pilot-g0",
+   "target": "nao:methodology:pilot-gate-review",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:pilot-g1",
+   "target": "nao:methodology:pilot-gate-review",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:pilot-g2",
+   "target": "nao:methodology:pilot-gate-review",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:pilot-g3",
+   "target": "nao:methodology:pilot-gate-review",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:pilot-g4",
+   "target": "nao:methodology:pilot-gate-review",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-01",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-02",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-03",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-04",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-05",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:defined_in",
+   "source": "nao:rule:sg-06",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:pilot-g0",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:pilot-g1",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:pilot-g2",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:pilot-g3",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:pilot-g4",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-01",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-02",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-03",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-04",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-05",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:rule:sg-06",
+   "target": "nao:methodology:shopify-governance",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:role:agt-029",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:concept:no-action-record",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:produces",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:stageartifact:coverage-audit-report",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:produces",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:stageartifact:segmentation-hypothesis-pack",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:triggers",
+   "source": "nao:case:flow09-pilot-001",
+   "target": "nao:workflowstage:stg-01",
+   "ref": "card:agent-network/eight-stage-protocol.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:pending_data",
+   "source": "nao:scenario:scn-002",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:stageartifact:coverage-audit-report",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of",
+   "source": "nao:stageartifact:segmentation-hypothesis-pack",
+   "target": "nao:case:flow09-pilot-001",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:agent:standalone-role-preset",
+   "target": "nao:methodology:operating-model",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:agent:lead-case-preset",
+   "target": "nao:methodology:operating-model",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:agent:bounded-role-worker",
+   "target": "nao:methodology:operating-model",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:delegates_to",
+   "source": "nao:agent:lead-case-preset",
+   "target": "nao:agent:bounded-role-worker",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:produces",
+   "source": "nao:agent:bounded-role-worker",
+   "target": "nao:stageartifact:artifact-envelope",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:consumes",
+   "source": "nao:agent:lead-case-preset",
+   "target": "nao:stageartifact:artifact-envelope",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:produces",
+   "source": "nao:agent:standalone-role-preset",
+   "target": "nao:stageartifact:artifact-envelope",
+   "ref": "card:agent-network/case-lead-worker.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:measures",
+   "source": "nao:methodology:flow09-roadmap",
+   "target": "nao:metric:dual-kpi",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "high",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:measures",
+   "source": "nao:methodology:pilot-gate-review",
+   "target": "nao:metric:dual-kpi",
+   "ref": "card:methodology/pilot-gates.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:methodology:rp-gates",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:methodology/implementation-gates.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:validates",
+   "source": "nao:methodology:five-contract-management",
+   "target": "nao:contract:release-bundle",
+   "ref": "card:org-design/role-asset-triad.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:flow09-roadmap",
+   "target": "nao:methodology:implementation-gates",
+   "ref": "card:methodology/rollout-roadmap.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:shopify-governance",
+   "target": "nao:methodology:implementation-gates",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:shopify-governance",
+   "target": "nao:methodology:flow09-roadmap",
+   "ref": "card:methodology/shopify-governance.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:magpie-injection",
+   "target": "nao:methodology:rp-m2-compiler",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:operating-model",
+   "target": "nao:methodology:autonomy-exception-baseline",
+   "ref": "card:agent-network/operating-model.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:implementation-charter",
+   "target": "nao:methodology:implementation-gates",
+   "ref": "card:methodology/implementation-charter.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:cross_domain_ref",
+   "source": "nao:methodology:prd-v23",
+   "target": "nao:methodology:operating-model",
+   "ref": "card:methodology/prd-overview.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:implements",
+   "source": "nao:methodology:magpie-injection",
+   "target": "nao:contract:preset-blueprint",
+   "ref": "card:methodology/preset-pipeline.md",
+   "status": "stable",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  }
+ ]
+}

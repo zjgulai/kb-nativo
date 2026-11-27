@@ -47,3 +47,9 @@ source: human+ai
 - failure-atlas 六失败模式逐卡
 - VIS-G0~G6 视觉身份资产细节、BP 经济模型参数、Magpie-Horch RP-M3/M4 适配细节
 - 场景/岗位的更深层原文细节（输入表、基线数据、事理规则全文——卡片为结构化蒸馏非全文）
+- 50 岗 preset blueprint JSON 逐字段卡（现覆盖结构与模式，未逐岗展开）
+- SKL-BRAND-01~04 四份 Skill 契约逐字段细节
+
+## P4 已扩展（2026-11-28 第三批）
+
+已覆盖新增：岗位资产三件套+五契约+Bundle 字段级结构、Role Playbook 十节解剖、RP-G0~G8 资产门禁、FLOW-09 路线图 P0-P4 与场景波次、试点门禁 G0-G4 现状与四数据硬缺口、Shopify SG-01~06 治理域与双轨、Magpie-Horch preset 注入 RP-M0~M7、PRD v2.3 全景、自治运营模型 v2.3（Case 装配/三模式/FLOW-07 双通道/八流程主岗位）、实施章程五工作线与成功证据。图谱扩至 174 节点/809 边（新增 s15 资产与实施分片）。

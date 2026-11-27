@@ -25,5 +25,8 @@ source: human+ai
 
 | N9 | AI组织变革 · 50 岗位逐岗位规格 | 同仓 `docs/05-agents/roles/AGT-001~050.md`（51 文件，七段式结构） | 内部仓 markdown | `raw/n9-role-specs.md` | 2026-11-28 |
 | N10 | AI组织变革 · 20 候选场景逐场景规格 | 同仓 `docs/03-scenarios/SCN-001~020.md`（v1 设计规格，八段式结构） | 内部仓 markdown | `raw/n10-scenario-specs.md` | 2026-11-28 |
+| N11 | AI组织变革 · 岗位资产与契约发布 | 同仓 `docs/05-agents/roles/`（spec+souls）、`06-playbooks/role-playbooks/`、`10-platform/.../preset-blueprints/`、`adr/0004`、`adr/0005`、`AGENT-LIFECYCLE.md`、`12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md` | 内部仓 markdown | `raw/n11-contract-assets.md` | 2026-11-28 |
+| N12 | AI组织变革 · 实施路径（12-rollout） | 同仓 `docs/12-rollout/`：IMPLEMENTATION-CHARTER、FLOW-09-ROLLOUT-ROADMAP/PILOT-CHARTER/PILOT-GATE-REVIEW/PILOT-DATA-READINESS、SHOPIFY-GREENFIELD-ROADMAP、SHOPIFY-STORE-GOVERNANCE-FOUNDATION、MAGPIE-HORCH 注入计划、视觉身份线 | 内部仓 markdown | `raw/n12-rollout-implementation.md` | 2026-11-28 |
+| N13 | AI组织变革 · PRD 与自治运营模型 | 同仓 `docs/13-prd/PRD.md` v2.3、`docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md` v2.3 | 内部仓 markdown | `raw/n13-prd-operating-model.md` | 2026-11-28 |
 
-> raw/ 快照为蒸馏摘要（非全文转载）；权威原文以来源仓文档为准。N7/N8 为 P1 新增；N9/N10 为 P2 逐实体蒸馏快照（岗位/场景全量）。
+> raw/ 快照为蒸馏摘要（非全文转载）；权威原文以来源仓文档为准。N7/N8 为 P1 新增；N9/N10 为 P2 逐实体蒸馏快照（岗位/场景全量）；N11/N12/N13 为 P4 实施路径语料（契约资产/rollout/PRD+运营模型）。

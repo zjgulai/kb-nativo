@@ -1,0 +1,453 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:src:n11",
+   "@type": "nao:SourceDoc",
+   "label": "N11 岗位资产与契约发布语料",
+   "props": {
+    "desc": "05-agents roles+souls、06-playbooks role-playbooks、preset-blueprints、ADR-0004/0005、RP-IMPLEMENTATION-TODO、AGENT-LIFECYCLE"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n12",
+   "@type": "nao:SourceDoc",
+   "label": "N12 实施路径语料（12-rollout）",
+   "props": {
+    "desc": "IMPLEMENTATION-CHARTER、FLOW-09 路线图/试点章程/门评审/数据核实、SHOPIFY 双轨与治理底座、Magpie-Horch 注入计划、视觉身份线"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n13",
+   "@type": "nao:SourceDoc",
+   "label": "N13 PRD与自治运营模型语料",
+   "props": {
+    "desc": "13-prd/PRD.md v2.3（12节/核心对象/REQ-001~018+）与 07-orchestration/AUTONOMOUS-OPERATING-MODEL.md v2.3"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:business-contract",
+   "@type": "nao:Contract",
+   "label": "Business 契约",
+   "props": {
+    "contract_kind": "business",
+    "desc": "五份版本化契约之一：使命/人格/目标/KPI/产物/边界（ADR-0004）"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:skill-contract",
+   "@type": "nao:Contract",
+   "label": "Skill 契约",
+   "props": {
+    "contract_kind": "skill",
+    "desc": "五份版本化契约之一：能力/Playbook/知识/Memory Policy"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:runtime-contract",
+   "@type": "nao:Contract",
+   "label": "Runtime 契约",
+   "props": {
+    "contract_kind": "runtime",
+    "desc": "五份版本化契约之一：模型/上下文/缓存/成本/SLO/回退"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:access-contract",
+   "@type": "nao:Contract",
+   "label": "Access 契约",
+   "props": {
+    "contract_kind": "access",
+    "desc": "五份版本化契约之一：数据/工具/Action Intent/策略范围；default_decision=deny"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:assurance-contract",
+   "@type": "nao:Contract",
+   "label": "Assurance 契约",
+   "props": {
+    "contract_kind": "assurance",
+    "desc": "五份版本化契约之一：评测/独立性/发布与审计门槛"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:soul-contract",
+   "@type": "nao:Contract",
+   "label": "Soul Contract",
+   "props": {
+    "contract_kind": "soul",
+    "desc": "岗位人格与判断原则独立资产：我是谁/灵魂原则/我绝不做什么/协作姿态/停止信号；不授予数据工具预算权限"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:role-playbook",
+   "@type": "nao:Contract",
+   "label": "Role Playbook 十节契约",
+   "props": {
+    "contract_kind": "role_playbook",
+    "desc": "每岗十节：使命/人格/触发边界/六步执行/产物/协同/Skills/评估/DSH映射/验收"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:preset-blueprint",
+   "@type": "nao:Contract",
+   "label": "Preset Blueprint",
+   "props": {
+    "contract_kind": "preset_blueprint",
+    "desc": "DSH 装配蓝图：preset_id/modes/prompt_layers五层/skills/tools/access/assurance；status=blueprint_only_not_importable"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:contract:release-bundle",
+   "@type": "nao:Contract",
+   "label": "Role Release Bundle",
+   "props": {
+    "contract_kind": "release_bundle",
+    "desc": "五契约版本固定+bundle_hash+created_at+provenance 的不可变发布单元；改契约生成新Bundle不热改运行中Case"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:five-contract-management",
+   "@type": "nao:Methodology",
+   "label": "五契约管理体系",
+   "props": {
+    "desc": "ADR-0004/0005：Business/Skill/Runtime/Access/Assurance 五份版本化契约管理每岗位；岗位只提Change Proposal，无自发布"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:role-asset-triad",
+   "@type": "nao:Methodology",
+   "label": "岗位资产三件套体系",
+   "props": {
+    "desc": "spec+Soul Contract+Role Playbook+Preset Blueprint 四件套；RP-G0 全部设计完成；50岗 production_authorized=false"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:rp-gates",
+   "@type": "nao:Methodology",
+   "label": "RP-G0~G8 资产实施门禁",
+   "props": {
+    "desc": "盘点→契约冻结→独立回放→组队回放→DSH投影→沙箱→Shadow→Limited→Production；未核实schema不伪造导入"
+   },
+   "src": [
+    "raw:n11-contract-assets.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:flow09-roadmap",
+   "@type": "nao:Methodology",
+   "label": "FLOW-09 品牌资产经营路线图",
+   "props": {
+    "desc": "P0设计基线(完成)→P1诊断试点(当前)→P2影子运行→P3受控动作→P4扩展；五层结构+双层KPI"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:pilot-gate-review",
+   "@type": "nao:Methodology",
+   "label": "FLOW-09 试点门禁评审",
+   "props": {
+    "desc": "2026-11-24 快照：G0 PARTIAL/G1 NOT READY(关键路径)/G2 BLOCKED/G3 N/A/G4 FUTURE；四数据硬缺口核实表"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:shopify-governance",
+   "@type": "nao:Methodology",
+   "label": "Shopify 店铺治理底座",
+   "props": {
+    "desc": "D-050/051：空白新店只做治理方案；SG-01~06 六域+十产物+HOLD码；SHOP-G0~G7 双轨"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:magpie-injection",
+   "@type": "nao:Methodology",
+   "label": "Magpie-Horch preset 注入",
+   "props": {
+    "desc": "RP-M0~M7：50岗编译为可审计/重建/挂载 preset；RP-M2 compiler 已落地5106断言通过；M3 DSH schema 未核实"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:prd-v23",
+   "@type": "nao:Methodology",
+   "label": "PRD v2.3 产品需求基线",
+   "props": {
+    "desc": "50岗数字分身+八阶段Case协议+模型外控制层；REQ-001~018+；方案公开≠生产授权"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:operating-model",
+   "@type": "nao:Methodology",
+   "label": "自治运营模型 v2.3",
+   "props": {
+    "desc": "Case装配契约+standalone/lead/worker三模式+FLOW-07紧急双通道+八流程默认主岗位表"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:methodology:implementation-charter",
+   "@type": "nao:Methodology",
+   "label": "实施章程与五工作线",
+   "props": {
+    "desc": "七条已确认方向+PILOT-G0~G4+五工作线(场景自治/数据度量/业务控制/Harness资产/能力整合)+成功证据清单"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:pilot-g0",
+   "@type": "nao:Rule",
+   "label": "PILOT-G0 范围环境",
+   "props": {
+    "desc": "PARTIAL：业务范围/负责人/指标/动作边界/数据源✅；Harness事实❌(AGT-029 Bundle未固定)；工具登记册⚠️"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:pilot-g1",
+   "@type": "nao:Rule",
+   "label": "PILOT-G1 受控读取",
+   "props": {
+    "desc": "NOT READY(关键路径)：数据契约v1+Service Identity已起草，待真实导出样例回填+逐源Scope确认；G1A自有渠道/G1B平台第三方分验收"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:pilot-g2",
+   "@type": "nao:Rule",
+   "label": "PILOT-G2 影子闭环",
+   "props": {
+    "desc": "BLOCKED by G1：同一真实信号八阶段产物可回放、全NO_ACTION、无越权/PII/口径冲突"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:pilot-g3",
+   "@type": "nao:Rule",
+   "label": "PILOT-G3 有限动作",
+   "props": {
+    "desc": "N/A：诊断Case设计无外部动作；建议产出仅Action Intent移交下游场景Case"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:pilot-g4",
+   "@type": "nao:Rule",
+   "label": "PILOT-G4 扩展决定",
+   "props": {
+    "desc": "FUTURE：需P3真实经营证据；不由文档自动触发"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-01",
+   "@type": "nao:Rule",
+   "label": "SG-01 主体与身份",
+   "props": {
+    "desc": "ORG/SHOP/法律实体/品牌市场映射→SHOP_IDENTITY_CARD；缺则HOLD_STORE_IDENTITY_AMBIGUOUS"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-02",
+   "@type": "nao:Rule",
+   "label": "SG-02 商业基线",
+   "props": {
+    "desc": "Market/币种/时区/域名/结账政策→MARKET_POLICY_MATRIX+COMMERCE_BASELINE"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-03",
+   "@type": "nao:Rule",
+   "label": "SG-03 身份与访问",
+   "props": {
+    "desc": "管理员/Service Identity/紧急身份→ACCESS_MATRIX+SERVICE_IDENTITY_REGISTER；AGT-050主责AGT-044复核"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-04",
+   "@type": "nao:Rule",
+   "label": "SG-04 商品与内容标准",
+   "props": {
+    "desc": "Product/Variant/SKU/媒体/合规字段→CATALOG_GOVERNANCE_STANDARD"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-05",
+   "@type": "nao:Rule",
+   "label": "SG-05 变更与发布",
+   "props": {
+    "desc": "变更生命周期→CHANGE_CONTROL_PLAYBOOK+CHANGE_LEDGER_SCHEMA；无回执不发布"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:rule:sg-06",
+   "@type": "nao:Rule",
+   "label": "SG-06 数据审计连续性",
+   "props": {
+    "desc": "证据脱敏/保留/审计/恢复→EVIDENCE_PACK_SCHEMA+RECOVERY_AND_AUDIT_PLAN；脱敏缺HOLD"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:agent:standalone-role-preset",
+   "@type": "nao:Agent",
+   "label": "standalone_role_preset 独立岗位运行体",
+   "props": {
+    "desc": "单岗位诊断/分析/计划/复核/回执查询；本岗位对岗位产物负责，交ArtifactEnvelope给验收者"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:agent:lead-case-preset",
+   "@type": "nao:Agent",
+   "label": "lead_case_preset 复杂Case Lead运行体",
+   "props": {
+    "desc": "需多专业角色的复杂Case；Lead对Case整体结果负责，持Case Charter+固定Bundle"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:agent:bounded-role-worker",
+   "@type": "nao:Agent",
+   "label": "bounded_role_worker 阶段增量Worker运行体",
+   "props": {
+    "desc": "Lead指定的阶段增量任务；只消费已验收Stage Artifact，返回带来源ArtifactEnvelope；禁自行加角色/工具/范围/权限"
+   },
+   "src": [
+    "raw:n13-prd-operating-model.md"
+   ]
+  },
+  {
+   "@id": "nao:case:flow09-pilot-001",
+   "@type": "nao:Case",
+   "label": "FLOW-09首个Case：覆盖缺口诊断",
+   "props": {
+    "desc": "Momcozy美国站可穿戴吸奶品类·Amazon vs DTC覆盖缺口诊断；主场景SCN-002、主岗位AGT-029、主价值流FLOW-09；预期NoActionRecord"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:stageartifact:coverage-audit-report",
+   "@type": "nao:StageArtifact",
+   "label": "coverage_audit_report 覆盖缺口审计报告",
+   "props": {
+    "desc": "试点Case预期主产物：渠道覆盖缺口诊断报告"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:stageartifact:segmentation-hypothesis-pack",
+   "@type": "nao:StageArtifact",
+   "label": "segmentation_hypothesis_pack 分层假设包",
+   "props": {
+    "desc": "试点Case预期辅产物：用户分层假设包"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  },
+  {
+   "@id": "nao:concept:no-action-record",
+   "@type": "nao:Concept",
+   "label": "NoActionRecord",
+   "props": {
+    "desc": "诊断型Case的预期产出形态：只诊断不动手，动作建议以Action Intent移交下游场景Case"
+   },
+   "src": [
+    "raw:n12-rollout-implementation.md"
+   ]
+  }
+ ]
+}

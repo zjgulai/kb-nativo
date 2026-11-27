@@ -32,6 +32,19 @@ SKOS-lite 结构化版本见 `graph/schema/terms.json`（v0.1 种子 16 条）�
 | ANB | Agent Native Builder | 非工程师构建者六阶段流程+五检查 | 与 native-agent-dev 并行的另一流程 |
 | capability-graph | Capability Graph | mas_router 编排实证：20 节点/15 路由/150 例评测 | 路由数 17→15 有文档漂移 |
 | failure-atlas | Failure Atlas | 六事故→六类失败模式图鉴 | 机制可信≠产出可用 |
+| Role Playbook | Role Playbook | 每岗十节执行契约：使命/人格/触发/六步/产物/协同/Skills/评估/DSH映射/验收 | ≠共享 PB-001~009 手册 |
+| Preset Blueprint | Preset Blueprint | DSH 装配蓝图：preset_id/modes/prompt_layers/skills/tools/access/assurance | status=blueprint_only_not_importable |
+| Action Intent | Action Intent | 模型唯一可产出的动作声明；执行走 Policy Gate+Broker | 模型不直接执行资产动作 |
+| Case Charter | Case Charter | Case 范围合同：目标/对象/时间窗/唯一主价值流/主场景/去重键/完成条件 | 一Case一主流一主场景（D-025） |
+| Context Manifest | Context Manifest | Case 装配清单：lead/worker refs+Bundle固定+Skill/产物schema+数据工具允许清单 | Worker 不能自行扩权 |
+| Service Identity | Service Identity | 试点专用连接身份（Dev Dashboard App+client_credentials） | ≠人账号 |
+| Data Contract | Data Contract | 数据源字段/口径/质量/权限契约，逐源 Scope 确认 | 未确认按降级路径处理 |
+| Evidence Pack | Evidence Pack | Case 证据包：来源/时间/去重键/验收记录 | 成功证据链核心 |
+| NoActionRecord | NoActionRecord | 诊断型 Case 预期产出：只诊断不动手 | ≠失败，是设计形态 |
+| proxy_only | proxy_only | 无一手数据时用代理指标并显式标注置信度 | L2 品牌指标常态 |
+| correlation_id | correlation_id | 跨价值流信号拆分的关联键；各 Case 状态独立 | 不合并为一个 Case |
+| HOLD | HOLD_* | 治理域保护性暂停码（如 HOLD_STORE_IDENTITY_AMBIGUOUS） | HOLD≠失败，是保护 |
+| 双层 KPI | Dual-layer KPI | L1 当期 GMV 实测 + L2 品牌资产 proxy_only | 冲突时 AGT-005 复核不取平均 |
 
 | 四平面 | Four-Plane Org | 经营管理5/业务运营35/独立控制5/平台5 的责任性质分法（D-021） | ≠行政层级、≠8责任域第二视角 |
 | 管理层 v2 | Management Layer v2 | 1CEO(MGT-001)+2二级负责人(MGT-002增长官/MGT-003治理官) 的决策权平面 | 与四平面正交；不进Case执行链 |

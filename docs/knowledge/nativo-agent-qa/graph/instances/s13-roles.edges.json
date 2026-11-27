@@ -1,0 +1,3234 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-001",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-001",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-001",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-001",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-001",
+   "target": "nao:scenario:scn-017",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-001",
+   "target": "nao:scenario:scn-019",
+   "ref": "card:org-design/roles/agt-001.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-002",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-002",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-002",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-002",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-002.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-003",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-003",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-003",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-003",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-003",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-003",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-003",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-003.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-004",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-004.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-004",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-004.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-004",
+   "target": "nao:scenario:scn-019",
+   "ref": "card:org-design/roles/agt-004.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-005",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-005",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-005",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-005",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-005",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-005",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-005",
+   "target": "nao:scenario:scn-019",
+   "ref": "card:org-design/roles/agt-005.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-006",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-006",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-006",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-006",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-006",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-006",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-006.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-007",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-007",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-007",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-007",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-007",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-007",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-007.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-008",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-008",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-008",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-008",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-008",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-008",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-008.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-009",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-009.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-009",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-009.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-009",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-009.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-009",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-009.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-009",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-009.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-010",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-010.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-010",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-010.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-010",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-010.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-010",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-010.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-011",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-011.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-011",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-011.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-011",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-011.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-011",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-011.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-011",
+   "target": "nao:scenario:scn-006",
+   "ref": "card:org-design/roles/agt-011.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-012",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-012",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-012",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-012",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-012",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-012",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-012.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-013",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-013.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-013",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-013.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-013",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-013.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-013",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-013.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-013",
+   "target": "nao:scenario:scn-005",
+   "ref": "card:org-design/roles/agt-013.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-014",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-014.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-014",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-014.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-014",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-014.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-014",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-014.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-014",
+   "target": "nao:scenario:scn-006",
+   "ref": "card:org-design/roles/agt-014.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-015",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-015.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-015",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-015.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-015",
+   "target": "nao:scenario:scn-006",
+   "ref": "card:org-design/roles/agt-015.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-016",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-016.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-016",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-016.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-016",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-016.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-016",
+   "target": "nao:scenario:scn-007",
+   "ref": "card:org-design/roles/agt-016.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-017",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-017",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-017",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-017",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-017",
+   "target": "nao:scenario:scn-007",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-017",
+   "target": "nao:scenario:scn-010",
+   "ref": "card:org-design/roles/agt-017.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-018",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-018",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-018",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-018",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-018",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-018",
+   "target": "nao:scenario:scn-006",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-018",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-018.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-019",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-019.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-019",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-019.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-019",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-019.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-019",
+   "target": "nao:scenario:scn-008",
+   "ref": "card:org-design/roles/agt-019.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-020",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-020",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-020",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-020",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-020",
+   "target": "nao:scenario:scn-008",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-020",
+   "target": "nao:scenario:scn-014",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-020",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-020.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-021",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-021",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-021",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-021",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-021",
+   "target": "nao:scenario:scn-010",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-021",
+   "target": "nao:scenario:scn-011",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-021",
+   "target": "nao:scenario:scn-018",
+   "ref": "card:org-design/roles/agt-021.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-022",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-022",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-022",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-022",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-022",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-022",
+   "target": "nao:scenario:scn-018",
+   "ref": "card:org-design/roles/agt-022.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-023",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-023",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-023",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-023",
+   "target": "nao:scenario:scn-010",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-023",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-023.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-024",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-024",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-024",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-024",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-024",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-024",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-024",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-024",
+   "target": "nao:scenario:scn-018",
+   "ref": "card:org-design/roles/agt-024.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-025",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-025",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-025",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-025",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-025",
+   "target": "nao:scenario:scn-014",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-025",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-025.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-026",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-026.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-026",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-026.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-026",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-026.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-026",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-026.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-026",
+   "target": "nao:scenario:scn-010",
+   "ref": "card:org-design/roles/agt-026.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-027",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-027",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-027",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-027",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-027",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-027",
+   "target": "nao:scenario:scn-018",
+   "ref": "card:org-design/roles/agt-027.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-028",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-028",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-028",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-028",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-028",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-028",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-028",
+   "target": "nao:scenario:scn-005",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-028",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-028",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-028.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-029",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-029",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-029",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-029",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-029.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-030",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-030",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-030",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-030",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-030",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-030",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-030",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-030.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-031",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-031",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-031",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-031",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-031",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-031",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-031",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-031.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-032",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-032.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-032",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-032.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-032",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-032.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-032",
+   "target": "nao:scenario:scn-011",
+   "ref": "card:org-design/roles/agt-032.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-033",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-033.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-033",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-033.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-033",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-033.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-033",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-033.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-033",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-033.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-034",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-034.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-034",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-034.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-034",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-034.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-034",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-034.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-034",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-034.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-035",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-035",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-035",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-035",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-035",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-035",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-035",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-035",
+   "target": "nao:scenario:scn-011",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-035",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-035.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-036",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-036.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-036",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-036.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-036",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-036.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-036",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-036.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-036",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-036.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-037",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-037.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-037",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-037.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-037",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-037.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-037",
+   "target": "nao:scenario:scn-014",
+   "ref": "card:org-design/roles/agt-037.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-037",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-037.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-038",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-038",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-038",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-038",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-038",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-038",
+   "target": "nao:scenario:scn-002",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-038",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-038",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-038.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-039",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-039",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-039",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-039",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-039",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-039",
+   "target": "nao:scenario:scn-013",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-039",
+   "target": "nao:scenario:scn-015",
+   "ref": "card:org-design/roles/agt-039.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-040",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-040",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-040",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-040",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-040",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-040",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-040",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-040.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-041",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-041",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-041",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-041",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-041",
+   "target": "nao:scenario:scn-017",
+   "ref": "card:org-design/roles/agt-041.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-042",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-042",
+   "target": "nao:valuestream:bvs-03",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-042",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-042",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-042",
+   "target": "nao:scenario:scn-005",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-042",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-042",
+   "target": "nao:scenario:scn-017",
+   "ref": "card:org-design/roles/agt-042.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-043",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-043",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-043",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-043",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-043",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-043",
+   "target": "nao:scenario:scn-003",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-043",
+   "target": "nao:scenario:scn-005",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-043",
+   "target": "nao:scenario:scn-006",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-043",
+   "target": "nao:scenario:scn-012",
+   "ref": "card:org-design/roles/agt-043.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-044",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-044",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-044",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-044",
+   "target": "nao:valuestream:bvs-05",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-044",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-044",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-044",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-044",
+   "target": "nao:scenario:scn-005",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-044",
+   "target": "nao:scenario:scn-009",
+   "ref": "card:org-design/roles/agt-044.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-045",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-045",
+   "target": "nao:valuestream:bvs-01",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-045",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-045",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-045",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-045",
+   "target": "nao:scenario:scn-001",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-045",
+   "target": "nao:scenario:scn-016",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-045",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-045.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-046",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-046.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-046",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-046.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-046",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-046.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-047",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-047.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-047",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-047.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-047",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-047.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-048",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-048",
+   "target": "nao:valuestream:bvs-02",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-048",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-048",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-048",
+   "target": "nao:valuestream:bvs-09",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-048",
+   "target": "nao:scenario:scn-004",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-048",
+   "target": "nao:scenario:scn-019",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-048",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-048.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-049",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-049.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-049",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-049.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-049",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-049.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-049",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-049.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:role:agt-050",
+   "target": "nao:src:n9",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-050",
+   "target": "nao:valuestream:bvs-04",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-050",
+   "target": "nao:valuestream:bvs-06",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-050",
+   "target": "nao:valuestream:bvs-07",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:role:agt-050",
+   "target": "nao:valuestream:bvs-08",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-050",
+   "target": "nao:scenario:scn-018",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:handles",
+   "source": "nao:role:agt-050",
+   "target": "nao:scenario:scn-020",
+   "ref": "card:org-design/roles/agt-050.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-28",
+   "last_verified": "2026-11-28"
+  }
+ ]
+}

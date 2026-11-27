@@ -1,0 +1,566 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:role:agt-001",
+   "@type": "nao:Role",
+   "label": "AGT-001 衡远 经营目标与资源统筹",
+   "props": {
+    "desc": "经营与组织；FLOW-02/FLOW-08；SCN-001/SCN-017/SCN-019"
+   },
+   "src": [
+    "card:org-design/roles/agt-001.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-002",
+   "@type": "nao:Role",
+   "label": "AGT-002 枢衡 场景自主编排与异常协调",
+   "props": {
+    "desc": "经营与组织；FLOW-01/FLOW-02/FLOW-03/FLOW-04/FLOW-05/FLOW-06/FLOW-07/FLOW-08/FLOW-09；SCN-001/SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-002.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-003",
+   "@type": "nao:Role",
+   "label": "AGT-003 明镜 经营分析与决策支持",
+   "props": {
+    "desc": "经营与组织；FLOW-01/FLOW-06/FLOW-08/FLOW-09；SCN-001/SCN-016"
+   },
+   "src": [
+    "card:org-design/roles/agt-003.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-004",
+   "@type": "nao:Role",
+   "label": "AGT-004 知人 组织能力与人事行政",
+   "props": {
+    "desc": "经营与组织；FLOW-08；SCN-019"
+   },
+   "src": [
+    "card:org-design/roles/agt-004.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-005",
+   "@type": "nao:Role",
+   "label": "AGT-005 守衡 内控审计与独立复核",
+   "props": {
+    "desc": "经营与组织；FLOW-07/FLOW-08/FLOW-09；SCN-001/SCN-016/SCN-019"
+   },
+   "src": [
+    "card:org-design/roles/agt-005.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-006",
+   "@type": "nao:Role",
+   "label": "AGT-006 听澜 消费者需求与VOC研究",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-05/FLOW-09；SCN-002/SCN-003"
+   },
+   "src": [
+    "card:org-design/roles/agt-006.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-007",
+   "@type": "nao:Role",
+   "label": "AGT-007 望野 市场竞争与机会研究",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-04/FLOW-09；SCN-002/SCN-003"
+   },
+   "src": [
+    "card:org-design/roles/agt-007.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-008",
+   "@type": "nao:Role",
+   "label": "AGT-008 拓新 产品组合与新品孵化",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-08；SCN-002/SCN-003/SCN-004"
+   },
+   "src": [
+    "card:org-design/roles/agt-008.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-009",
+   "@type": "nao:Role",
+   "label": "AGT-009 定形 产品定义与商业立项",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-04；SCN-003/SCN-004"
+   },
+   "src": [
+    "card:org-design/roles/agt-009.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-010",
+   "@type": "nao:Role",
+   "label": "AGT-010 映物 工业设计与用户体验",
+   "props": {
+    "desc": "产品与创新；FLOW-02；SCN-004/SCN-013"
+   },
+   "src": [
+    "card:org-design/roles/agt-010.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-011",
+   "@type": "nao:Role",
+   "label": "AGT-011 砺器 硬件结构与材料工程",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-07；SCN-004/SCN-006"
+   },
+   "src": [
+    "card:org-design/roles/agt-011.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-012",
+   "@type": "nao:Role",
+   "label": "AGT-012 灵枢 软件算法与应用生态",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-07；SCN-004/SCN-013/SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-012.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-013",
+   "@type": "nao:Role",
+   "label": "AGT-013 求证 产品验证与研发项目",
+   "props": {
+    "desc": "产品与创新；FLOW-02/FLOW-07；SCN-004/SCN-005"
+   },
+   "src": [
+    "card:org-design/roles/agt-013.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-014",
+   "@type": "nao:Role",
+   "label": "AGT-014 择源 OEM供应商开发与协同",
+   "props": {
+    "desc": "供应与履约；FLOW-02/FLOW-03/FLOW-07；SCN-006"
+   },
+   "src": [
+    "card:org-design/roles/agt-014.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-015",
+   "@type": "nao:Role",
+   "label": "AGT-015 契约 采购与合同履约",
+   "props": {
+    "desc": "供应与履约；FLOW-03；SCN-006"
+   },
+   "src": [
+    "card:org-design/roles/agt-015.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-016",
+   "@type": "nao:Role",
+   "label": "AGT-016 知量 需求预测与补货计划",
+   "props": {
+    "desc": "供应与履约；FLOW-01/FLOW-03；SCN-007"
+   },
+   "src": [
+    "card:org-design/roles/agt-016.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-017",
+   "@type": "nao:Role",
+   "label": "AGT-017 衡仓 库存与商品生命周期",
+   "props": {
+    "desc": "供应与履约；FLOW-01/FLOW-03/FLOW-07；SCN-007/SCN-010"
+   },
+   "src": [
+    "card:org-design/roles/agt-017.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-018",
+   "@type": "nao:Role",
+   "label": "AGT-018 质守 生产协同与质量控制",
+   "props": {
+    "desc": "供应与履约；FLOW-02/FLOW-03/FLOW-07；SCN-004/SCN-006/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-018.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-019",
+   "@type": "nao:Role",
+   "label": "AGT-019 通途 跨境物流与关务",
+   "props": {
+    "desc": "供应与履约；FLOW-03/FLOW-04；SCN-008"
+   },
+   "src": [
+    "card:org-design/roles/agt-019.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-020",
+   "@type": "nao:Role",
+   "label": "AGT-020 行舟 仓储履约与退货处置",
+   "props": {
+    "desc": "供应与履约；FLOW-03/FLOW-05/FLOW-07；SCN-008/SCN-014/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-020.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-021",
+   "@type": "nao:Role",
+   "label": "AGT-021 北辰 Amazon业务经营",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-02/FLOW-03/FLOW-04/FLOW-06/FLOW-07/FLOW-08/FLOW-09；SCN-001/SCN-009/SCN-010/SCN-011/SCN-018"
+   },
+   "src": [
+    "card:org-design/roles/agt-021.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-022",
+   "@type": "nao:Role",
+   "label": "AGT-022 觅位 Amazon商品与搜索运营",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-04/FLOW-09；SCN-009/SCN-018"
+   },
+   "src": [
+    "card:org-design/roles/agt-022.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-023",
+   "@type": "nao:Role",
+   "label": "AGT-023 自航 独立站经营与转化",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-04/FLOW-05/FLOW-06/FLOW-09；SCN-009/SCN-010/SCN-013"
+   },
+   "src": [
+    "card:org-design/roles/agt-023.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-024",
+   "@type": "nao:Role",
+   "label": "AGT-024 拓域 其他平台与新市场经营",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-02/FLOW-04/FLOW-09；SCN-009/SCN-012/SCN-018"
+   },
+   "src": [
+    "card:org-design/roles/agt-024.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-025",
+   "@type": "nao:Role",
+   "label": "AGT-025 联商 零售渠道与B2B拓展",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-04；SCN-012/SCN-014/SCN-016"
+   },
+   "src": [
+    "card:org-design/roles/agt-025.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-026",
+   "@type": "nao:Role",
+   "label": "AGT-026 衡价 定价促销与商品组合",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-03/FLOW-09；SCN-010"
+   },
+   "src": [
+    "card:org-design/roles/agt-026.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-027",
+   "@type": "nao:Role",
+   "label": "AGT-027 守店 店铺账号健康与规则",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-04/FLOW-07/FLOW-09；SCN-018"
+   },
+   "src": [
+    "card:org-design/roles/agt-027.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-028",
+   "@type": "nao:Role",
+   "label": "AGT-028 译境 本地化与市场适配",
+   "props": {
+    "desc": "渠道经营；FLOW-01/FLOW-02/FLOW-04/FLOW-05/FLOW-09；SCN-005/SCN-009/SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-028.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-029",
+   "@type": "nao:Role",
+   "label": "AGT-029 立言 品牌战略与传播",
+   "props": {
+    "desc": "品牌与增长；FLOW-02/FLOW-04/FLOW-05/FLOW-07/FLOW-08/FLOW-09；SCN-002/SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-029.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-030",
+   "@type": "nao:Role",
+   "label": "AGT-030 叙事 内容与创意策划",
+   "props": {
+    "desc": "品牌与增长；FLOW-01/FLOW-02/FLOW-04/FLOW-09；SCN-009/SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-030.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-031",
+   "@type": "nao:Role",
+   "label": "AGT-031 绘影 视觉视频与素材生产",
+   "props": {
+    "desc": "品牌与增长；FLOW-01/FLOW-02/FLOW-04/FLOW-09；SCN-009/SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-031.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-032",
+   "@type": "nao:Role",
+   "label": "AGT-032 点火 效果广告投放",
+   "props": {
+    "desc": "品牌与增长；FLOW-01/FLOW-09；SCN-011"
+   },
+   "src": [
+    "card:org-design/roles/agt-032.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-033",
+   "@type": "nao:Role",
+   "label": "AGT-033 结伴 达人与联盟合作",
+   "props": {
+    "desc": "品牌与增长；FLOW-02/FLOW-04/FLOW-09；SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-033.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-034",
+   "@type": "nao:Role",
+   "label": "AGT-034 续缘 CRM留存与复购",
+   "props": {
+    "desc": "品牌与增长；FLOW-05/FLOW-09；SCN-013/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-034.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-035",
+   "@type": "nao:Role",
+   "label": "AGT-035 试真 增长实验与增量评估",
+   "props": {
+    "desc": "品牌与增长；FLOW-01/FLOW-02/FLOW-05/FLOW-08/FLOW-09；SCN-003/SCN-011/SCN-013"
+   },
+   "src": [
+    "card:org-design/roles/agt-035.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-036",
+   "@type": "nao:Role",
+   "label": "AGT-036 安心 售前服务与购买指导",
+   "props": {
+    "desc": "服务与体验；FLOW-04/FLOW-05/FLOW-07；SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-036.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-037",
+   "@type": "nao:Role",
+   "label": "AGT-037 解忧 售后客诉与服务补救",
+   "props": {
+    "desc": "服务与体验；FLOW-05/FLOW-07；SCN-014/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-037.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-038",
+   "@type": "nao:Role",
+   "label": "AGT-038 回声 体验洞察与质量反馈",
+   "props": {
+    "desc": "服务与体验；FLOW-02/FLOW-05/FLOW-07/FLOW-09；SCN-002/SCN-004/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-038.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-039",
+   "@type": "nao:Role",
+   "label": "AGT-039 同行 用户教育与会员社区",
+   "props": {
+    "desc": "服务与体验；FLOW-02/FLOW-05/FLOW-09；SCN-012/SCN-013/SCN-015"
+   },
+   "src": [
+    "card:org-design/roles/agt-039.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-040",
+   "@type": "nao:Role",
+   "label": "AGT-040 清账 GMV结算与会计对账",
+   "props": {
+    "desc": "财务与合规；FLOW-01/FLOW-03/FLOW-05/FLOW-06/FLOW-08；SCN-016"
+   },
+   "src": [
+    "card:org-design/roles/agt-040.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-041",
+   "@type": "nao:Role",
+   "label": "AGT-041 守金 经营财务与资金",
+   "props": {
+    "desc": "财务与合规；FLOW-01/FLOW-02/FLOW-03/FLOW-07/FLOW-08/FLOW-09；SCN-001/SCN-016/SCN-017"
+   },
+   "src": [
+    "card:org-design/roles/agt-041.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-042",
+   "@type": "nao:Role",
+   "label": "AGT-042 合账 税务与跨境实体协作",
+   "props": {
+    "desc": "财务与合规；FLOW-03/FLOW-04/FLOW-08；SCN-005/SCN-016/SCN-017"
+   },
+   "src": [
+    "card:org-design/roles/agt-042.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-043",
+   "@type": "nao:Role",
+   "label": "AGT-043 律衡 法务与知识产权",
+   "props": {
+    "desc": "财务与合规；FLOW-02/FLOW-04/FLOW-07/FLOW-08；SCN-003/SCN-005/SCN-006/SCN-012"
+   },
+   "src": [
+    "card:org-design/roles/agt-043.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-044",
+   "@type": "nao:Role",
+   "label": "AGT-044 安界 产品合规与隐私",
+   "props": {
+    "desc": "财务与合规；FLOW-02/FLOW-04/FLOW-05/FLOW-06/FLOW-07；SCN-004/SCN-005/SCN-009"
+   },
+   "src": [
+    "card:org-design/roles/agt-044.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-045",
+   "@type": "nao:Role",
+   "label": "AGT-045 同尺 业务口径与主数据",
+   "props": {
+    "desc": "数据与AI运行；FLOW-01/FLOW-06/FLOW-08/FLOW-09；SCN-001/SCN-016/SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-045.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-046",
+   "@type": "nao:Role",
+   "label": "AGT-046 清源 数据工程与质量",
+   "props": {
+    "desc": "数据与AI运行；FLOW-06；SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-046.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-047",
+   "@type": "nao:Role",
+   "label": "AGT-047 接桥 系统集成与业务工具",
+   "props": {
+    "desc": "数据与AI运行；FLOW-06；SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-047.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-048",
+   "@type": "nao:Role",
+   "label": "AGT-048 积知 知识技能与Playbook治理",
+   "props": {
+    "desc": "数据与AI运行；FLOW-02/FLOW-06/FLOW-08/FLOW-09；SCN-004/SCN-019/SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-048.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-049",
+   "@type": "nao:Role",
+   "label": "AGT-049 稳行 Agent平台与可靠运行",
+   "props": {
+    "desc": "数据与AI运行；FLOW-06/FLOW-08；SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-049.md"
+   ]
+  },
+  {
+   "@id": "nao:role:agt-050",
+   "@type": "nao:Role",
+   "label": "AGT-050 门卫 信息安全与权限",
+   "props": {
+    "desc": "数据与AI运行；FLOW-04/FLOW-06/FLOW-07/FLOW-08；SCN-018/SCN-020"
+   },
+   "src": [
+    "card:org-design/roles/agt-050.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n9",
+   "@type": "nao:SourceDoc",
+   "label": "N9 50岗位规格语料",
+   "props": {
+    "source": "internal-repo",
+    "desc": "docs/05-agents/roles/AGT-001~050 逐岗位规格"
+   },
+   "src": [
+    "raw:n9-role-specs.md"
+   ]
+  }
+ ]
+}

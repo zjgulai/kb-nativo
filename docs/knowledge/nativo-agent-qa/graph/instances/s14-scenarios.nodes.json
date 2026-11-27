@@ -1,0 +1,236 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:scenario:scn-001",
+   "@type": "nao:Scenario",
+   "label": "SCN-001 经营目标、预算与资源分配",
+   "props": {
+    "desc": "FLOW-08（经营复盘、资源和组织能力更新）绑定时为 AGT-001 衡远；FLOW-01/FLOW-06 绑定时以该流结果负责人为准"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-001.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-002",
+   "@type": "nao:Scenario",
+   "label": "SCN-002 市场、竞品与用户需求发现",
+   "props": {
+    "desc": "AGT-029 立言（FLOW-09 绑定时）；AGT-002 提供编排制度"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-002.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-003",
+   "@type": "nao:Scenario",
+   "label": "SCN-003 产品机会评估与立项",
+   "props": {
+    "desc": "FLOW-02（新品：需求证据到商业验证）绑定时为 AGT-008 拓新；FLOW-08（经营复盘与资源更新）绑定时为 AGT-001"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-003.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-004",
+   "@type": "nao:Scenario",
+   "label": "SCN-004 产品定义、开发与质量",
+   "props": {
+    "desc": "FLOW-02（新品：需求证据到商业验证）绑定时为 AGT-008 拓新；FLOW-07（重大质量事件）绑定时为 AGT-018 质守"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-004.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-005",
+   "@type": "nao:Scenario",
+   "label": "SCN-005 产品及市场准入、知识产权",
+   "props": {
+    "desc": "FLOW-04（新市场、新渠道与合规上架）绑定时为 AGT-024 拓域；FLOW-02（新品）绑定时为 AGT-008 拓新；FLOW-07（重大事件）绑定时"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-005.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-006",
+   "@type": "nao:Scenario",
+   "label": "SCN-006 供应商、采购与生产协作",
+   "props": {
+    "desc": "FLOW-03（供需：补货、采购与交付）绑定时为 AGT-016 知量；FLOW-02（新品）绑定时为 AGT-008 拓新；FLOW-07（重大事件）绑定时为"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-006.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-007",
+   "@type": "nao:Scenario",
+   "label": "SCN-007 需求预测、补货与库存调拨",
+   "props": {
+    "desc": "FLOW-03（供需：补货、采购与交付）绑定时为 AGT-016 知量；FLOW-01（存量GMV）绑定时为 AGT-021 北辰"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-007.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-008",
+   "@type": "nao:Scenario",
+   "label": "SCN-008 跨境运输与仓储履约",
+   "props": {
+    "desc": "FLOW-03（供需：补货、采购与交付）绑定时为 AGT-016 知量；FLOW-04（新市场、新渠道）绑定时为 AGT-024 拓域"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-008.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-009",
+   "@type": "nao:Scenario",
+   "label": "SCN-009 商品内容、本地化与上架",
+   "props": {
+    "desc": "FLOW-09 绑定时为 AGT-029 立言；FLOW-04（新市场与合规上架，BVS-04）绑定时为 AGT-024；FLOW-01（GMV）绑定时以该流结"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-009.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-010",
+   "@type": "nao:Scenario",
+   "label": "SCN-010 定价、促销与利润管理",
+   "props": {
+    "desc": "FLOW-01（GMV）绑定时以该流结果负责人为准（BVS-01 现为 AGT-023；Amazon 侧渠道经营另计）；FLOW-03（供需）绑定时为 AGT-"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-010.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-011",
+   "@type": "nao:Scenario",
+   "label": "SCN-011 广告投放与预算调整",
+   "props": {
+    "desc": "FLOW-09 绑定时为 AGT-029 立言（品牌资产与投放联合经营口径）；FLOW-01（GMV）绑定时以该流结果负责人为准（BVS-01 现为 AGT-0"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-011.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-012",
+   "@type": "nao:Scenario",
+   "label": "SCN-012 品牌内容、站外营销与活动",
+   "props": {
+    "desc": "FLOW-09 绑定时为 AGT-029 立言；FLOW-05（客户旅程）绑定时以该流结果负责人为准"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-012.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-013",
+   "@type": "nao:Scenario",
+   "label": "SCN-013 独立站体验、转化与复购",
+   "props": {
+    "desc": "FLOW-09 绑定时为 AGT-029 立言；FLOW-01（GMV）绑定时为 AGT-023 自航；FLOW-05（客户旅程）绑定时为 AGT-034 续缘"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-013.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-014",
+   "@type": "nao:Scenario",
+   "label": "SCN-014 订单、交付与渠道异常",
+   "props": {
+    "desc": "FLOW-03（供需：补货、采购与交付）绑定时为 AGT-016 知量；FLOW-04/FLOW-05/FLOW-07 绑定时以该流结果负责人为准（BVS-01"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-014.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-015",
+   "@type": "nao:Scenario",
+   "label": "SCN-015 客服、退换货、评价与客诉",
+   "props": {
+    "desc": "FLOW-05（客户旅程）绑定时为 AGT-034 续缘；FLOW-07（重大质量/账号事件）绑定时为 AGT-018 质守"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-015.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-016",
+   "@type": "nao:Scenario",
+   "label": "SCN-016 渠道结算、对账与财务经营",
+   "props": {
+    "desc": "FLOW-01（存量GMV）绑定时为 AGT-021 北辰；FLOW-03/05/06/08 绑定时以该流结果负责人为准（FLOW-03 为 AGT-016、F"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-016.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-017",
+   "@type": "nao:Scenario",
+   "label": "SCN-017 现金、汇率与资金安排",
+   "props": {
+    "desc": "FLOW-08（经营复盘、资源和组织能力更新）绑定时为 AGT-001 衡远；FLOW-03（供需）绑定时为 AGT-016 知量"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-017.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-018",
+   "@type": "nao:Scenario",
+   "label": "SCN-018 店铺账号健康与渠道规则变化",
+   "props": {
+    "desc": "FLOW-07（质量和账号重大事件）绑定时为 AGT-018 质守；FLOW-01（GMV）/FLOW-04（市场合规）绑定时以该流结果负责人为准（BVS-01"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-018.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-019",
+   "@type": "nao:Scenario",
+   "label": "SCN-019 组织、人员与绩效改进",
+   "props": {
+    "desc": "FLOW-08（经营复盘、资源和组织能力更新）绑定时为 AGT-001 衡远"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-019.md"
+   ]
+  },
+  {
+   "@id": "nao:scenario:scn-020",
+   "@type": "nao:Scenario",
+   "label": "SCN-020 数据质量、知识、系统与 AI 运行",
+   "props": {
+    "desc": "FLOW-06（需求到数据产品与业务工具）绑定时为 AGT-047 接桥；FLOW-08（经营复盘与资源更新）绑定时为 AGT-001 衡远"
+   },
+   "src": [
+    "card:org-design/scenarios/scn-020.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n10",
+   "@type": "nao:SourceDoc",
+   "label": "N10 20场景规格语料",
+   "props": {
+    "source": "internal-repo",
+    "desc": "docs/03-scenarios/SCN-001~020 v1设计规格"
+   },
+   "src": [
+    "raw:n10-scenario-specs.md"
+   ]
+  }
+ ]
+}

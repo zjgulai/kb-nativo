@@ -23,4 +23,7 @@ source: human+ai
 | N7 | AI组织变革 · 组织/岗位/管理层/生命周期 | 同仓 `docs/04-organization/`、`docs/05-agents/`、DECISIONS D-020~D-083、FACTS | 内部仓 markdown | `raw/n7-org-layer.md` | 2026-11-28 |
 | N8 | AI组织变革 · 场景/协同/自治/Playbook/实施门 | 同仓 `docs/02-strategy/`、`03-scenarios/`、`06-playbooks/`、`07-orchestration/`、`12-rollout/`、`13-prd/` | 内部仓 markdown | `raw/n8-orchestration-playbook.md` | 2026-11-28 |
 
-> raw/ 快照为蒸馏摘要（非全文转载）；权威原文以来源仓文档为准。N7/N8 为 P1 新增蒸馏快照。
+| N9 | AI组织变革 · 50 岗位逐岗位规格 | 同仓 `docs/05-agents/roles/AGT-001~050.md`（51 文件，七段式结构） | 内部仓 markdown | `raw/n9-role-specs.md` | 2026-11-28 |
+| N10 | AI组织变革 · 20 候选场景逐场景规格 | 同仓 `docs/03-scenarios/SCN-001~020.md`（v1 设计规格，八段式结构） | 内部仓 markdown | `raw/n10-scenario-specs.md` | 2026-11-28 |
+
+> raw/ 快照为蒸馏摘要（非全文转载）；权威原文以来源仓文档为准。N7/N8 为 P1 新增；N9/N10 为 P2 逐实体蒸馏快照（岗位/场景全量）。

@@ -37,11 +37,13 @@ source: human+ai
 
 已覆盖新增：四平面组织与管理层 v2、五契约+Bundle 七状态、13 条价值流（9 BVS+4 CVS）、20 候选场景目录、Case Agent/Lead-Worker/ArtifactEnvelope、八阶段协议全阶段、自治异常基线+Policy Gate/Broker/Emergency Guard、品牌增长方法论、四套实施门与当前状态。
 
-仍未覆盖（P2+ 候选）：
+## P2 已扩展（2026-11-28 第二批）
 
-- 50 岗位逐个建卡（现有名册级覆盖，岗位级 Soul/Playbook 细节未逐卡）
-- 20 场景逐个规格卡（现有目录级覆盖）
+已覆盖新增：50 岗位逐卡（`cards/org-design/roles/agt-*.md`，职责/人格/技能/协作/权限/评估全字段）、20 场景逐卡（`cards/org-design/scenarios/scn-*.md`，目的/触发/责任/闭环/授权/验收全字段）、图谱扩至 70+ 节点含 Role↔ValueStream/Scenario 全映射边。
+
+仍未覆盖（P3+ 候选）：
+
 - agent-field F1-F6 / playbook P0-P8 逐节点卡（现有方法论全景级覆盖）
 - failure-atlas 六失败模式逐卡
 - VIS-G0~G6 视觉身份资产细节、BP 经济模型参数、Magpie-Horch RP-M3/M4 适配细节
-- SCN-001~020 单场景规格全文、角色卡 AGT-001~050 逐个全文
+- 场景/岗位的更深层原文细节（输入表、基线数据、事理规则全文——卡片为结构化蒸馏非全文）

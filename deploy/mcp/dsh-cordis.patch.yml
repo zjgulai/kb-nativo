@@ -1,0 +1,15 @@
+# KB-Nativo MCP 连接片段（DSH cordis patch）
+# 用法见 docs/MCP-SETUP.md：把 - insert: 行追加进 DSH profile/bundle 的 cordis patch，
+# 并在启动 DSH 的 shell 环境中 export KB_MCP_TOKEN=<服务器下发的 dsh token>。
+# !!js 在加载期求值，不把 token 明文写进配置；缺 token 时服务器返回 401，
+# failOnStartupError:true 会让配置错误立即可见。
+- insert:
+    - id: mcp-kb-nativo
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: kb-nativo
+        transport: streamable-http
+        url: https://agent.sagegogo.com/kb/mcp/
+        headers:
+          Authorization: !!js '`Bearer ${process.env.KB_MCP_TOKEN}`'
+        failOnStartupError: true

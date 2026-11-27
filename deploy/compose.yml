@@ -39,3 +39,29 @@ services:
     # bot 无 HTTP 端口，镜像级 healthcheck 不适用；NONE 显式禁用避免误报 unhealthy
     healthcheck:
       test: ["NONE"]
+
+  # MCP server：streamable-http 单端点，Bearer token 鉴权（KB_MCP_TOKENS）
+  # 公网入口 https://agent.sagegogo.com/kb/mcp/ → nginx → 127.0.0.1:8012
+  mcp:
+    image: kb-nativo:${KB_TAG:-latest}
+    container_name: kb-nativo-mcp
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8012:8000"
+    env_file:
+      - /data/kb-nativo/mcp.env
+    environment:
+      KB_ROOT: /app/docs/knowledge/nativo-agent-qa
+      KB_MCP_LOG_DIR: /data/kb-nativo/logs
+      HOST: 0.0.0.0
+      PORT: "8000"
+    volumes:
+      # kb_feedback 写 fb-*.jsonl，与 bot 共用日志卷喂飞轮
+      - /data/kb-nativo/logs:/data/kb-nativo/logs
+    command: ["python", "-m", "kb_mcp"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request,sys;sys.exit(0 if urllib.request.urlopen('http://127.0.0.1:8000/healthz',timeout=4).status==200 else 1)"]
+      interval: 30s
+      timeout: 5s
+      start_period: 20s
+      retries: 3

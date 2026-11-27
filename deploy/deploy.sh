@@ -36,14 +36,18 @@ scp -i "$KEY" -o BatchMode=yes "$REPO_ROOT/deploy/compose.yml" "$SERVER:$REMOTE_
 ssh -i "$KEY" -o BatchMode=yes "$SERVER" \
   "cd $REMOTE_DIR && KB_TAG=$TAG docker compose up -d"
 
-echo "==> [4/6] 健康检查（workbench 容器）"
+echo "==> [4/6] 健康检查（workbench + mcp 容器）"
 sleep 3
 ssh -i "$KEY" -o BatchMode=yes "$SERVER" \
-  "curl -sf http://127.0.0.1:8011/api/health && echo && docker ps --filter name=kb-nativo --format '{{.Names}} {{.Status}}'"
+  "curl -sf http://127.0.0.1:8011/api/health && echo && curl -sf http://127.0.0.1:8012/healthz && echo && docker ps --filter name=kb-nativo --format '{{.Names}} {{.Status}}'"
+
+# mcp.env 缺失提示（env_file 缺失会让 mcp 容器起不来；token 由人工生成）
+ssh -i "$KEY" -o BatchMode=yes "$SERVER" \
+  "[ -f $DATA_DIR/mcp.env ] || echo 'WARN: $DATA_DIR/mcp.env 不存在，mcp 容器将无法启动（见 deploy/mcp.env.example）'"
 
 echo "==> [5/6] bot 容器状态（WS 长连接，日志在 /data/kb-nativo/logs）"
 ssh -i "$KEY" -o BatchMode=yes "$SERVER" \
-  "docker logs --tail 15 kb-nativo-bot 2>&1 | tail -15"
+  "docker logs --tail 15 kb-nativo-bot 2>&1 | tail -15; docker logs --tail 8 kb-nativo-mcp 2>&1 | tail -8"
 
 echo "==> [6/6] 完成"
 echo "    workbench 内网: http://127.0.0.1:8011  （公网经 agent.sagegogo.com/kb/ 反代）"

@@ -132,3 +132,20 @@ def test_scan_user_feedback_signal(exp_env):
     assert "signal: user-feedback" in text
     assert "priority: critical" in text
     assert "## 用户反馈" in text
+
+
+def test_scan_mcp_feedback_own_bucket(exp_env):
+    """channel=mcp 的外部 agent 反馈无 ref_mid，按 query 自成聚合桶。"""
+    logs, exp = exp_env
+    with (logs / "fb-2026-11-28.jsonl").open("w", encoding="utf-8") as f:
+        f.write(json.dumps({
+            "ts": "2026-11-28T10:00:00", "channel": "mcp", "consumer": "sage",
+            "query": "外部 agent 的问题", "verdict": "down", "comment": "答非所问",
+        }, ensure_ascii=False) + "\n")
+    assert ed.cmd_scan(SimpleNamespace(logs_dir=str(logs), dry_run=False)) == 0
+    cards = list(exp.glob("EXP-*.md"))
+    assert len(cards) == 1
+    text = cards[0].read_text(encoding="utf-8")
+    assert "外部 agent 的问题" in text
+    assert "signal: user-feedback" in text
+    assert "sage" in text  # consumer 归因进卡片

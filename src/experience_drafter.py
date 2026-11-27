@@ -198,7 +198,8 @@ def _render_card(exp_id: str, day: str, bucket: dict) -> str:
     if fbs:
         lines += ["", "## 用户反馈", ""]
         for fb in fbs[:10]:
-            lines.append(f"- {fb.get('ts', '')} [{fb.get('verdict')}/{fb.get('channel', '')}] "
+            who = f"/{fb['consumer']}" if fb.get("consumer") else ""
+            lines.append(f"- {fb.get('ts', '')} [{fb.get('verdict')}/{fb.get('channel', '')}{who}] "
                          f"{str(fb.get('comment') or '')[:120]}")
     lines += [
         "",
@@ -251,7 +252,8 @@ def _aggregate(recs: list[dict], graph) -> dict[str, dict]:
 def cmd_scan(args) -> int:
     logs_dir = Path(args.logs_dir) if args.logs_dir else LOGS_DIR
     recs = _load_logs(logs_dir)
-    if not recs:
+    fbs = _load_feedback(logs_dir)
+    if not recs and not fbs:
         print(f"no log records in {logs_dir}")
         return 0
 
@@ -265,15 +267,30 @@ def cmd_scan(args) -> int:
 
     buckets = _aggregate(recs, graph)
 
-    # 用户反馈：fb-*.jsonl 的 ref_mid → qa mid → 问题聚合桶
+    # 用户反馈：fb-*.jsonl 的 ref_mid → qa mid → 问题聚合桶；
+    # channel=="mcp" 的外部 agent 反馈无 ref_mid，按 query 自成桶
     mid_to_key = {mid: key for key, b in buckets.items() for mid in b.get("mids", set())}
     fb_applied = fb_orphan = 0
-    for fb in _load_feedback(logs_dir):
+    for fb in fbs:
         key = mid_to_key.get(str(fb.get("ref_mid") or ""))
-        if not key:
+        b = buckets.get(key) if key else None
+        if b is None and fb.get("channel") == "mcp" and fb.get("query"):
+            q = str(fb["query"]).strip()
+            mcp_key = _norm_question(q)
+            b = buckets.get(mcp_key)
+            if b is None:
+                b = buckets[mcp_key] = {
+                    "question": q, "occurrences": [], "signals": {},
+                    "hits": [], "graph_entities": set(),
+                    "answer_excerpt": "", "mids": set(),
+                }
+            b["occurrences"].append({
+                "ts": fb.get("ts", ""), "mid": "",
+                "chat_type": "mcp", "log": fb.get("_log", ""),
+            })
+        if b is None:
             fb_orphan += 1
             continue
-        b = buckets[key]
         if fb.get("verdict") == "up":
             b["signals"]["user-upvote"] = "low"
         else:
@@ -281,6 +298,7 @@ def cmd_scan(args) -> int:
         b.setdefault("feedbacks", []).append({
             "ts": fb.get("ts", ""), "verdict": fb.get("verdict", ""),
             "comment": fb.get("comment", ""), "channel": fb.get("channel", ""),
+            "consumer": fb.get("consumer", ""),
         })
         fb_applied += 1
     if fb_applied or fb_orphan:

@@ -53,3 +53,9 @@ source: human+ai
 ## P4 已扩展（2026-11-28 第三批）
 
 已覆盖新增：岗位资产三件套+五契约+Bundle 字段级结构、Role Playbook 十节解剖、RP-G0~G8 资产门禁、FLOW-09 路线图 P0-P4 与场景波次、试点门禁 G0-G4 现状与四数据硬缺口、Shopify SG-01~06 治理域与双轨、Magpie-Horch preset 注入 RP-M0~M7、PRD v2.3 全景、自治运营模型 v2.3（Case 装配/三模式/FLOW-07 双通道/八流程主岗位）、实施章程五工作线与成功证据。图谱扩至 174 节点/809 边（新增 s15 资产与实施分片）。
+
+## P5 已扩展（2026-11-28 第四批）
+
+已覆盖新增：方法论 × 2 产品级实证案例——`cards/methodology/sage-agentic-os-case.md`（Sage 0.2.2 对照案例：十节契约↔Sage 运行时逐节映射、已实现/文档声明分层、双向反向发现）与 `cards/methodology/mas-router-case.md`（mas_router@962e064 发源地自证：F1-F6↔代码实证映射）；DSH preset 真实形态实证（Sage patch.yml 53 行 preset 实例/owner 签认授权/remint 代际/roster 校验）已回填 `role-playbook-anatomy.md` §9 与 `preset-pipeline.md`。
+
+仍未覆盖（P3+ 候选维持）：agent-field F1-F6 / playbook P0-P8 逐节点卡；50 岗 preset blueprint JSON 逐字段卡；十节契约→preset 编译内容（Sage 侧同样未物化，属双向缺口而非库内遗漏）；Sage billing-accounts/seat-runtime-registry 等文档声明项（截至 0.2.2 未实施，不当作已上线事实）。

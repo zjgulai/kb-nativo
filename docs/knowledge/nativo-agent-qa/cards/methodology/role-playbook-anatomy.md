@@ -30,7 +30,7 @@ source: human+ai
 | 6 协同方法 | 独立模式/组队模式：Lead-Worker、ArtifactEnvelope 交接格式、禁隐式会话与转授权 | Worker 不可自行加角色/工具/范围/权限 |
 | 7 Skills、工具与记忆 | 岗位 Skills 清单/共享 Playbook 分层/可见工具类别/记忆治理 | 凭据永不进模型上下文 |
 | 8 评估与晋级 | 主指标+最小评估集（12 类）/生命周期 Draft→Evaluated→Shadow→Limited→Production→Quarantined | `production_authorized=false` 当前全量状态 |
-| 9 DSH Preset 映射 | preset_id/引用链/Prompt 层/Tool 层/Composition 层 | 真实 schema 标 `unknown` 不伪造 |
+| 9 DSH Preset 映射 | preset_id/引用链/Prompt 层/Tool 层/Composition 层 | 真实 schema 已获 DSH 实证参照（Sage 案例卡）；50 岗资产仍 blueprint_only，未核实前不生成可导入 JSON |
 | 10 验收清单 | 6 项勾选项 | 逐项可核对 |
 
 **设计意图**：Playbook 是岗位的「操作系统」——Soul 管「我是谁」、Playbook 管「我怎么做」、Blueprint 管「我在 DSH 里怎么被装配」。三者通过 Bundle 版本绑定，任何一节变更都触发新 Bundle。
@@ -38,7 +38,7 @@ source: human+ai
 ## 关键边界
 
 - Playbook 描述的是设计契约，不是运行日志；运行证据在 Case/Stage Artifact 层。
-- 第 9 节 DSH 映射目前是蓝图级——`unknown_until_target_dsh_schema_verified`，未核实 schema 前不生成可导入 JSON。
+- 第 9 节 DSH 映射目前是蓝图级——schema 参照已核实（Sage 案例卡），契约→preset 编译未开始，未完成编译验证前不生成可导入 JSON。
 - 十节结构对 50 岗一致，内容各异；共享步骤引用 `06-playbooks/` 顶层 PB-001~009 Playbook。
 
 ## 相关卡片
@@ -54,5 +54,6 @@ source: human+ai
 - 「Playbook 里能直接执行动作吗」→ 不能，第4/5节规定动作只声明 Action Intent，执行走 Policy Gate+Broker
 - 「Worker 能加自己的工具吗」→ 不能，第6节禁止自行增加角色/Skill/工具/范围/权限
 - 「Playbook 什么时候算完成」→ 第10节6项验收清单逐项核对 + Bundle 版本固定
+- 「DSH preset 真实形态什么样」→ 见 [Sage 对照案例卡](sage-agentic-os-case.md)：patch.yml preset 实例+owner 签认+remint 代际+roster 校验（截至 0.2.2）；本库 50 岗仍 blueprint_only
 
-> 溯源：`raw/n11-contract-assets.md`；原文 `docs/06-playbooks/role-playbooks/AGT-023.md`（十节样例）、`docs/06-playbooks/PLAYBOOKS.md`（PB-001~009）
+> 溯源：`raw/n11-contract-assets.md`、`raw/n14-sage-product.md`；原文 `docs/06-playbooks/role-playbooks/AGT-023.md`（十节样例）、`docs/06-playbooks/PLAYBOOKS.md`（PB-001~009）

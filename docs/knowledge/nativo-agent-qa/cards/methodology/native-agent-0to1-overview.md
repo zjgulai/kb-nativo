@@ -41,3 +41,13 @@ source: human+ai
 - 「怎么知道 Agent 做得好不好」→ eval set is the spec + 两级测试 + 分层归因
 - 「常见失败模式有哪些」→ failure-atlas 六类（机制可信≠产出可用）
 - 「多 Agent 怎么编排」→ capability-graph 实证（20 节点/15 路由/grounded answer）
+- 「方法论有产品级实证吗」→ 有两例：mas_router 发源地自证（本方法论蒸馏源仓，已上线 Feishu bot）+ Sage 独立验证场（0.2.2 内测，preset 物化机制已落地）
+
+## 相关卡片
+
+- [Sage × Playbook 0-1 标准对照案例](sage-agentic-os-case.md)
+- [mas_router × Playbook 0-1 发源地自证案例](mas-router-case.md)
+- [Role Playbook 十节契约解剖](role-playbook-anatomy.md)
+- [Preset 注入流水线](preset-pipeline.md)
+
+> 溯源：`raw/n5-agent-field.md`、`raw/n6-agent-playbook.md`（源仓 mas_router_method@962e064）；产品级实证 `raw/n14-sage-product.md`、`raw/n15-mas-router-product.md`

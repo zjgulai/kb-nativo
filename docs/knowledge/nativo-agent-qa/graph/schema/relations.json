@@ -1,8 +1,8 @@
 {
   "schema_version": "0.1.0",
   "domain": "native-agent-org",
-  "updated": "2026-11-28",
-  "note": "v0.1：沿用 AD 关系结构。通用关系保留；广告域专属移除；新增 bound_by/part_of_value_stream/produces/consumes/handles/delegates_to/validates/fails_as。",
+  "updated": "2026-11-30",
+  "note": "v0.1：沿用 AD 关系结构。通用关系保留；广告域专属移除；新增 bound_by/part_of_value_stream/produces/consumes/handles/delegates_to/validates/fails_as。v0.2 新增 instantiates（产品/组件/工单实例化落地方法论/Playbook/契约，s16 产品实证分片）。",
   "relations": [
     {
       "id": "nao:checks",
@@ -502,6 +502,22 @@
       ],
       "symmetric": false,
       "note": "组件/流程/工单的典型失败模式（failure-atlas）"
+    },
+    {
+      "id": "nao:instantiates",
+      "label": "实例化",
+      "domain": [
+        "nao:Agent",
+        "nao:AgentComponent",
+        "nao:Case"
+      ],
+      "range": [
+        "nao:Methodology",
+        "nao:Playbook",
+        "nao:Contract"
+      ],
+      "symmetric": false,
+      "note": "产品/组件/工单实例化落地某方法论/Playbook/契约（实证案例语义；区别于 implements 的规格实现）"
     }
   ]
 }

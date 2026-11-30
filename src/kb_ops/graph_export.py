@@ -26,7 +26,7 @@ _DIRECTIONAL = {
     "nao:defined_in", "nao:pending_data", "nao:belongs_to", "nao:part_of",
     "nao:involves", "nao:bound_by", "nao:part_of_value_stream", "nao:produces",
     "nao:consumes", "nao:handles", "nao:delegates_to", "nao:validates",
-    "nao:fails_as",
+    "nao:fails_as", "nao:instantiates",
 }
 
 # 节点 @type → 颜色（vis.js group）

@@ -32,3 +32,4 @@ source: human+ai
 5. **待决不当既定**：标注「待决/候选/HOLD」的内容必须保留状态标记，不得写成既定事实。
 6. **图谱同步**：新实体/关系先进 instances 分片草稿，`validate.py` PASS 后入库。
 7. **覆盖边界**：新增领域后复核 COVERAGE.md，更新「库内没有什么」。
+8. **外部实证复核触发**：Sage 发布大版本时，复核 `cards/methodology/sage-agentic-os-case.md` 的版本戳与「已实现/文档声明」分层是否仍成立；preset schema 结论变化须同步回填 `role-playbook-anatomy.md` §9 与 `preset-pipeline.md` 的 Sage 实证参照。

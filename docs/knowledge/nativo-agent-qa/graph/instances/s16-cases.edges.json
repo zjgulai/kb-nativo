@@ -1,0 +1,328 @@
+{
+ "edges": [
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:product:sage",
+   "target": "nao:src:n14",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:sage-preset-runtime",
+   "target": "nao:src:n14",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:sage-approval",
+   "target": "nao:src:n14",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:sage-mcp",
+   "target": "nao:src:n14",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:product:mas-router",
+   "target": "nao:src:n15",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:mas-consult",
+   "target": "nao:src:n15",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:mas-eval",
+   "target": "nao:src:n15",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:comp:mas-bot-gateway",
+   "target": "nao:src:n15",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:src:n14",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:sourced_from",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:src:n15",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:comp:sage-preset-runtime",
+   "target": "nao:methodology:magpie-injection",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "同构实证：Sage patch.yml 53行 dsh-agent-preset 落地 preset 注入模式；非 Magpie-Horch 编译器同一产物，十节契约层仍空白"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:comp:sage-preset-runtime",
+   "target": "nao:contract:preset-blueprint",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "sage-expert-presets.patch.yml 即 DSH preset 装配蓝图的运行时物化形态"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:product:sage",
+   "target": "nao:methodology:magpie-injection",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "产品级同构实证：preset 注入模式在独立产品中成立；内容为 53 专家 preset 非本组织 50 岗编译产物"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:comp:mas-consult",
+   "target": "nao:methodology:capability-graph",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "consult 包即 capability-graph 编排实证的代码落地（20节点/15路由/grounded answer）"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:comp:mas-eval",
+   "target": "nao:methodology:eval-spec",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "eval harness 工程化两级测试分工与 eval-set-is-the-spec 纪律"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:comp:mas-bot-gateway",
+   "target": "nao:methodology:native-agent-dev",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "bot-gateway 为 native-agent-dev 流程交付的双模生产 surface；组件级最贴近锚点"
+  },
+  {
+   "@type": "nao:instantiates",
+   "source": "nao:product:mas-router",
+   "target": "nao:methodology:native-agent-dev",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "产品级：mas_router 即 native-agent-dev 方法论的发源地实证载体（F1-F6 逐条有代码锚点）"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:methodology:magpie-injection",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:methodology:role-asset-triad",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:methodology:native-agent-dev",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:methodology:anb",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:methodology:eval-spec",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:methodology:failure-atlas",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:belongs_to",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:methodology:capability-graph",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:contract:access-contract",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "approval waterfall+grant账本+lapsed fail-closed 为 Access 契约 Action Intent/策略范围语义的产品级实证"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:contract:role-playbook",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "案例核心即十节契约↔Sage 运行时逐节映射"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:contract:preset-blueprint",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "§9 DSH映射行：preset 蓝图物化机制已实证，契约注入层仍空白"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:role:50-digital-clones",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "Sage 53专家preset(3MGT+50AGT) 与 50 岗位分身网络的对照关系；seat-registry draft 未签认，不代表 50 岗已部署"
+  },
+  {
+   "@type": "nao:involves",
+   "source": "nao:case:mas-router-case",
+   "target": "nao:concept:ai-native-org",
+   "ref": "card:methodology/mas-router-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "方法论发源地：F1-F6 蒸馏自本仓并反哺 AI Native 组织变革方案"
+  },
+  {
+   "@type": "nao:depends_on",
+   "source": "nao:case:sage-agentic-os-case",
+   "target": "nao:agentcomponent:policy-gate",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "high",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "案例以 Policy Gate+Broker 为对照锚点：approval waterfall+grant账本+lapsed fail-closed 为其 DSH 原生对应物实证；instantiates range 不含 AgentComponent，故以 depends_on 表达引用"
+  },
+  {
+   "@type": "nao:part_of_value_stream",
+   "source": "nao:product:sage",
+   "target": "nao:valuestream:cvs-supply",
+   "ref": "card:methodology/sage-agentic-os-case.md",
+   "status": "draft",
+   "confidence": "medium",
+   "freshness": "2026-11-30",
+   "last_verified": "2026-11-28",
+   "note": "产品级能力供应运行时底座对应物（preset物化≈CVS-01岗位编译/MCP≈CVS-03连接器/审批授权≈CVS-04 Release控制）；seat-registry draft 未签认"
+  }
+ ]
+}

@@ -57,3 +57,7 @@ SKOS-lite 结构化版本见 `graph/schema/terms.json`（v0.1 种子 16 条）�
 | 自治异常基线 | Autonomy Exception Baseline | 六类异常处置候选规则（待 R04-Q3） | 冻结限对象，禁整单重跑/换身份绕过 |
 | Emergency Guard | Emergency Guard | FLOW-07 模型外确定性保护通道（D-026） | 只许最小可逆暴露控制，禁恢复/扩围 |
 | 后置 HITL | Deferred HITL | 初始运行无人值守；真人介入后置设计 | 实物/资质经受控外部主体 |
+| Cordis Host | Cordis Host | DSH 运行时宿主进程，Sage 桌面端承载 preset/patch/session 的运行时层 | ≠模型本身；Sage 0.2.2 内置 DSH 0.2.2-rc.5 |
+| preset patch | preset patch | cordis `patch.yml` 插件配置行，声明式挂载 preset/工具/授权的运行时注入单元 | ≠Preset Blueprint 蓝图；Sage 实证 53 行实例 |
+| approval waterfall | approval waterfall | tools/execute 逐次审批瀑布：每个动作意图逐级过审，lapsed 不转授权 fail-closed | Policy Gate+Broker 的 DSH 原生对应物（Sage 实证） |
+| AgenticOS | AgenticOS | 桌面 Agent 操作系统形态：Electron 三层+Cordis Host+专家 preset 网络+Playbook 编排 | Sage 产品形态定位；internal 产品非公开发布 |

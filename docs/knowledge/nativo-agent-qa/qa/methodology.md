@@ -31,3 +31,15 @@ source: human+ai
 ### Q5. 知识库怎么持续更新？问了答不上的问题怎么办？
 **A**：飞轮机制——飞书问答日志+👍👎📝反馈落 JSONL，experience_drafter 按 8 种信号分类产草稿经验卡，人审后晋升为卡片修订/QA 新条/图谱边/CONFLICTS 裁决，再走摄入管道更新。库外问题 bot 会如实答「暂无可靠资料」，覆盖边界见 COVERAGE.md。
 > 溯源：`cards/methodology/kb-overview.md`；`qa/COVERAGE.md`；`UPDATING.md`
+
+### Q6. Sage 产品形态与 Playbook 0-1 是什么关系？
+**A**：Sage（0.2.2-rc.5(seed)/0.2.2 build 1，已装内测）是 Playbook 0-1 方法论的**标准对照案例**：同名不同物——Sage Playbook 是用户编排剧本（步骤+expertRef+DAG），Role Playbook 是岗位十节契约；Sage 已物化 53 个专家 preset（3MGT+50AGT）但仅含 dsh-persona 前缀，十节契约未编译，恰是 preset-pipeline RP-M3/M4 空白的镜像。已实现含 Electron 三层/Cordis Host/MCP/审批瀑布/Matter 状态机；文档声明未实施含 billing-accounts/seat-runtime-registry/settings 7 项 provider-not-wired。
+> 溯源：`cards/methodology/sage-agentic-os-case.md`；`raw/n14-sage-product.md`；术语 `nao:term:role-playbook`
+
+### Q7. Playbook 0-1 方法论有哪些产品级实证？
+**A**：两例互参——① mas_router_method@962e064 发源地自证：本方法论的蒸馏源仓（TikTok 品牌内容 Native Agent，已上线 Feishu bot），F1-F6 每条有代码锚点，150 例 eval rubric 均分 0.99；② Sage 独立验证场：同一套岗位语义在异构产品（Electron+Cordis Host）中的第二实现，preset patch/授权/roster 机制已落地。方法论从 mas_router 蒸馏出，经 Sage 反向验证岗位契约语义可映射。
+> 溯源：`cards/methodology/mas-router-case.md`、`cards/methodology/sage-agentic-os-case.md`；`raw/n14-sage-product.md`、`raw/n15-mas-router-product.md`
+
+### Q8. DSH preset 的真实形态是什么样？
+**A**：截至 Sage 0.2.2 实证——`sage-expert-presets.patch.yml` 内 53 行 dsh-agent-preset 实例（3MGT+50AGT）+ `runtime-authorization.json` owner 签认授权层 + `cordis.local.patch.yml` 挂载与 remint 代际 + session-channel preset 推断 + live roster 校验（unknown 按名拒绝）；persona 以 `dsh-persona` prefix 物化。但注意：仅物化 persona 前缀，**十节契约内容未编译**；schema 已核实≠契约已注入，本库 50 岗资产仍 blueprint_only。
+> 溯源：`cards/methodology/sage-agentic-os-case.md`、`cards/methodology/preset-pipeline.md`；`raw/n14-sage-product.md`；术语 `nao:term:preset-blueprint`

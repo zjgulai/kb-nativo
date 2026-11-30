@@ -1,0 +1,146 @@
+{
+ "nodes": [
+  {
+   "@id": "nao:src:n14",
+   "@type": "nao:SourceDoc",
+   "label": "N14 Sage 产品快照",
+   "props": {
+    "source": "internal-repo",
+    "desc": "Sage AgenticOS 产品取证快照 @0.2.2-rc.5(seed)/0.2.2 build 1（已装内测）：Electron 三层+Cordis Host(DSH 0.2.2-rc.5)+53专家preset(3MGT+50AGT)+Playbook剧本+MCP连接器+审批瀑布+Matter状态机+206状态矩阵回归"
+   },
+   "src": [
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:src:n15",
+   "@type": "nao:SourceDoc",
+   "label": "N15 mas_router 取证快照",
+   "props": {
+    "source": "internal-repo",
+    "desc": "mas_router_method@962e064 产品取证快照：TikTok品牌内容Native Agent（Recipe克隆+品牌皮肤化）；workbench+bot-gateway双surface/consult capability-graph/evals 150例"
+   },
+   "src": [
+    "raw:n15-mas-router-product.md"
+   ]
+  },
+  {
+   "@id": "nao:product:sage",
+   "@type": "nao:AgentComponent",
+   "label": "Sage AgenticOS 产品",
+   "props": {
+    "desc": "桌面 AgenticOS 产品：Electron 三层架构+Cordis Host 跑 DSH 0.2.2-rc.5；53 个专家 preset（3MGT+50AGT）；Playbook 编排剧本（步骤+expertRef+DAG）；MCP 连接器；审批瀑布；Matter 状态机；206 状态矩阵回归",
+    "version": "0.2.2-rc.5(seed)/0.2.2 build 1"
+   },
+   "src": [
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:sage-preset-runtime",
+   "@type": "nao:AgentComponent",
+   "label": "Sage preset 物化层",
+   "props": {
+    "desc": "sage-expert-presets.patch.yml 53行 dsh-agent-preset 实例物化；runtime-authorization.json owner 签认授权层；cordis.local.patch.yml remint 代际；仅 dsh-persona prefix 物化，十节契约未编译进行（RP-M3/M4 镜像空白）"
+   },
+   "src": [
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:sage-approval",
+   "@type": "nao:AgentComponent",
+   "label": "Sage 审批治理",
+   "props": {
+    "desc": "approval waterfall 逐次审批+grant 账本+lapsed 不转授权 fail-closed；Action Intent 执法的 DSH 原生对应物（Policy Gate+Broker 模式的产品级实证）"
+   },
+   "src": [
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:sage-mcp",
+   "@type": "nao:AgentComponent",
+   "label": "Sage MCP 连接器管理",
+   "props": {
+    "desc": "cordis.local.patch.yml 行级挂载 MCP 连接器；mcp/tools bridge 实报状态；Seatbelt stdio 沙箱执行"
+   },
+   "src": [
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:product:mas-router",
+   "@type": "nao:AgentComponent",
+   "label": "mas_router_method 产品",
+   "props": {
+    "desc": "TikTok 品牌内容 Native Agent：agent 产出 Recipe（爆款视频可克隆抽象）再皮肤化到单品牌；双 surface apps/workbench(Next.js+Feishu OAuth)+apps/bot-gateway(Feishu bot)；单向依赖 apps→core→shared",
+    "version": "962e064"
+   },
+   "src": [
+    "raw:n15-mas-router-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:mas-consult",
+   "@type": "nao:AgentComponent",
+   "label": "consult capability-graph",
+   "props": {
+    "desc": "packages/consult：能力图 20 节点/15 路由（文档曾写 17，实测 15 属已管理文档漂移）/grounded answer 契约/BM25 检索/portable knowledge bundle"
+   },
+   "src": [
+    "raw:n15-mas-router-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:mas-eval",
+   "@type": "nao:AgentComponent",
+   "label": "eval harness",
+   "props": {
+    "desc": "packages/evals：150 例数据集（83 真实群问+67 对抗/冲突/多轮）/确定性 rubric 均分 0.99/两级测试分工（pnpm test 验代码禁调模型 vs pnpm eval 验判断计费）"
+   },
+   "src": [
+    "raw:n15-mas-router-product.md"
+   ]
+  },
+  {
+   "@id": "nao:comp:mas-bot-gateway",
+   "@type": "nao:AgentComponent",
+   "label": "bot-gateway",
+   "props": {
+    "desc": "apps/bot-gateway Feishu surface：WebSocket 长连接（默认无公网 URL）+HTTP webhook /events 双模；幂等/per-chat 队列/mention 按 open_id 匹配/thread 会话 SQLite 持久化"
+   },
+   "src": [
+    "raw:n15-mas-router-product.md"
+   ]
+  },
+  {
+   "@id": "nao:case:sage-agentic-os-case",
+   "@type": "nao:Case",
+   "label": "Sage×Playbook 0-1 对照案例",
+   "props": {
+    "case_kind": "doc_case_study",
+    "status": "draft",
+    "desc": "文档级实证案例卡（非八阶段运行时工单）：Sage 产品形态作为 Agent Playbook 0-1 标准对照案例；十节契约↔运行时逐节映射表+双向反向发现（KB缺口/Sage缺口）；cards/methodology/sage-agentic-os-case.md"
+   },
+   "src": [
+    "card:methodology/sage-agentic-os-case.md",
+    "raw:n14-sage-product.md"
+   ]
+  },
+  {
+   "@id": "nao:case:mas-router-case",
+   "@type": "nao:Case",
+   "label": "mas_router 方法论自证案例",
+   "props": {
+    "case_kind": "doc_case_study",
+    "status": "draft",
+    "desc": "文档级实证案例卡（非八阶段运行时工单）：mas_router 作为 Agent Playbook 0-1 方法论发源地自证；F1-F6 方法论↔代码实证映射+与 Sage 案例谱系关系；cards/methodology/mas-router-case.md"
+   },
+   "src": [
+    "card:methodology/mas-router-case.md",
+    "raw:n15-mas-router-product.md"
+   ]
+  }
+ ]
+}

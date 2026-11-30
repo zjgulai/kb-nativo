@@ -5,7 +5,7 @@ module: nativo-agent-qa
 topic: mas-router-case
 status: draft
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 owner: self
 source: human+ai
 ---
@@ -43,7 +43,7 @@ TikTok 品牌内容 Native Agent——agent 产出 Recipe（可克隆的爆款�
 **发源地的「缺口」主要是方法论后来才显式化的部分**：
 
 1. **preset/Bundle 概念源仓未涉及**。判定：mas_router 的 agent 是单 runtime+工具集形态，无岗位级 preset 编译与五契约 Bundle 绑定——这部分方法论是 AI组织变革侧后补的。建议：无行动，属谱系分工而非缺陷。
-2. **模型外 Policy Gate/Execution Broker 未物化**。判定：mas_router 工具执行走 SDK allow-list+dontAsk，权限模型比 Policy Gate/Broker 粗。建议：待裁决——是否将其失败模式回灌为「权限粒度不足」案例。
+2. **模型外 Policy Gate/Execution Broker 未物化**。判定：mas_router 工具执行走 SDK allow-list+dontAsk，权限模型比 Policy Gate/Broker 粗。建议：待裁决——是否将其失败模式回灌为「权限粒度不足」案例。【归属：KB 方法论】
 3. **文档漂移已发生且被管理**（路由数 17→15 实测）。判定：与 KB「文档漂移是要管理的失败模式」一致。建议：案例卡与 overview 卡互引即可。
 
 ### 与 Sage 实证的谱系关系

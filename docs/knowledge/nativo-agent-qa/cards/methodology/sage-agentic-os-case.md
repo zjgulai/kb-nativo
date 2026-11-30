@@ -5,7 +5,7 @@ module: nativo-agent-qa
 topic: sage-agentic-os-case
 status: draft
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 owner: self
 source: human+ai
 ---
@@ -51,16 +51,18 @@ source: human+ai
 
 1. **persona 组合机制 = `dsh-persona` prefix**。判定：§9 可补运行时参照。建议：playbook-anatomy §9 已回填指针，契约文本本身不改。
 2. **Action Intent 执法 = approval waterfall + grant 账本 + lapsed 不转授权 fail-closed**。判定：Policy Gate+Broker 的 DSH 原生对应物已实证。建议：org-design 侧契约卡可引用此实证。
-3. **Bundle 版本绑定 ↔ `cordis.local.patch.yml` remint 代际**。判定：版本/回滚工程机制存在但语义未必等价 Bundle 不可变绑定。建议：待裁决——需核 remint 是否带版本固定语义。
+3. **Bundle 版本绑定 ↔ `cordis.local.patch.yml` remint 代际**。判定：版本/回滚工程机制存在但语义未必等价 Bundle 不可变绑定。建议：待裁决——需核 remint 是否带版本固定语义。【归属：双方（等价性判定）；remint 显式代际戳归 Sage owner】
 4. **roster 校验 = §3 触发边界的运行时实现**。判定：等价物已实证。
-5. **四态徽标 vs 七状态生命周期**。判定：粒度不同非等价。建议：待裁决——Sage 四态是运行健康投影，非生命周期管理。
+5. **四态徽标 vs 七状态生命周期**。判定：粒度不同非等价。建议：待裁决——Sage 四态是运行健康投影，非生命周期管理。【归属：KB 方法论】
 
 **Sage 缺口方向（方法论要求但 Sage 未物化）**：
 
-1. **十节契约未编译进行**。判定：真缺口 = RP-M3/M4 镜像。建议：待裁决——Sage preset 扩展机制已支持，缺的是契约→preset 编译内容。
-2. **ArtifactEnvelope 交接 ↔ artifact receipt 形态等价性**。判定：待核。建议：待裁决。
-3. **Policy Gate ↔ approval waterfall 等价但 grant 账本粒度 vs Access 契约五域**。判定：部分等价。建议：待裁决。
-4. **Bundle 不可变版本绑定 ↔ patch 层 remint 版本语义**。判定：待核。建议：待裁决。
+1. **十节契约未编译进行**。判定：真缺口 = RP-M3/M4 镜像。建议：待裁决——Sage preset 扩展机制已支持，缺的是契约→preset 编译内容。【归属：Sage owner】
+2. **ArtifactEnvelope 交接 ↔ artifact receipt 形态等价性**。判定：待核。建议：待裁决。【归属：双方】
+3. **Policy Gate ↔ approval waterfall 等价但 grant 账本粒度 vs Access 契约五域**。判定：部分等价。建议：待裁决。【归属：双方（Policy Gate 等价性）；grant 账本粒度归 Sage owner】
+4. **Bundle 不可变版本绑定 ↔ patch 层 remint 版本语义**。判定：待核。建议：待裁决。【归属：双方】
+
+> 待裁决项归属经产品负责人确认（2026-11-30）；归属确认 ≠ 裁决完成，实质判定仍待各责任方执行。
 
 ### 与 mas_router 实证的谱系关系
 
@@ -69,7 +71,7 @@ mas_router = 方法论发源地自证（n5/n6 蒸馏源仓）；Sage = 方法论
 ## 关键边界
 
 - Sage 为活跃开发 internal 产品（0.2.2 未公开发布）；本案例不构成 Sage roadmap。
-- seat-runtime-registry 仍 draft（draft_pending_owner_signoff），billing-accounts 等文档声明项不等于已上线。
+- seat-runtime-registry 仍 draft（draft_pending_owner_signoff），billing-accounts 等文档声明项不等于已上线；签认后是否补建 50 岗↔53 preset 映射边为待裁决项【归属：双方】。
 - Sage preset 仅物化 `dsh-persona` 前缀 ≠ 十节契约已编译；schema 已核实不等于契约已注入。
 - 「已实现/文档声明」分层以 0.2.2-rc.5(seed)/0.2.2 build 1 为准，版本升级后需复核。
 

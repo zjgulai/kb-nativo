@@ -457,6 +457,13 @@ def on_card_action(data) -> P2CardActionTriggerResponse:
     return resp
 
 
+def _capture_docs_and_ack(client: lark.Client, settings: Settings, msg, sender) -> None:
+    """定向消息中的云文档链接：抓正文 → 写 learn 记录 → 回执告知结果。"""
+    results = learn.capture_docs(settings, msg, sender)
+    if results:
+        _reply(client, msg.message_id, learn.format_doc_ack(results))
+
+
 def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot_open_id: str):
     def on_message(data: P2ImMessageReceiveV1) -> None:
         event = data.event
@@ -488,6 +495,10 @@ def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot
                 _reply(client, msg.message_id, "已收到附件，将抽取文本进入知识学习队列（不参与即时问答）。")
             elif msg.message_type not in {"text", "post"}:
                 _reply(client, msg.message_id, "暂只支持文本/富文本提问。")
+            return
+        # 消息含飞书云文档链接 → 学习采集优先于反馈/问答判定
+        if learn.extract_doc_links(msg.message_type, msg.content):
+            _executor.submit(_capture_docs_and_ack, client, settings, msg, sender)
             return
         # 回复机器人回答 → 判反馈或追问（短句+反馈词才算反馈）
         if _handle_feedback(client, msg, question):

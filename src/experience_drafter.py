@@ -38,6 +38,7 @@ SIGNAL_DEF = {
     "conflict-touch": ("graph-review", "命中冲突边实体：确认并列口径呈现是否充分"),
     "error": ("system-issue", "应答异常：查 bot 日志/LLM 配置，非知识问题"),
     "attachment-learn": ("qa-gap", "群/私聊附件已抽取文本：评审是否蒸馏为 qa/卡片"),
+    "doc-learn": ("qa-gap", "飞书云文档已抽取文本：评审是否蒸馏为 qa/卡片"),
     "chat-digest": ("coverage-review", "群聊日摘要候选（≥20条）：确认是否有可蒸馏知识点"),
 }
 PRIORITY = {"critical": 4, "high": 3, "medium": 2, "low": 1}
@@ -118,9 +119,10 @@ def _aggregate_learn(recs: list[dict]) -> dict[str, dict]:
     by_chat_day: dict[tuple[str, str], list[dict]] = {}
     for rec in recs:
         kind = rec.get("kind")
-        if kind == "attachment":
-            name = rec.get("file_name") or "(unnamed)"
-            q = f"群附件：{name}"
+        if kind in {"attachment", "doc"}:
+            sig = "doc-learn" if kind == "doc" else "attachment-learn"
+            name = rec.get("file_name") or rec.get("title") or rec.get("doc_token") or "(unnamed)"
+            q = f"云文档:{name}" if kind == "doc" else f"群附件：{name}"
             key = _norm_question(q)
             b = buckets.setdefault(key, {
                 "question": q, "occurrences": [], "signals": {},
@@ -136,15 +138,15 @@ def _aggregate_learn(recs: list[dict]) -> dict[str, dict]:
                 b["mids"].add(str(rec["mid"]))
             status = rec.get("extract_status", "")
             if status == "ok":
-                b["signals"]["attachment-learn"] = "high"
+                b["signals"][sig] = "high"
                 if rec.get("text_preview"):
                     b["answer_excerpt"] = str(rec["text_preview"])
                 if rec.get("file_path"):
                     b["answer_excerpt"] += f"\n[全文: logs/learn_files/{rec['file_path']}]"
             elif status == "image-skip":
-                b["signals"]["attachment-learn"] = "low"
+                b["signals"][sig] = "low"
             else:
-                b["signals"]["attachment-learn"] = "medium"
+                b["signals"][sig] = "medium"
         elif kind == "message":
             day = str(rec.get("ts", ""))[:10]
             key = (str(rec.get("chat_id", "")), day)

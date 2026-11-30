@@ -29,6 +29,7 @@ class Settings:
     learn_chats: str = ""
     learn_attachments: bool = True
     learn_max_file_mb: int = 10
+    learn_docs: bool = True
 
 
 def load_settings(require_lark: bool = True) -> Settings:
@@ -54,4 +55,5 @@ def load_settings(require_lark: bool = True) -> Settings:
         learn_chats=os.environ.get("LEARN_CHATS", ""),
         learn_attachments=os.environ.get("LEARN_ATTACHMENTS", "1") not in {"0", "off", "false"},
         learn_max_file_mb=int(os.environ.get("LEARN_MAX_FILE_MB", "10")),
+        learn_docs=os.environ.get("LEARN_DOCS", "1") not in {"0", "off", "false"},
     )

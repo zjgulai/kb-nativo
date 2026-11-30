@@ -352,3 +352,188 @@ class TestDrafterLearn:
     def test_chat_below_threshold_no_bucket(self):
         recs = [self._learn_rec(mid=f"m{i}") for i in range(19)]
         assert drafter._aggregate_learn(recs) == {}
+
+    def test_doc_bucket(self):
+        recs = [self._learn_rec(
+            kind="doc", title="投放 SOP", doc_type="docx",
+            extract_status="ok", text_preview="正文", file_path="d.txt",
+        )]
+        b = next(iter(drafter._aggregate_learn(recs).values()))
+        assert "投放 SOP" in b["question"]
+        assert b["signals"]["doc-learn"] == "high"
+
+    def test_doc_no_permission_medium(self):
+        recs = [self._learn_rec(
+            kind="doc", title="", doc_token="tok1", doc_type="docx",
+            extract_status="no-permission",
+        )]
+        b = next(iter(drafter._aggregate_learn(recs).values()))
+        assert b["signals"]["doc-learn"] == "medium"
+
+
+# ---------- learn：HTML 附件（W4 v2） ----------
+
+class TestHtmlExtract:
+    def test_strip_basic(self):
+        out = learn.strip_html("<p>第一段</p><p>第二段</p>")
+        assert "第一段" in out and "第二段" in out and "<" not in out
+
+    def test_strip_script_style(self):
+        out = learn.strip_html("<style>x{}</style><script>y()</script><p>正文</p>")
+        assert "正文" in out and "x{}" not in out and "y()" not in out
+
+    def test_strip_entities(self):
+        assert "A&B" in learn.strip_html("<p>A&amp;B</p>")
+
+    def test_extract_html_file(self):
+        status, text = learn.extract_file_text(
+            "page.html", "<html><body><h1>标题</h1><p>内容</p></body></html>".encode()
+        )
+        assert status == "ok" and "标题" in text and "内容" in text
+
+
+# ---------- learn：飞书云文档（W4 v2） ----------
+
+class TestDocLinks:
+    DOCX = "https://xx.feishu.cn/docx/doxbcmEtbFrbbq10nPNu8gabcef"
+    WIKI = "https://xx.feishu.cn/wiki/wikcnJLIzbAptN4cMQrQoewaLc"
+
+    def test_text_docx(self):
+        c = json.dumps({"text": f"看下这个 {self.DOCX}?from=xx"})
+        links = learn.extract_doc_links("text", c)
+        assert links == [{"doc_type": "docx", "token": "doxbcmEtbFrbbq10nPNu8gabcef",
+                          "url": self.DOCX}]
+
+    def test_text_wiki(self):
+        c = json.dumps({"text": self.WIKI})
+        assert learn.extract_doc_links("text", c)[0]["doc_type"] == "wiki"
+
+    def test_post_a_href(self):
+        body = {"content": [[{"tag": "a", "text": "文档", "href": self.DOCX}]]}
+        links = learn.extract_doc_links("post", json.dumps(body))
+        assert links[0]["doc_type"] == "docx"
+
+    def test_post_text_url(self):
+        body = {"content": [[{"tag": "text", "text": f"资料 {self.WIKI}"}]]}
+        assert learn.extract_doc_links("post", json.dumps(body))[0]["doc_type"] == "wiki"
+
+    def test_dedup(self):
+        c = json.dumps({"text": f"{self.DOCX} {self.DOCX}"})
+        assert len(learn.extract_doc_links("text", c)) == 1
+
+    def test_non_feishu_ignored(self):
+        c = json.dumps({"text": "https://example.com/docx/abc12345678"})
+        assert learn.extract_doc_links("text", c) == []
+
+    def test_unsupported_type_detected(self):
+        c = json.dumps({"text": "https://xx.feishu.cn/sheets/shtcnABC12345678"})
+        links = learn.extract_doc_links("text", c)
+        assert links[0]["doc_type"] == "sheets"
+
+    def test_no_link(self):
+        assert learn.extract_doc_links("text", json.dumps({"text": "没有链接"})) == []
+        assert learn.extract_doc_links("text", "bad-json") == []
+
+
+class TestDocApiStatus:
+    def test_ok(self):
+        assert learn._doc_api_status({"code": 0, "data": {}}) is None
+
+    def test_http_403(self):
+        assert learn._doc_api_status({"_http": 403}) == "no-permission"
+
+    def test_biz_codes(self):
+        assert learn._doc_api_status({"code": 1770032}) == "no-permission"
+        assert learn._doc_api_status({"code": 1770033}) == "too-large"
+        assert learn._doc_api_status({"code": 99991400}) == "rate-limited"
+        assert learn._doc_api_status({"code": 12345}) == "api:12345"
+
+    def test_none_resp(self):
+        assert learn._doc_api_status(None) == "api-error"
+
+
+class TestDocAck:
+    def test_ok_line(self):
+        text = learn.format_doc_ack([
+            {"doc_type": "docx", "resolved_type": "docx", "token": "t"*12,
+             "url": "u", "status": "ok", "title": "SOP", "chars": 500},
+        ])
+        assert "《SOP》" in text and "500" in text
+
+    def test_no_permission_hint(self):
+        text = learn.format_doc_ack([
+            {"doc_type": "wiki", "resolved_type": "docx", "token": "t"*12,
+             "url": "u", "status": "no-permission", "title": "", "chars": 0},
+        ])
+        assert "组织内可阅读" in text or "协作者" in text
+
+    def test_unsupported(self):
+        text = learn.format_doc_ack([
+            {"doc_type": "sheets", "resolved_type": "sheets", "token": "t"*12,
+             "url": "u", "status": "unsupported:sheets", "title": "", "chars": 0},
+        ])
+        assert "暂不支持" in text
+
+
+class TestCaptureDocs:
+    def _capture(self, settings, msg, fetch_result):
+        recs = []
+        orig_log, orig_fetch = learn._append_learn_log, learn._fetch_doc_text
+        learn._append_learn_log = recs.append
+        learn._fetch_doc_text = lambda s, t, k: fetch_result
+        try:
+            results = learn.capture_docs(settings, msg, None)
+        finally:
+            learn._append_learn_log, learn._fetch_doc_text = orig_log, orig_fetch
+        return results, recs
+
+    def _doc_msg(self, **kw):
+        c = json.dumps({"text": "https://xx.feishu.cn/docx/doxbcmEtbFrbbq10nPNu8gabcef"})
+        return _msg(content=c, **kw)
+
+    def test_learn_docs_off(self):
+        ok, _ = self._capture(
+            _settings(learn_docs=False), self._doc_msg(),
+            {"status": "ok", "text": "x", "title": "t", "resolved_type": "docx"},
+        )
+        assert ok == []
+
+    def test_no_links(self):
+        ok, recs = self._capture(
+            _settings(), _msg(content=json.dumps({"text": "无链接"})),
+            {"status": "ok", "text": "x", "title": "t", "resolved_type": "docx"},
+        )
+        assert ok == [] and recs == []
+
+    def test_docx_ok(self):
+        results, recs = self._capture(
+            _settings(), self._doc_msg(),
+            {"status": "ok", "text": "正文内容", "title": "投放SOP", "resolved_type": "docx"},
+        )
+        assert results[0]["status"] == "ok" and results[0]["chars"] == 4
+        rec = recs[0]
+        assert rec["kind"] == "doc" and rec["title"] == "投放SOP"
+        assert rec["extract_status"] == "ok" and "text_preview" in rec
+
+    def test_no_permission_recorded(self):
+        results, recs = self._capture(
+            _settings(), self._doc_msg(),
+            {"status": "no-permission", "text": "", "title": "", "resolved_type": "docx"},
+        )
+        assert results[0]["status"] == "no-permission"
+        assert recs[0]["extract_status"] == "no-permission"
+
+    def test_capture_message_with_link(self):
+        """群消息含文档链接 → 消息与文档两条 learn 记录。"""
+        recs = []
+        orig_log, orig_fetch = learn._append_learn_log, learn._fetch_doc_text
+        learn._append_learn_log = recs.append
+        learn._fetch_doc_text = lambda s, t, k: {
+            "status": "ok", "text": "正文", "title": "T", "resolved_type": "docx"}
+        try:
+            ok = learn.capture_message(_settings(learn_scope="all"), self._doc_msg())
+        finally:
+            learn._append_learn_log, learn._fetch_doc_text = orig_log, orig_fetch
+        assert ok is True
+        kinds = {r["kind"] for r in recs}
+        assert kinds == {"message", "doc"}

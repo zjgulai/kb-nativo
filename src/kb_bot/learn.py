@@ -109,7 +109,7 @@ def capture_message(settings: Settings, msg, sender=None) -> bool:
     if mt in ATTACHMENT_TYPES:
         if not settings.learn_attachments:
             return False
-        return _capture_attachment(settings, msg, sender)
+        return capture_attachment(settings, msg, sender) is not None
     text = extract_text(mt, getattr(msg, "content", "") or "")
     if text:
         rec = _base_record(msg, sender)
@@ -247,7 +247,8 @@ def extract_file_text(name: str, data: bytes) -> tuple[str, str]:
         return f"error:{exc}", ""
 
 
-def _capture_attachment(settings: Settings, msg, sender) -> bool:
+def capture_attachment(settings: Settings, msg, sender) -> dict | None:
+    """附件采集：下载 → 抽取 → 写 learn 记录并返回该记录 dict。"""
     content = getattr(msg, "content", "") or ""
     mid = getattr(msg, "message_id", "") or ""
     mt = getattr(msg, "message_type", "")
@@ -258,27 +259,92 @@ def _capture_attachment(settings: Settings, msg, sender) -> bool:
     if not file_key:
         rec["extract_status"] = "no-key"
         _append_learn_log(rec)
-        return True
+        return rec
     if mt == "image":
         # v1 无 OCR：只记元数据不下载，图片学习待后续迭代
         rec["extract_status"] = "image-skip"
         _append_learn_log(rec)
-        return True
+        return rec
 
     data = _download_resource(settings, mid, file_key, rtype)
     if data is None:
         rec["extract_status"] = "download-failed"
         _append_learn_log(rec)
-        return True
+        return rec
     if len(data) > settings.learn_max_file_mb * 1024 * 1024:
         rec["extract_status"] = f"too-large:{len(data)}"
         _append_learn_log(rec)
-        return True
+        return rec
 
     status, text = extract_file_text(file_name, data)
     _record_extract(rec, status, text, file_name)
     _append_learn_log(rec)
-    return True
+    return rec
+
+
+def status_desc(status: str) -> str:
+    """抽取状态 → 用户面中文描述（附件回执/学习意图回复共用）。"""
+    if status == "ok":
+        return "已抽取文本进入知识学习队列"
+    if status == "image-skip":
+        return "已记录（图片暂不做 OCR）"
+    if status == "no-permission":
+        return "无阅读权限，请把权限设为「组织内可阅读」或加我为协作者"
+    if status == "rate-limited":
+        return "接口限频，稍后重发即可"
+    if status.startswith("too-large"):
+        return "超出大小上限，暂不能抽取"
+    if status.startswith("unsupported"):
+        return "暂不支持该类型（支持 pdf/docx/xlsx/pptx/html/txt/md/csv/json 及 docx/wiki 云文档）"
+    if status.startswith("api:") or status.startswith("error:"):
+        return "抽取失败，可稍后重发"
+    if status in {"no-key", "download-failed"}:
+        return "下载失败，可重发试试"
+    return status or "已记录"
+
+
+def attachment_ack_text(rec: dict) -> str:
+    name = rec.get("file_name") or "附件"
+    return f"已收到《{name}》：{status_desc(rec.get('extract_status', ''))}。"
+
+
+LEARN_GUIDE_TEXT = (
+    "可以把材料直接发给我，我会抽取进入知识学习队列：\n"
+    "· 文件附件：pdf / docx / xlsx / pptx / html / txt / md / csv / json（私聊或群里发均可）\n"
+    "· 飞书云文档链接：docx / wiki（需我能阅读）\n"
+    "另外群内日常聊天内容我也会持续沉淀为学习素材。"
+)
+
+
+def recent_captures(chat_id: str, kinds=("attachment", "doc"),
+                    within_sec: int = 600, limit: int = 3) -> list[dict]:
+    """今天 learn 日志中同 chat 最近的附件/文档采集记录（倒序，至多 limit 条）。"""
+    path = _LOG_DIR / f"learn-{datetime.date.today().isoformat()}.jsonl"
+    if not path.exists():
+        return []
+    try:
+        lines = path.read_text(encoding="utf-8").splitlines()
+    except Exception:
+        return []
+    now = datetime.datetime.now().timestamp()
+    out = []
+    for line in reversed(lines):
+        try:
+            rec = json.loads(line)
+        except json.JSONDecodeError:
+            continue
+        if rec.get("chat_id") != chat_id or rec.get("kind") not in kinds:
+            continue
+        try:
+            ts = datetime.datetime.fromisoformat(rec.get("ts", "")).timestamp()
+        except ValueError:
+            continue
+        if now - ts > within_sec:
+            break
+        out.append(rec)
+        if len(out) >= limit:
+            break
+    return out
 
 
 def _record_extract(rec: dict, status: str, text: str, label: str) -> None:

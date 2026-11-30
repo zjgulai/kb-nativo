@@ -537,3 +537,91 @@ class TestCaptureDocs:
         assert ok is True
         kinds = {r["kind"] for r in recs}
         assert kinds == {"message", "doc"}
+
+
+# ---------- learn：学习意图与回执（W4 v3） ----------
+
+class TestLearnRequest:
+    @pytest.mark.parametrize("q", [
+        "学习一下这本书", "学习一下这份文件", "学一下这个", "学习一下整个群的聊天记录",
+        "帮我记住这个结论", "学习一下这份指南", "学习一下", "录入这份资料",
+    ])
+    def test_learn_intent(self, q):
+        assert textops.is_learn_request(q) is True
+
+    @pytest.mark.parametrize("q", [
+        "学习 Native Agent 方法论", "这本书讲什么", "学习资料推荐什么书比较好",
+        "八阶段协同协议是什么", "", "学 Python 的路线应该怎么规划比较好",
+    ])
+    def test_not_learn_intent(self, q):
+        assert textops.is_learn_request(q) is False
+
+
+class TestAckText:
+    def test_ok(self):
+        t = learn.attachment_ack_text({"file_name": "a.pdf", "extract_status": "ok"})
+        assert "a.pdf" in t and "学习队列" in t
+
+    def test_download_failed(self):
+        t = learn.attachment_ack_text({"file_name": "a.pdf", "extract_status": "download-failed"})
+        assert "下载失败" in t
+
+    def test_unsupported(self):
+        t = learn.attachment_ack_text({"file_name": "a.exe", "extract_status": "unsupported"})
+        assert "暂不支持" in t
+
+    def test_status_desc_no_permission(self):
+        assert "组织内可阅读" in learn.status_desc("no-permission")
+
+
+class TestRecentCaptures:
+    def _write_log(self, tmp_path, recs):
+        learn_dir = tmp_path
+        day = learn.datetime.date.today().isoformat()
+        (learn_dir / f"learn-{day}.jsonl").write_text(
+            "\n".join(json.dumps(r) for r in recs), encoding="utf-8")
+
+    def _rec(self, **kw):
+        base = {"ts": learn.datetime.datetime.now().isoformat(timespec="seconds"),
+                "mid": "m", "chat_id": "oc_1", "kind": "attachment",
+                "file_name": "a.pdf", "extract_status": "ok"}
+        base.update(kw)
+        return base
+
+    def test_recent_found(self, tmp_path):
+        orig = learn._LOG_DIR
+        learn._LOG_DIR = tmp_path
+        try:
+            self._write_log(tmp_path, [self._rec(), self._rec(kind="message", text="hi")])
+            out = learn.recent_captures("oc_1")
+        finally:
+            learn._LOG_DIR = orig
+        assert len(out) == 1 and out[0]["kind"] == "attachment"
+
+    def test_other_chat_excluded(self, tmp_path):
+        orig = learn._LOG_DIR
+        learn._LOG_DIR = tmp_path
+        try:
+            self._write_log(tmp_path, [self._rec(chat_id="oc_other")])
+            assert learn.recent_captures("oc_1") == []
+        finally:
+            learn._LOG_DIR = orig
+
+    def test_no_log_file(self, tmp_path):
+        orig = learn._LOG_DIR
+        learn._LOG_DIR = tmp_path
+        try:
+            assert learn.recent_captures("oc_1") == []
+        finally:
+            learn._LOG_DIR = orig
+
+    def test_old_entries_skipped(self, tmp_path):
+        orig = learn._LOG_DIR
+        learn._LOG_DIR = tmp_path
+        try:
+            old = (learn.datetime.datetime.now() - learn.datetime.timedelta(hours=2)
+                   ).isoformat(timespec="seconds")
+            self._write_log(tmp_path, [self._rec(ts=old)])
+            assert learn.recent_captures("oc_1", within_sec=600) == []
+        finally:
+            learn._LOG_DIR = orig

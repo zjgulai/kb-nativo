@@ -36,6 +36,25 @@ TERM_MAP = [
 DOWN_MARKS = ("不对", "错", "有误", "👎", "❌", "错误")
 UP_MARKS = ("👍", "有用", "正确", "✅", "好评", "不错")
 
+# 学习意图：用户说「学习一下这份文件/这本书」是投喂请求不是问题。
+# 双通道判定——「动词+一下」口语结构；或祈使动词开头 + 指向词（这/群里/文件…），
+# 「资料/书」等泛名词不算指向，避免误吞「学习资料推荐什么书」这类真问题。
+LEARN_YIXIA_RE = re.compile(r"(学习|学|记|整理)(一下|下)")
+_LEARN_VERB_RE = re.compile(r"^(?:请|帮我|麻烦|可以|你能|你可以|你)?\s*(学习|学|记住|录入|吸收|收录|归档|整理)")
+LEARN_DEIXIS = (
+    "这", "那份", "上面", "前面", "刚才", "刚", "群里", "群",
+    "记录", "文件", "文档", "链接", "云文档", "pdf",
+)
+
+
+def is_learn_request(question: str) -> bool:
+    q = question.strip()
+    if not q or len(q) > 30:
+        return False
+    if LEARN_YIXIA_RE.search(q):
+        return True
+    return bool(_LEARN_VERB_RE.match(q) and any(d in q for d in LEARN_DEIXIS))
+
 
 def classify_feedback(text: str) -> tuple[str, str]:
     """把回复文本判成 (verdict, comment)。down 优先于 up（"不对"含"对"）。"""

@@ -39,6 +39,7 @@ from .textops import (
     classify_feedback as _classify_feedback,
     effective_query as _effective_query,
     is_feedback_reply as _is_feedback_reply,
+    is_learn_request as _is_learn_request,
     session_key as _session_key,
     sources_from_hits as _sources_from_hits,
 )
@@ -464,6 +465,28 @@ def _capture_docs_and_ack(client: lark.Client, settings: Settings, msg, sender) 
         _reply(client, msg.message_id, learn.format_doc_ack(results))
 
 
+def _capture_attachment_and_ack(client: lark.Client, settings: Settings, msg, sender) -> None:
+    """附件采集后按真实抽取状态回执（私聊与群非定向共用）。"""
+    rec = learn.capture_attachment(settings, msg, sender)
+    if rec is not None:
+        _reply(client, msg.message_id, learn.attachment_ack_text(rec))
+
+
+def _handle_learn_request(client: lark.Client, settings: Settings, msg, sender) -> None:
+    """「学习一下这份文件/这本书」意图：优先回执最近已采集的材料，否则给投喂指引。"""
+    recent = learn.recent_captures(getattr(msg, "chat_id", "") or "")
+    if recent:
+        parts = [
+            f"《{r.get('file_name') or r.get('title') or '材料'}》"
+            f"{learn.status_desc(r.get('extract_status', ''))}"
+            for r in recent
+        ]
+        _reply(client, msg.message_id,
+               "刚收到的材料：" + "；".join(parts) + "。后续直接把文件或文档链接发我即可。")
+        return
+    _reply(client, msg.message_id, learn.LEARN_GUIDE_TEXT)
+
+
 def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot_open_id: str):
     def on_message(data: P2ImMessageReceiveV1) -> None:
         event = data.event
@@ -482,8 +505,12 @@ def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot
             return
         directed = _should_answer(msg, bot_open_id)
         if not directed:
-            # 非定向消息（群聊全部消息需开放平台「获取群组中所有消息」权限）→ 学习采集
-            _executor.submit(learn.capture_message, settings, msg, sender)
+            if msg.message_type in learn.ATTACHMENT_TYPES:
+                # 群附件也回执——静默采集会让用户以为没收到
+                _executor.submit(_capture_attachment_and_ack, client, settings, msg, sender)
+            else:
+                # 非定向消息（群聊全部消息需开放平台「获取群组中所有消息」权限）→ 学习采集
+                _executor.submit(learn.capture_message, settings, msg, sender)
             return
         question = _extract_text(msg.message_type, msg.content)
         if question:
@@ -491,14 +518,17 @@ def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot
             question = re.sub(r"@_user_\d+\s*", "", question).strip()
         if not question:
             if msg.message_type in learn.ATTACHMENT_TYPES:
-                _executor.submit(learn.capture_message, settings, msg, sender)
-                _reply(client, msg.message_id, "已收到附件，将抽取文本进入知识学习队列（不参与即时问答）。")
+                _executor.submit(_capture_attachment_and_ack, client, settings, msg, sender)
             elif msg.message_type not in {"text", "post"}:
                 _reply(client, msg.message_id, "暂只支持文本/富文本提问。")
             return
         # 消息含飞书云文档链接 → 学习采集优先于反馈/问答判定
         if learn.extract_doc_links(msg.message_type, msg.content):
             _executor.submit(_capture_docs_and_ack, client, settings, msg, sender)
+            return
+        # 「学习一下这份文件」类投喂意图 → 回执已采集材料或给投喂指引，不走问答
+        if _is_learn_request(question):
+            _executor.submit(_handle_learn_request, client, settings, msg, sender)
             return
         # 回复机器人回答 → 判反馈或追问（短句+反馈词才算反馈）
         if _handle_feedback(client, msg, question):

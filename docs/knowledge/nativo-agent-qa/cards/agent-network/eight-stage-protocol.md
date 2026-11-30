@@ -3,9 +3,9 @@ title: 八阶段协同协议（STG-01~08 产物门禁流）
 doc_type: knowledge
 module: nativo-agent-qa
 topic: agent-network-eight-stage
-status: draft
+status: stable
 created: 2026-11-28
-updated: 2026-11-28
+updated: 2026-11-30
 owner: self
 source: human+ai
 ---
@@ -18,7 +18,7 @@ source: human+ai
 
 ## 系统解答
 
-全部 9 条价值流+20 个候选场景共用同一协议（D-024，ADR-0006）。相邻阶段可在同一次模型回合完成，但每阶段产物+Stage Acceptance Record 必须分别落 Case/Event Ledger。
+全部 9 条业务经营价值流（另含 4 条能力供应流）+20 个候选场景共用同一协议（D-024，ADR-0006）。相邻阶段可在同一次模型回合完成，但每阶段产物+Stage Acceptance Record 必须分别落 Case/Event Ledger。
 
 | 阶段 | 主体 | 正式产物 | 最低接收条件 |
 |------|------|---------|-------------|

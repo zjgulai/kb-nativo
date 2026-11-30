@@ -59,3 +59,7 @@ source: human+ai
 已覆盖新增：方法论 × 2 产品级实证案例——`cards/methodology/sage-agentic-os-case.md`（Sage 0.2.2 对照案例：十节契约↔Sage 运行时逐节映射、已实现/文档声明分层、双向反向发现）与 `cards/methodology/mas-router-case.md`（mas_router@962e064 发源地自证：F1-F6↔代码实证映射）；DSH preset 真实形态实证（Sage patch.yml 53 行 preset 实例/owner 签认授权/remint 代际/roster 校验）已回填 `role-playbook-anatomy.md` §9 与 `preset-pipeline.md`。
 
 仍未覆盖（P3+ 候选维持）：agent-field F1-F6 / playbook P0-P8 逐节点卡；50 岗 preset blueprint JSON 逐字段卡；十节契约→preset 编译内容（Sage 侧同样未物化，属双向缺口而非库内遗漏）；Sage billing-accounts/seat-runtime-registry 等文档声明项（截至 0.2.2 未实施，不当作已上线事实）。
+
+## P6 已扩展（2026-11-30 第五批）
+
+已覆盖新增：本地数据根 × 服务器 MCP 信任边界口径（qa/methodology.md Q9，以本部署为一手实证）；卡片定稿标准与引用热度驱动定稿机制（REVIEW.md）；价值流口径统一为「9 业务经营流 + 4 能力供应流」（修正 ai-native-org-overview/eight-stage-protocol/kb-overview 三卡，CONFLICTS.md 已登记）；群聊与附件学习采集信号接入飞轮（learn-*.jsonl → EXP 草稿，bot 侧 LEARN_SCOPE 门控）。

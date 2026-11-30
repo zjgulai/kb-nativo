@@ -8,10 +8,46 @@ https://agent.sagegogo.com/kb/mcp/。鉴权在 ConsumerAuthMiddleware
 
 from __future__ import annotations
 
+import datetime
+import json
+import sys
+import time
 from pathlib import Path
 
 from . import tools
 from .auth import current_consumer
+
+
+def _log_call(log_dir: Path, tool: str, started: float, status: str) -> None:
+    """per-consumer 调用遥测：mcp-YYYY-MM-DD.jsonl，与 qa/fb 同卷喂飞轮。"""
+    try:
+        log_dir.mkdir(parents=True, exist_ok=True)
+        rec = {
+            "ts": datetime.datetime.now().isoformat(timespec="seconds"),
+            "channel": "mcp",
+            "consumer": current_consumer.get() or "unknown",
+            "tool": tool,
+            "latency_ms": int((time.monotonic() - started) * 1000),
+            "status": status,
+        }
+        day = datetime.date.today().isoformat()
+        with (log_dir / f"mcp-{day}.jsonl").open("a", encoding="utf-8") as f:
+            f.write(json.dumps(rec, ensure_ascii=False) + "\n")
+    except Exception as exc:
+        print(f"[mcp log failed] {exc}", file=sys.stderr)
+
+
+def _timed(log_dir: Path, tool: str, fn, *args, **kwargs):
+    """执行 fn 并记录遥测；异常时 status=error 后原样抛出。"""
+    t0 = time.monotonic()
+    status = "ok"
+    try:
+        return fn(*args, **kwargs)
+    except Exception:
+        status = "error"
+        raise
+    finally:
+        _log_call(log_dir, tool, t0, status)
 
 INSTRUCTIONS = """KB-Nativo 是 AI Native 组织知识库（50 Agent 网络 / 岗位契约 / 场景规格 /
 实施路径）。使用约定：
@@ -50,7 +86,7 @@ def build_server(kb_root: Path, log_dir: Path):
             kind: 可选过滤 card|qa|glossary
             limit: 返回条数，默认 5，上限 10
         """
-        return tools.kb_search(kb_root, query, kind=kind, limit=limit)
+        return _timed(log_dir, "kb_search", tools.kb_search, kb_root, query, kind=kind, limit=limit)
 
     @mcp.tool()
     def kb_read(path: str) -> str:
@@ -60,7 +96,7 @@ def build_server(kb_root: Path, log_dir: Path):
             path: KB 根目录相对路径，如 cards/org-design/four-plane-org.md、
                   qa/org-design.md、INDEX.md。仅 cards/、qa/、根级 *.md 可读。
         """
-        return tools.kb_read(kb_root, path)
+        return _timed(log_dir, "kb_read", tools.kb_read, kb_root, path)
 
     @mcp.tool()
     def kb_graph(query: str) -> str:
@@ -72,12 +108,12 @@ def build_server(kb_root: Path, log_dir: Path):
         Args:
             query: 含实体名的问题，如 "AGT-023 自航"、"FLOW-09 试点门禁"
         """
-        return tools.kb_graph(kb_root, query)
+        return _timed(log_dir, "kb_graph", tools.kb_graph, kb_root, query)
 
     @mcp.tool()
     def kb_health() -> str:
         """知识库健康与规模：chunk/卡片/QA/图谱计数、audit 状态。"""
-        return tools.kb_health(kb_root)
+        return _timed(log_dir, "kb_health", tools.kb_health, kb_root)
 
     @mcp.tool()
     def kb_feedback(query: str, verdict: str, comment: str = "",
@@ -90,7 +126,8 @@ def build_server(kb_root: Path, log_dir: Path):
             comment: 补充说明（down/comment 建议填写）
             tool_used: 主要用过的工具名，如 kb_search
         """
-        return tools.kb_feedback(
+        return _timed(
+            log_dir, "kb_feedback", tools.kb_feedback,
             kb_root, log_dir, query, verdict,
             comment=comment, tool_used=tool_used,
             consumer=current_consumer.get() or "unknown",

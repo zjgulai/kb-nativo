@@ -43,3 +43,11 @@ source: human+ai
 ### Q8. DSH preset 的真实形态是什么样？
 **A**：截至 Sage 0.2.2 实证——`sage-expert-presets.patch.yml` 内 53 行 dsh-agent-preset 实例（3MGT+50AGT）+ `runtime-authorization.json` owner 签认授权层 + `cordis.local.patch.yml` 挂载与 remint 代际 + session-channel preset 推断 + live roster 校验（unknown 按名拒绝）；persona 以 `dsh-persona` prefix 物化。但注意：仅物化 persona 前缀，**十节契约内容未编译**；schema 已核实≠契约已注入，本库 50 岗资产仍 blueprint_only。
 > 溯源：`cards/methodology/sage-agentic-os-case.md`、`cards/methodology/preset-pipeline.md`；`raw/n14-sage-product.md`；术语 `nao:term:preset-blueprint`
+
+### Q9. 本地数据根 + Host 执行层 + 服务器 MCP 知识库的架构下，权限和审批应该放在哪一层？
+**A**：放业务控制层——不在 Host 执行层，也不在 MCP 知识侧。方法论口径：模型只提 Action Intent，Policy Gate 判定、Execution Broker 执行、回执链留痕；Host（底座运行时）只管执行，不管授权。
+
+本库自身部署即该架构的一手实证：飞书 bot 走 WS 长连接纯出站、无公网入端口；MCP 是只读知识面——5 个工具（kb_search/kb_read/kb_graph/kb_health/kb_feedback），Bearer token 按消费方签发（KB_MCP_TOKENS），知识本体不可经 MCP 写；kb_feedback 只落 fb-*.jsonl 日志卷。公网经 nginx 反代到 127.0.0.1:8012。
+
+信任边界=只读投影：本地数据根（SQLite/文件/原始语料）不出本地域，MCP 只暴露已蒸馏知识；MCP 侧需要的控制只有 token 签发/吊销与按消费方的调用遥测。业务动作的授权（谁能改什么）仍由部署侧的 Policy Gate/Broker 持有，不因知识上云而下放。
+> 溯源：`cards/methodology/implementation-charter.md`；部署实证 `deploy/compose.yml`、`src/kb_mcp/auth.py`（token→consumer 归因）

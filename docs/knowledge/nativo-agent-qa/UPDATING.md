@@ -33,3 +33,29 @@ source: human+ai
 6. **图谱同步**：新实体/关系先进 instances 分片草稿，`validate.py` PASS 后入库。
 7. **覆盖边界**：新增领域后复核 COVERAGE.md，更新「库内没有什么」。
 8. **外部实证复核触发**：Sage 发布大版本时，复核 `cards/methodology/sage-agentic-os-case.md` 的版本戳与「已实现/文档声明」分层是否仍成立；preset schema 结论变化须同步回填 `role-playbook-anatomy.md` §9 与 `preset-pipeline.md` 的 Sage 实证参照。
+
+## 卡片定稿：引用热度重算
+
+定稿标准与节奏见 REVIEW.md「定稿标准」。热度数据在服务器 `/data/kb-nativo/logs/qa-*.jsonl`，重算：
+
+```bash
+# 本地：先回流日志摘要再统计（覆盖近 200 行/文件）
+./deploy/deploy.sh pull
+python3 -c "
+import json, glob, collections
+cnt = collections.Counter()
+for f in glob.glob('staging/logs/server-tail-*.txt'):
+    for line in open(f):
+        if not line.startswith('{'):
+            continue
+        for h in json.loads(line).get('hits', []):
+            s = h.get('source', '')
+            if s.startswith('cards/'):
+                cnt[s] += 1
+for s, n in cnt.most_common(15):
+    print(f'{n:4d}  {s}')
+"
+# 全量口径：SSH 到服务器对 /data/kb-nativo/logs/qa-*.jsonl 跑同一统计
+```
+
+统计结果回填 REVIEW.md 热度快照表，按表定稿 top-N。

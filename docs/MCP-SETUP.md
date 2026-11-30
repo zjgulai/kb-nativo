@@ -100,3 +100,9 @@ Claude Code / Codex 等支持 remote MCP + headers 的客户端同理。
 - `kb_feedback` 与飞书 bot 共用 `fb-*.jsonl`；`experience_drafter scan`
   会把 `channel:"mcp"` 记录按 query 自成聚合桶进飞轮
 - MCP 调用不写 qa 日志（防噪声）；访问审计靠 nginx access log + 限流
+
+## 实测记录（2026-11-30）
+
+公网端点全链路已验证（`initialize` → `mcp-session-id` → `notifications/initialized` → `tools/call kb_search`）：Bearer `sage` token 鉴权通过，`kb_search("八阶段协同协议")` 返回真实命中片段（score ≥20，含来源路径）。带 token 的即贴即用连接器副本在本地 `~/Desktop/kb-nativo-mcp-connector.json`（chmod 600，未入仓）。
+
+调用遥测：每次工具调用记 `mcp-YYYY-MM-DD.jsonl`（consumer/tool/latency_ms/status），与 qa/fb 同卷，供飞轮与用量分析。

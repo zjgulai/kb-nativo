@@ -20,7 +20,15 @@ class Settings:
     kb_root: Path
     retrieve_top_k: int = 5
     llm_timeout: float = 60.0
-    max_answer_chars: int = 1200
+    max_answer_chars: int = 4000
+    llm_max_tokens: int = 4000
+    session_turns: int = 3
+    session_ttl_sec: float = 1800.0
+    kb_reload_interval: float = 60.0
+    learn_scope: str = "off"
+    learn_chats: str = ""
+    learn_attachments: bool = True
+    learn_max_file_mb: int = 10
 
 
 def load_settings(require_lark: bool = True) -> Settings:
@@ -37,5 +45,13 @@ def load_settings(require_lark: bool = True) -> Settings:
         kb_root=Path(os.environ.get("KB_ROOT", str(DEFAULT_KB_ROOT))),
         retrieve_top_k=int(os.environ.get("RETRIEVE_TOP_K", "5")),
         llm_timeout=float(os.environ.get("LLM_TIMEOUT", "60")),
-        max_answer_chars=int(os.environ.get("MAX_ANSWER_CHARS", "1200")),
+        max_answer_chars=int(os.environ.get("MAX_ANSWER_CHARS", "4000")),
+        llm_max_tokens=int(os.environ.get("LLM_MAX_TOKENS", "4000")),
+        session_turns=int(os.environ.get("SESSION_TURNS", "3")),
+        session_ttl_sec=float(os.environ.get("SESSION_TTL_SEC", "1800")),
+        kb_reload_interval=float(os.environ.get("KB_RELOAD_INTERVAL", "60")),
+        learn_scope=os.environ.get("LEARN_SCOPE", "off").strip().lower(),
+        learn_chats=os.environ.get("LEARN_CHATS", ""),
+        learn_attachments=os.environ.get("LEARN_ATTACHMENTS", "1") not in {"0", "off", "false"},
+        learn_max_file_mb=int(os.environ.get("LEARN_MAX_FILE_MB", "10")),
     )

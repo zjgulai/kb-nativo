@@ -37,6 +37,8 @@ SIGNAL_DEF = {
     "boundary-answer": ("coverage-review", "答案触边界声明：核对 COVERAGE.md，该扩则补源蒸馏"),
     "conflict-touch": ("graph-review", "命中冲突边实体：确认并列口径呈现是否充分"),
     "error": ("system-issue", "应答异常：查 bot 日志/LLM 配置，非知识问题"),
+    "attachment-learn": ("qa-gap", "群/私聊附件已抽取文本：评审是否蒸馏为 qa/卡片"),
+    "chat-digest": ("coverage-review", "群聊日摘要候选（≥20条）：确认是否有可蒸馏知识点"),
 }
 PRIORITY = {"critical": 4, "high": 3, "medium": 2, "low": 1}
 
@@ -92,6 +94,79 @@ def _load_feedback(logs_dir: Path) -> list[dict]:
             rec["_log"] = str(path)
             recs.append(rec)
     return recs
+
+
+def _load_learn(logs_dir: Path) -> list[dict]:
+    recs = []
+    for path in sorted(logs_dir.glob("learn-*.jsonl")):
+        for line in path.read_text(encoding="utf-8").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            try:
+                rec = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            rec["_log"] = str(path)
+            recs.append(rec)
+    return recs
+
+
+def _aggregate_learn(recs: list[dict]) -> dict[str, dict]:
+    """learn-*.jsonl → 伪问题桶：附件按文件名幂等；群消息按 (chat,日) ≥20 条成摘要桶。"""
+    buckets: dict[str, dict] = {}
+    by_chat_day: dict[tuple[str, str], list[dict]] = {}
+    for rec in recs:
+        kind = rec.get("kind")
+        if kind == "attachment":
+            name = rec.get("file_name") or "(unnamed)"
+            q = f"群附件：{name}"
+            key = _norm_question(q)
+            b = buckets.setdefault(key, {
+                "question": q, "occurrences": [], "signals": {},
+                "hits": [], "graph_entities": set(),
+                "answer_excerpt": "", "mids": set(),
+            })
+            b["occurrences"].append({
+                "ts": rec.get("ts", ""), "mid": rec.get("mid", ""),
+                "chat_type": f"{rec.get('chat_type', '')}:{rec.get('extract_status', '')}",
+                "log": rec.get("_log", ""),
+            })
+            if rec.get("mid"):
+                b["mids"].add(str(rec["mid"]))
+            status = rec.get("extract_status", "")
+            if status == "ok":
+                b["signals"]["attachment-learn"] = "high"
+                if rec.get("text_preview"):
+                    b["answer_excerpt"] = str(rec["text_preview"])
+                if rec.get("file_path"):
+                    b["answer_excerpt"] += f"\n[全文: logs/learn_files/{rec['file_path']}]"
+            elif status == "image-skip":
+                b["signals"]["attachment-learn"] = "low"
+            else:
+                b["signals"]["attachment-learn"] = "medium"
+        elif kind == "message":
+            day = str(rec.get("ts", ""))[:10]
+            key = (str(rec.get("chat_id", "")), day)
+            by_chat_day.setdefault(key, []).append(rec)
+    for (cid, day), msgs in by_chat_day.items():
+        if len(msgs) < 20:
+            continue
+        q = f"群聊摘要:{cid} {day}（{len(msgs)} 条）"
+        key = _norm_question(q)
+        b = buckets.setdefault(key, {
+            "question": q, "occurrences": [], "signals": {},
+            "hits": [], "graph_entities": set(),
+            "answer_excerpt": "", "mids": set(),
+        })
+        for m in msgs[:50]:
+            b["occurrences"].append({
+                "ts": m.get("ts", ""), "mid": m.get("mid", ""),
+                "chat_type": m.get("chat_type", ""), "log": m.get("_log", ""),
+            })
+        b["signals"]["chat-digest"] = "low"
+        b["answer_excerpt"] = "；".join(str(m.get("text") or "")[:40] for m in msgs[:10])
+    return buckets
 
 
 def _conflict_nodes(graph, labels: list[str]) -> list[str]:
@@ -253,7 +328,8 @@ def cmd_scan(args) -> int:
     logs_dir = Path(args.logs_dir) if args.logs_dir else LOGS_DIR
     recs = _load_logs(logs_dir)
     fbs = _load_feedback(logs_dir)
-    if not recs and not fbs:
+    learn_recs = _load_learn(logs_dir)
+    if not recs and not fbs and not learn_recs:
         print(f"no log records in {logs_dir}")
         return 0
 
@@ -266,6 +342,13 @@ def cmd_scan(args) -> int:
             print(f"[graph load failed, conflict-touch disabled] {exc}", file=sys.stderr)
 
     buckets = _aggregate(recs, graph)
+
+    # 群学习：learn-*.jsonl → 附件/群摘要伪问题桶（key 空间与 qa 桶不冲突）
+    learn_buckets = _aggregate_learn(learn_recs)
+    for k, b in learn_buckets.items():
+        buckets.setdefault(k, b)
+    if learn_recs:
+        print(f"learn: {len(learn_recs)} records → {len(learn_buckets)} buckets")
 
     # 用户反馈：fb-*.jsonl 的 ref_mid → qa mid → 问题聚合桶；
     # channel=="mcp" 的外部 agent 反馈无 ref_mid，按 query 自成桶

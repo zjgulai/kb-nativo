@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import time
+
 import httpx
 
 from .config import Settings
@@ -32,18 +34,50 @@ def build_context(chunks: list[tuple[Chunk, float]]) -> str:
     return "\n\n".join(parts)
 
 
-async def chat(settings: Settings, question: str, chunks: list[tuple[Chunk, float]]) -> str:
+def _history_block(history: list[dict] | None) -> str:
+    if not history:
+        return ""
+    parts = []
+    for h in history:
+        parts.append(f"用户：{h['q']}\n助手：{h['a'][:400]}")
+    return "近期对话（供理解指代）：\n" + "\n\n".join(parts) + "\n\n---\n\n"
+
+
+def build_user_msg(question: str, chunks: list[tuple[Chunk, float]], history: list[dict] | None = None) -> str:
     context = build_context(chunks) if chunks else "（无检索结果）"
-    user_msg = f"参考资料：\n\n{context}\n\n---\n\n用户问题：{question}"
+    return (
+        f"参考资料：\n\n{context}\n\n---\n\n"
+        f"{_history_block(history)}用户问题：{question}"
+    )
+
+
+async def chat(
+    settings: Settings,
+    question: str,
+    chunks: list[tuple[Chunk, float]],
+    history: list[dict] | None = None,
+    continue_from: str | None = None,
+) -> dict:
+    """返回 {answer, truncated, finish_reason, usage, model}。
+
+    continue_from：上一轮被截断的回答原文，模型在其后续写而非重答。
+    """
+    messages = [
+        {"role": "system", "content": SYSTEM_PROMPT},
+        {"role": "user", "content": build_user_msg(question, chunks, history)},
+    ]
+    if continue_from:
+        messages += [
+            {"role": "assistant", "content": continue_from},
+            {"role": "user", "content": "请接着被截断的位置继续写完，不要重复已输出内容。"},
+        ]
     payload = {
         "model": settings.llm_model,
-        "messages": [
-            {"role": "system", "content": SYSTEM_PROMPT},
-            {"role": "user", "content": user_msg},
-        ],
+        "messages": messages,
         "temperature": 0.2,
-        "max_tokens": 1500,
+        "max_tokens": settings.llm_max_tokens,
     }
+    started = time.monotonic()
     async with httpx.AsyncClient(timeout=settings.llm_timeout) as client:
         resp = await client.post(
             f"{settings.llm_base_url}/chat/completions",
@@ -55,5 +89,18 @@ async def chat(settings: Settings, question: str, chunks: list[tuple[Chunk, floa
         )
         resp.raise_for_status()
         data = resp.json()
-    answer = data["choices"][0]["message"]["content"].strip()
-    return answer[: settings.max_answer_chars]
+    latency_ms = int((time.monotonic() - started) * 1000)
+    choice = data["choices"][0]
+    answer = choice["message"]["content"].strip()
+    truncated = choice.get("finish_reason") == "length" or len(answer) > settings.max_answer_chars
+    answer = answer[: settings.max_answer_chars]
+    if truncated:
+        answer += "\n\n……（回答较长，回复「继续」查看后续）"
+    return {
+        "answer": answer,
+        "truncated": truncated,
+        "finish_reason": choice.get("finish_reason", ""),
+        "usage": data.get("usage") or {},
+        "model": data.get("model", settings.llm_model),
+        "latency_ms": latency_ms,
+    }

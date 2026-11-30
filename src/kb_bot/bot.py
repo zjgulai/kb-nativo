@@ -16,7 +16,8 @@ import os
 import re
 import sys
 import threading
-from collections import OrderedDict
+import time
+from collections import OrderedDict, deque
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
@@ -27,9 +28,20 @@ from lark_oapi.event.callback.model.p2_card_action_trigger import (
     P2CardActionTriggerResponse,
 )
 
+from . import learn
 from .config import DEFAULT_KB_ROOT, Settings, load_settings
 from .kb import Chunk, KnowledgeBase
 from .llm import chat as llm_chat
+from .textops import (
+    CLARIFY_TEXT as _CLARIFY_TEXT,
+    CONTINUE_RE as _CONTINUE_RE,
+    apply_term_map as _apply_term_map,
+    classify_feedback as _classify_feedback,
+    effective_query as _effective_query,
+    is_feedback_reply as _is_feedback_reply,
+    session_key as _session_key,
+    sources_from_hits as _sources_from_hits,
+)
 
 try:
     from graph_query import GraphIndex
@@ -51,25 +63,22 @@ def _log_qa(record: dict) -> None:
 
 _answer_mid_to_qmid: OrderedDict[str, str] = OrderedDict()
 
-_DOWN_MARKS = ("不对", "错", "有误", "👎", "❌", "错误")
-_UP_MARKS = ("👍", "有用", "正确", "✅", "好评", "不错")
-
-
-def _classify_feedback(text: str) -> tuple[str, str]:
-    """把回复文本判成 (verdict, comment)。down 优先于 up（"不对"含"对"）。"""
-    t = text.strip()
-    if any(m in t for m in _DOWN_MARKS):
-        return "down", t
-    if any(m in t for m in _UP_MARKS):
-        return "up", ""
-    return "comment", t
-
+# 会话记忆：chat+sender 键 → 最近 N 轮 {q, a, truncated}；进程内存，重启即失（设计取舍）。
+_sessions: OrderedDict[tuple[str, str], deque] = OrderedDict()
+_sessions_max = 500
+_sess_lock = threading.Lock()
 
 def _handle_feedback(client: lark.Client, msg, text: str) -> bool:
-    """parent_id 命中已回答消息 → 记为反馈而非新问题。返回是否已处理。"""
+    """parent_id 命中已回答消息 → 记为反馈而非新问题。返回是否已处理。
+
+    收窄：指代/续问词与超过 30 字的文本视为追问（走正常问答），
+    只有明确的 up/down 或短 comment 才记反馈（判定规则在 textops）。
+    """
     parent = getattr(msg, "parent_id", "") or ""
     qmid = _answer_mid_to_qmid.get(parent)
     if not qmid:
+        return False
+    if not _is_feedback_reply(text):
         return False
     verdict, comment = _classify_feedback(text)
     _log_fb({
@@ -102,29 +111,7 @@ def _append_log(prefix: str, record: dict) -> None:
 
 
 def _extract_text(message_type: str, content: str) -> str | None:
-    try:
-        body = json.loads(content)
-    except json.JSONDecodeError:
-        return None
-    if message_type == "text":
-        return body.get("text", "").strip() or None
-    if message_type == "post":
-        parts: list[str] = []
-
-        def walk(node):
-            if isinstance(node, dict):
-                if node.get("tag") == "text" and node.get("text"):
-                    parts.append(node["text"])
-                for v in node.values():
-                    walk(v)
-            elif isinstance(node, list):
-                for v in node:
-                    walk(v)
-
-        walk(body.get("content", []))
-        title = body.get("title")
-        return ((title + "\n" if title else "") + "".join(parts)).strip() or None
-    return None
+    return learn.extract_text(message_type, content)
 
 
 def _already_seen(message_id: str) -> bool:
@@ -198,8 +185,28 @@ def _split_sources(answer: str) -> tuple[str, str]:
     return body, "\n".join(src)
 
 
-def _build_card(answer: str, qmid: str = "") -> str:
-    body, sources = _split_sources(_strip_markdown(answer))
+def _get_session(key: tuple[str, str], turns: int) -> deque:
+    with _sess_lock:
+        sess = _sessions.get(key)
+        if sess is None:
+            sess = deque(maxlen=turns)
+            _sessions[key] = sess
+            if len(_sessions) > _sessions_max:
+                _sessions.popitem(last=False)
+        else:
+            _sessions.move_to_end(key)
+    return sess
+
+
+def _live_turns(sess: deque, ttl: float) -> list[dict]:
+    now = time.time()
+    return [t for t in sess if now - t.get("ts", 0) < ttl]
+
+
+def _build_card(answer: str, qmid: str = "", sources: str = "") -> str:
+    body, model_src = _split_sources(_strip_markdown(answer))
+    body = _apply_term_map(body)
+    sources = sources or model_src
     elements: list[dict] = [
         {"tag": "div", "text": {"tag": "plain_text", "content": body or "（无内容）"}}
     ]
@@ -306,11 +313,39 @@ async def _answer(kb: KnowledgeBase, settings: Settings, question: str) -> str:
     hits = kb.retrieve(question, top_k=settings.retrieve_top_k)
     hits, _ = _augment_hits(kb, hits, question)
     if not hits:
-        return "知识库暂无相关资料。可换个问法，或参考 qa/COVERAGE.md 的边界声明。"
-    return await llm_chat(settings, question, hits)
+        return _CLARIFY_TEXT
+    return (await llm_chat(settings, question, hits))["answer"]
 
 
 _executor = ThreadPoolExecutor(max_workers=4, thread_name_prefix="kb-answer")
+
+_kb_check_at = 0.0
+_kb_mtime = 0.0
+
+
+def _maybe_reload_kb(kb: KnowledgeBase, settings: Settings) -> None:
+    """60s mtime 轮询：知识库目录有变更才热重载（不重启容器更新知识）。"""
+    global _kb_check_at, _kb_mtime, _GRAPH, _GRAPH_FAILED
+    now = time.time()
+    if now - _kb_check_at < settings.kb_reload_interval:
+        return
+    _kb_check_at = now
+    sig = 0.0
+    try:
+        for f in kb.kb_root.rglob("*"):
+            if f.is_file():
+                sig = max(sig, f.stat().st_mtime)
+    except OSError:
+        return
+    if _kb_mtime == 0.0:
+        _kb_mtime = sig
+        return
+    if sig > _kb_mtime:
+        _kb_mtime = sig
+        kb._reload()
+        _GRAPH = None
+        _GRAPH_FAILED = False
+        print(f"KB reloaded (mtime changed): {kb.stats}", file=sys.stderr)
 
 
 def _handle_question(
@@ -320,22 +355,52 @@ def _handle_question(
     message_id: str,
     question: str,
     chat_type: str = "",
+    msg=None,
+    sender=None,
 ) -> None:
     ts = datetime.datetime.now().isoformat(timespec="seconds")
-    hits = kb.retrieve(question, top_k=settings.retrieve_top_k)
-    hits, graph_entities = _augment_hits(kb, hits, question)
+    _maybe_reload_kb(kb, settings)
+    sess = _get_session(_session_key(msg, sender), settings.session_turns) if msg is not None else deque()
+    history = _live_turns(sess, settings.session_ttl_sec)
+
+    if _CONTINUE_RE.match(question) and history and history[-1].get("truncated"):
+        hits = kb.retrieve(history[-1]["q"], top_k=settings.retrieve_top_k)
+        hits, graph_entities = _augment_hits(kb, hits, history[-1]["q"])
+        continue_from = history[-1]["a"]
+        effective_q = history[-1]["q"]
+    else:
+        continue_from = None
+        effective_q = _effective_query(question, history)
+        hits = kb.retrieve(effective_q, top_k=settings.retrieve_top_k)
+        hits, graph_entities = _augment_hits(kb, hits, effective_q)
+
     hit_summary = [
         {"kind": c.kind, "source": c.source, "score": round(s, 3)}
         for c, s in hits[:5]
     ]
     answer: str | None = None
+    truncated = False
+    usage: dict = {}
+    model = settings.llm_model
+    latency_ms = 0
     status = "ok"
     try:
         if not hits:
-            answer = "知识库暂无相关资料。可换个问法，或参考 qa/COVERAGE.md 的边界声明。"
+            answer = _CLARIFY_TEXT
         else:
-            answer = asyncio.run(llm_chat(settings, question, hits))
-        answer_mid = _reply(client, message_id, card=_build_card(answer, qmid=message_id))
+            result = asyncio.run(
+                llm_chat(settings, question if continue_from is None else effective_q,
+                         hits, history=history, continue_from=continue_from)
+            )
+            answer = result["answer"]
+            truncated = result["truncated"]
+            usage = result["usage"]
+            model = result["model"]
+            latency_ms = result["latency_ms"]
+        answer_mid = _reply(
+            client, message_id,
+            card=_build_card(answer, qmid=message_id, sources=_sources_from_hits(hits)),
+        )
         if answer_mid:
             _answer_mid_to_qmid[answer_mid] = message_id
             if len(_answer_mid_to_qmid) > _seen_max:
@@ -344,16 +409,24 @@ def _handle_question(
         status = f"error: {exc}"
         print(f"[answer error] {exc}", file=sys.stderr)
         _reply(client, message_id, text="内部错误，稍后重试。")
+    if answer is not None:
+        with _sess_lock:
+            sess.append({"q": question, "a": answer, "truncated": truncated, "ts": time.time()})
     _log_qa(
         {
             "ts": ts,
             "mid": message_id,
             "chat_type": chat_type,
             "question": question,
+            "effective_query": effective_q,
             "hits": hit_summary,
             "graph_entities": graph_entities,
             "answer": answer,
             "status": status,
+            "latency_ms": latency_ms,
+            "model": model,
+            "tokens": usage,
+            "session_turn": len(history) + 1,
         }
     )
 
@@ -400,23 +473,30 @@ def make_handler(client: lark.Client, kb: KnowledgeBase, settings: Settings, bot
             return
         if _already_seen(msg.message_id):
             return
-        if not _should_answer(msg, bot_open_id):
+        directed = _should_answer(msg, bot_open_id)
+        if not directed:
+            # 非定向消息（群聊全部消息需开放平台「获取群组中所有消息」权限）→ 学习采集
+            _executor.submit(learn.capture_message, settings, msg, sender)
             return
         question = _extract_text(msg.message_type, msg.content)
         if question:
             # 飞书把 @提及 编码为 @_user_N 占位符，清洗后再检索/记录
             question = re.sub(r"@_user_\d+\s*", "", question).strip()
         if not question:
-            if msg.message_type not in {"text", "post"}:
+            if msg.message_type in learn.ATTACHMENT_TYPES:
+                _executor.submit(learn.capture_message, settings, msg, sender)
+                _reply(client, msg.message_id, "已收到附件，将抽取文本进入知识学习队列（不参与即时问答）。")
+            elif msg.message_type not in {"text", "post"}:
                 _reply(client, msg.message_id, "暂只支持文本/富文本提问。")
             return
-        # 回复机器人回答 → 视为反馈而非新问题
+        # 回复机器人回答 → 判反馈或追问（短句+反馈词才算反馈）
         if _handle_feedback(client, msg, question):
             return
         # WS 回调跑在 SDK 的 event loop 里，LLM 调用必须丢到工作线程，
         # 否则 asyncio.run 会报 "cannot be called from a running event loop"
         _executor.submit(
-            _handle_question, client, kb, settings, msg.message_id, question, msg.chat_type
+            _handle_question, client, kb, settings, msg.message_id, question,
+            msg.chat_type, msg, sender
         )
 
     return on_message

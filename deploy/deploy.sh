@@ -2,6 +2,10 @@
 # KB-Nativo 部署脚本：git archive HEAD → 传服务器 → 服务器侧 docker build → compose up
 # 用法: ./deploy/deploy.sh [tag]（默认 git sha + 日期）
 #       ./deploy/deploy.sh pull     反向同步：服务器 experience/ 与日志摘要回本地仓
+#
+# 服务器 crontab（root）：每日 07:30 CST 在 bot 容器内跑草稿蒸馏，产出落
+# /data/kb-nativo/experience（kb_root 内，60s 热加载可检索）与 drafter-cron.log：
+#   30 7 * * * docker exec kb-nativo-bot python -m experience_drafter scan >> /data/kb-nativo/logs/drafter-cron.log 2>&1
 # 前置: SSH key 可用 KEY 覆盖；默认依次找 repo 根 key_20261027.pem、
 #       ../Native-ai-organ/key_20261027.pem
 set -euo pipefail

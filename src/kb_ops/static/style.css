@@ -275,6 +275,19 @@ table.data th { background: color-mix(in srgb, var(--surface2) 65%, transparent)
 .qa-bar .fill { background: linear-gradient(90deg, var(--sage), var(--good)); border-radius: 4px; height: 100%; }
 .qa-bar .n { width: 34px; font-weight: 600; }
 
+/* ---- MCP ---- */
+.cfg-block { position: relative; }
+.cfg-block pre {
+  background: #08182a; color: #dbe6f2;
+  padding: 12px 14px; border-radius: var(--radius); overflow-x: auto;
+  font-family: var(--mono); font-size: 12px; line-height: 1.6;
+  margin: 4px 0 10px; white-space: pre-wrap; word-break: break-word;
+  max-height: 420px; overflow-y: auto;
+}
+.cfg-copy { position: absolute; top: 10px; right: 10px; font-size: 11.5px; padding: 4px 10px; }
+.mcp-notes { padding-left: 20px; margin: 4px 0; font-size: 13px; }
+.mcp-notes li { margin: 6px 0; }
+
 /* ---- Search ---- */
 .result-item {
   border: 1px solid var(--line); border-radius: 10px;

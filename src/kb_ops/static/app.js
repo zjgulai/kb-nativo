@@ -65,6 +65,7 @@ async function route() {
     if (seg[0] === 'ingest') return await vIngest();
     if (seg[0] === 'health') return await vHealth(params.get('refresh') === '1');
     if (seg[0] === 'search') return await vSearch(params.get('q') || '');
+    if (seg[0] === 'mcp') return await vMcp();
     location.hash = '#/cards';
   } catch (e) {
     $view.innerHTML = `<div class="error">加载失败：${esc(e.message)}</div>`;
@@ -532,6 +533,157 @@ async function showDocRaw(title, markdown) {
   document.getElementById('modal-body').innerHTML = html;
   document.getElementById('modal').classList.remove('hidden');
 }
+
+/* ---------- MCP ---------- */
+
+const MCP_URL = 'https://agent.sagegogo.com/kb/mcp/';
+
+const MCP_CONFIG_JSON = `{
+  "mcpServers": {
+    "kb-nativo": {
+      "type": "streamable-http",
+      "url": "${MCP_URL}",
+      "headers": {
+        "Authorization": "Bearer <在此粘贴成员令牌>"
+      }
+    }
+  }
+}`;
+
+const MCP_CONSUMER_PROMPT = `# 项目知识库接入：kb-nativo MCP
+
+你的工作环境接入了本项目的知识库服务，承载 AI 组织变革项目与 Native Agent
+工程方法的全部已确认知识资产：AI 岗位组织设计、场景工单、八阶段协同协议、
+价值流口径、Sage 对照案例与方法论 QA。以下规则在每次任务内生效。
+
+## 工具
+
+| 工具 | 用途 |
+|---|---|
+| kb_search(query, kind?, top_k?) | 混合检索，返回命中片段与 source 出处 |
+| kb_read(path) | 按 source 读取卡片 / QA 全文 |
+| kb_graph(query) | 查询实体关系（岗位交接、冲突口径等） |
+| kb_health() | 服务健康检查，仅异常时调用 |
+| kb_feedback(query, verdict, comment?, chat_id?) | 质量回执 up/down/comment |
+
+## 使用规程
+
+1. 凡涉及本项目主题必须先 kb_search 再作答或行动，禁止凭内部常识补全项目事实。
+2. 引用必须带 source 出处；命中不足时明说"知识库仅覆盖到 X"，不编造剩余部分。
+3. 无有效命中：声明超出覆盖范围，建议改述，不得猜测。
+4. 口径冲突：并列呈现各口径与来源，不静默选边。
+5. 每次使用检索结果后调一次 kb_feedback：有用→up，有误→down 附 comment，
+   部分有用→comment 附具体意见。回执驱动知识库周更飞轮。
+6. 知识库术语按原文使用，不回译为内部代号。
+7. isError=true 且带 INVALID_ARGUMENT/FORBIDDEN/NOT_FOUND 前缀是调用失败，
+   按错误码修正；isError=false 的"未命中"才是知识库未覆盖。
+
+## 边界
+
+- 服务只读知识库本体 + 写质量回执，不能修改知识资产。
+- token 即凭证，不得在输出中展示或复述。
+- 服务不可用时告知"项目知识库暂不可用"，再继续以自身能力工作。`;
+
+const MCP_TOOLS = [
+  ['kb_search', 'query, kind?, top_k?', '命中片段（含 source/分数）', '涉及项目知识时先检索'],
+  ['kb_read', 'path', '卡片/QA 全文（≤40k 字符）', '需完整内容；path 用检索返回的 source'],
+  ['kb_graph', 'query', '实体与关系', '查岗位交接、口径冲突、实体链接'],
+  ['kb_health', '—', '服务计数与状态', '仅诊断时调用'],
+  ['kb_feedback', 'query, verdict, comment?, chat_id?', 'ack JSON（schema_version/status）', '使用检索结果后回执质量'],
+];
+
+async function vMcp() {
+  const toolRows = MCP_TOOLS.map(t =>
+    `<tr><td><code>${t[0]}</code></td><td class="muted">${esc(t[1])}</td><td>${esc(t[2])}</td><td class="muted">${esc(t[3])}</td></tr>`).join('');
+
+  $view.innerHTML = `
+    <div class="toolbar">
+      <span class="chip"><b>kb-nativo</b> · Streamable HTTP</span>
+      <span class="chip">协议 <b>2025-06-18</b></span>
+      <span class="chip">合同 <b>v1</b></span>
+      <span class="chip"><b>5</b> 工具</span>
+      <span style="flex:1"></span>
+      <button id="mcp-check">连通性自检</button>
+      <span id="mcp-check-out" class="muted"></span>
+    </div>
+
+    <div class="panel">
+      <h3>连接配置（消费方 mcpServers）</h3>
+      <div class="cfg-block"><pre id="mcp-cfg">${esc(MCP_CONFIG_JSON)}</pre>
+        <button class="cfg-copy" onclick="mcpCopy(this,'mcp-cfg')">复制配置</button></div>
+      <div class="muted">令牌为每消费者独立 Bearer Token，由管理员发放（本服务消费者名 <code>sage</code>）。
+        填入凭据字段，不进入聊天、日志或文档；泄露可单独撤销轮换。本页面不含真实令牌。</div>
+    </div>
+
+    <div class="panel">
+      <h3>工具一览</h3>
+      <div class="table-wrap"><table class="data">
+        <tr><th>工具</th><th>参数</th><th>返回</th><th>何时用</th></tr>${toolRows}
+      </table></div>
+      <div class="muted" style="margin-top:8px">唯一写操作是 <code>kb_feedback</code>（质量遥测，追加式）。
+        其余四个均为只读。</div>
+    </div>
+
+    <div class="panel">
+      <h3>结果与错误约定</h3>
+      <table class="data">
+        <tr><th>情形</th><th>isError</th><th>内容</th></tr>
+        <tr><td>调用失败（参数非法/越界/资源不存在）</td><td><span class="badge bad">true</span></td>
+          <td>文本前缀为稳定错误码 <code>INVALID_ARGUMENT</code> / <code>FORBIDDEN</code> / <code>NOT_FOUND</code></td></tr>
+        <tr><td>领域空结果（检索未命中）</td><td><span class="badge ok">false</span></td>
+          <td>文本说明未命中——这才是「知识库未覆盖」</td></tr>
+        <tr><td>正常命中 / 回执</td><td><span class="badge ok">false</span></td>
+          <td>正文 / ack JSON（<code>schema_version</code>+<code>status</code>）</td></tr>
+      </table>
+    </div>
+
+    <div class="panel">
+      <h3>给消费方 Agent 的使用提示词</h3>
+      <div class="muted" style="margin-bottom:8px">整段作为系统提示/工具说明注入 Sage 或其他 MCP 消费方 Agent。</div>
+      <div class="cfg-block"><pre id="mcp-prompt">${esc(MCP_CONSUMER_PROMPT)}</pre>
+        <button class="cfg-copy" onclick="mcpCopy(this,'mcp-prompt')">复制提示词</button></div>
+    </div>
+
+    <div class="panel">
+      <h3>兼容说明与排错</h3>
+      <ul class="mcp-notes">
+        <li>工具名以 <code>kb_</code> 开头（历史命名保留），不属于 <code>get_/search_/submit_</code> 动词前缀族；
+          Sage 可能将其归类为写操作并要求额外确认——预期行为，四个检索类工具实际均只读。</li>
+        <li>服务端启用 Host/Origin 校验：必须经 <code>${esc(MCP_URL)}</code> 域名访问，
+          直连 IP 或跨域浏览器调用会被拒绝（421/403）。</li>
+        <li><code>401</code>＝令牌缺失或无效；<code>isError:true</code>＝调用层失败（看错误码）；
+          <code>isError:false</code> 且「未命中」＝知识库未覆盖该主题。</li>
+        <li>验证：接入后让消费方问「八阶段协同协议是什么」，应引用
+          <code>cards/agent-network/eight-stage-protocol.md</code> 出处作答。</li>
+        <li>交付与审计细节见仓库 <code>docs/MCP-SETUP.md</code> 与 <code>docs/MCP-DELIVERY-REPORT.md</code>。</li>
+      </ul>
+    </div>`;
+
+  document.getElementById('mcp-check').addEventListener('click', async () => {
+    const out = document.getElementById('mcp-check-out');
+    out.textContent = '检查中…';
+    try {
+      // 免令牌探测：未授权被拒（401）即证明 endpoint 在线；绝对路径不依赖当前页 URL 形态
+      const r = await fetch('/kb/mcp/', {
+        method: 'POST',
+        headers: { 'Accept': 'application/json, text/event-stream', 'Content-Type': 'application/json' },
+        body: '{"jsonrpc":"2.0","id":1,"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"wb-probe","version":"1.0"}}}',
+      });
+      out.textContent = r.status === 401 ? '✓ 服务在线（未授权拒绝是预期）' : `⚠ 非预期状态 ${r.status}`;
+    } catch (e) {
+      out.textContent = `✗ 不可达：${e.message}`;
+    }
+  });
+}
+
+window.mcpCopy = function (btn, elId) {
+  const text = document.getElementById(elId).textContent;
+  navigator.clipboard.writeText(text).then(() => {
+    const orig = btn.textContent;
+    btn.textContent = '已复制';
+    setTimeout(() => { btn.textContent = orig; }, 1500);
+  });
+};
 
 /* ---------- Health ---------- */
 

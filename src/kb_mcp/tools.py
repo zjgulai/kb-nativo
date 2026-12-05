@@ -26,6 +26,15 @@ _VERDICTS = {"up", "down", "comment"}
 _KB_CACHE: dict[Path, tuple[float, object, object]] = {}
 
 
+class ToolContractError(ValueError):
+    """工具契约级失败（入参非法/权限拒绝/对象不存在）。
+
+    消息以稳定错误码开头（INVALID_ARGUMENT/FORBIDDEN/NOT_FOUND）——SDK 把
+    工具异常转成 isError:true 结果，消息原文即客户端可见文本；域内正常结果
+    （零命中、未解析实体）不抛错，仍是成功响应。
+    """
+
+
 def _service():
     from kb_ops.paths import ensure_src_path
     ensure_src_path()
@@ -89,12 +98,14 @@ def kb_read(kb_root: Path, path: str) -> str:
     root = Path(kb_root).resolve()
     raw = (path or "").strip()
     if not raw or raw.startswith("/") or ".." in raw.split("/"):
-        return "路径非法：只接受 KB 根目录下的相对路径（如 cards/org-design/xxx.md）。"
+        raise ToolContractError(
+            "INVALID_ARGUMENT: 路径非法：只接受 KB 根目录下的相对路径"
+            "（如 cards/org-design/xxx.md）。")
     target = (root / raw).resolve()
     try:
         rel = target.relative_to(root)
     except ValueError:
-        return "路径越界：只允许访问知识库目录内文件。"
+        raise ToolContractError("FORBIDDEN: 路径越界：只允许访问知识库目录内文件。")
     parts = rel.parts
     allowed = (
         target.suffix == ".md"
@@ -104,9 +115,12 @@ def kb_read(kb_root: Path, path: str) -> str:
             or (len(parts) == 1)
         )
     )
-    if not allowed or not target.is_file():
-        return (f"不可读 `{raw}`：白名单仅 cards/、qa/ 与根级 *.md；"
-                "experience/（未审草稿）、graph/、raw/（原始快照）不对外开放。")
+    if not allowed:
+        raise ToolContractError(
+            f"FORBIDDEN: 不可读 `{raw}`：白名单仅 cards/、qa/ 与根级 *.md；"
+            "experience/（未审草稿）、graph/、raw/（原始快照）不对外开放。")
+    if not target.is_file():
+        raise ToolContractError(f"NOT_FOUND: `{raw}` 不存在于知识库。")
     text = target.read_text(encoding="utf-8")
     if len(text) > _READ_MAX_CHARS:
         text = text[:_READ_MAX_CHARS] + "\n\n…（截断，文件更长请查 workbench）"
@@ -184,9 +198,11 @@ def kb_feedback(kb_root: Path, log_dir: Path, query: str, verdict: str,
     q = (query or "").strip()
     v = (verdict or "").strip().lower()
     if not q:
-        return "query 不能为空——反馈必须指明它针对哪条问题/检索。"
+        raise ToolContractError(
+            "INVALID_ARGUMENT: query 不能为空——反馈必须指明它针对哪条问题/检索。")
     if v not in _VERDICTS:
-        return f"verdict 仅支持 {'/'.join(sorted(_VERDICTS))}。"
+        raise ToolContractError(
+            f"INVALID_ARGUMENT: verdict 仅支持 {'/'.join(sorted(_VERDICTS))}。")
     log_dir = Path(log_dir)
     log_dir.mkdir(parents=True, exist_ok=True)
     day = datetime.date.today().isoformat()
@@ -202,5 +218,6 @@ def kb_feedback(kb_root: Path, log_dir: Path, query: str, verdict: str,
     path = log_dir / f"fb-{day}.jsonl"
     with path.open("a", encoding="utf-8") as f:
         f.write(json.dumps(rec, ensure_ascii=False) + "\n")
-    return json.dumps({"ok": True, "recorded": rec["ts"],
+    return json.dumps({"schema_version": "1.0", "status": "recorded",
+                       "ok": True, "recorded": rec["ts"],
                        "file": path.name}, ensure_ascii=False)

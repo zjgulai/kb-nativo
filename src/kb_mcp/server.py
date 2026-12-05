@@ -4,6 +4,10 @@ streamable_http_path="/"：容器内 MCP 端点即根路径 /，nginx 把
 /kb/mcp/ 映射到 127.0.0.1:8012/，客户端 URL 为
 https://agent.sagegogo.com/kb/mcp/。鉴权在 ConsumerAuthMiddleware
 （auth.py），本模块不感知 token。
+
+transport_security：SDK 默认仅在回环 host 下启用保护——本服务 host 是
+0.0.0.0，必须显式给：Host 白名单（公网域名 + 回环/容器名变体）+
+Origin 空表（无浏览器用例，带 Origin 的请求一律 403）。
 """
 
 from __future__ import annotations
@@ -63,9 +67,22 @@ INSTRUCTIONS = """KB-Nativo 是 AI Native 组织知识库（50 Agent 网络 / �
 不要编造；冲突口径并列呈现。"""
 
 
+# transport_security allowed_hosts：nginx 透传 $http_host = 公网域名；
+# 回环/容器名覆盖 8012 宿主机调试与容器内 8000 直连。
+_ALLOWED_HOSTS = [
+    "agent.sagegogo.com",
+    "agent.sagegogo.com:*",
+    "127.0.0.1:*",
+    "localhost:*",
+    "[::1]:*",
+    "kb-nativo-mcp:8000",
+]
+
+
 def build_server(kb_root: Path, log_dir: Path):
     """构建 FastMCP 实例（未包鉴权——鉴权是 ASGI 层职责）。"""
     from mcp.server.fastmcp import FastMCP
+    from mcp.server.transport_security import TransportSecuritySettings
 
     mcp = FastMCP(
         "kb-nativo",
@@ -75,6 +92,11 @@ def build_server(kb_root: Path, log_dir: Path):
         port=8000,
         stateless_http=False,
         json_response=False,
+        transport_security=TransportSecuritySettings(
+            enable_dns_rebinding_protection=True,
+            allowed_hosts=_ALLOWED_HOSTS,
+            allowed_origins=[],
+        ),
     )
 
     @mcp.tool()

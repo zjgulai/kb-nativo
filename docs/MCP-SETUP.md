@@ -11,13 +11,18 @@
 
 ## 工具清单
 
-| 工具 | 参数 | 说明 |
-|---|---|---|
-| `kb_search` | `query` 必填，`kind`(card\|qa\|glossary) 可选，`limit` 默认 5 上限 10 | BM25 检索，返回片段+来源路径+分数 |
-| `kb_read` | `path` 必填 | 读全文。白名单：`cards/`、`qa/`、根级 `INDEX/SOURCES/COVERAGE/CONFLICTS/QUERY/UPDATING*.md`；拒绝 `experience/`、`graph/`、`raw/`、路径穿越 |
-| `kb_graph` | `query` 必填 | 实体解析 + 1-2 跳邻域（≤30 边），与飞书 bot 注入同源 |
-| `kb_health` | — | chunk 分类计数、卡/QA 数、图谱规模、audit 状态 |
-| `kb_feedback` | `query` 必填，`verdict`(up\|down\|comment)，`comment`/`tool_used` 可选 | 写 fb-*.jsonl 喂飞轮，带 consumer 归因 |
+| 工具 | 风险类别 | 参数 | 说明 |
+|---|---|---|---|
+| `kb_search` | 只读 | `query` 必填，`kind`(card\|qa\|glossary) 可选，`limit` 默认 5 上限 10 | BM25 检索，返回片段+来源路径+分数 |
+| `kb_read` | 只读 | `path` 必填 | 读全文。白名单：`cards/`、`qa/`、根级 `INDEX/SOURCES/COVERAGE/CONFLICTS/QUERY/UPDATING*.md`；拒绝 `experience/`、`graph/`、`raw/`、路径穿越 |
+| `kb_graph` | 只读 | `query` 必填 | 实体解析 + 1-2 跳邻域（≤30 边），与飞书 bot 注入同源 |
+| `kb_health` | 只读 | — | chunk 分类计数、卡/QA 数、图谱规模、audit 状态 |
+| `kb_feedback` | 写入（低风险，追加 fb-*.jsonl 遥测，无业务对象变更） | `query` 必填，`verdict`(up\|down\|comment)，`comment`/`tool_used` 可选 | 写 fb-*.jsonl 喂飞轮，带 consumer 归因 |
+
+工具契约说明：校验类失败（非法路径/越界/白名单/空 query/坏 verdict）
+返回 MCP `isError:true` 且消息以稳定错误码开头（`INVALID_ARGUMENT` /
+`FORBIDDEN` / `NOT_FOUND`）；域内正常结果（检索零命中、图谱未解析实体）
+仍是成功响应。
 
 Agent 使用约定（server instructions 已内置）：先 `kb_search` → `kb_read` 取证 →
 引用 source 路径作答；实体关系用 `kb_graph`；库内无据明确说不知道；答完调
@@ -100,6 +105,24 @@ Claude Code / Codex 等支持 remote MCP + headers 的客户端同理。
 - `kb_feedback` 与飞书 bot 共用 `fb-*.jsonl`；`experience_drafter scan`
   会把 `channel:"mcp"` 记录按 query 自成聚合桶进飞轮
 - MCP 调用不写 qa 日志（防噪声）；访问审计靠 nginx access log + 限流
+
+## 版本声明
+
+| 项 | 值 |
+|---|---|
+| MCP 协议协商版本 | `2025-06-18`（2026-12-05 公网实测 initialize 返回） |
+| 服务版本 | 部署 git SHA（deploy.sh 只发布已提交代码；本次合规修复合入后以新 SHA 为准） |
+| 服务合同主版本 | `v1`（5 工具名与字段语义冻结；破坏性变化走 v2 + 迁移说明） |
+| MCP SDK | `mcp` Python SDK `1.30.0`（requirements.txt 锁定 `>=1.30,<2`） |
+| 已验证 Sage 基线 | **未运行**——Sage 桌面端联调尚未执行 |
+
+## 传输安全边界（2026-12-05 起生效）
+
+- **Host 白名单**:`agent.sagegogo.com`、`127.0.0.1:*`、`localhost:*`、`[::1]:*`、
+  `kb-nativo-mcp:8000`；其余 Host → HTTP 421（DNS rebinding 保护）
+- **Origin**：任何带 Origin 头的请求 → HTTP 403（本服务无浏览器用例）
+- POST 必须 `Content-Type: application/json`（否则 400）
+- 客户端报 421/403/400 时先核对该边界；`/healthz` 在鉴权/安全层之前不受影响
 
 ## 实测记录（2026-11-30）
 

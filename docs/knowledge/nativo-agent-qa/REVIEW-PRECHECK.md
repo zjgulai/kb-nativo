@@ -4,7 +4,7 @@ doc_type: knowledge
 module: nativo-agent-qa
 topic: review-precheck
 status: review
-created: 2026-11-30
+created: 2026-12-05
 owner: self
 source: ai
 ---

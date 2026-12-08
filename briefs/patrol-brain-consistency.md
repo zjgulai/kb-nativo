@@ -4,7 +4,7 @@
 - **建议频率**：每工作日 09:00 本地时间（服务器 EXP 蒸馏 07:30 之后，提案正好等人审）
 - **运行方式**：
   - Devin Cloud schedule：把本文件全文作为任务 prompt
-  - 本地 cron/launchd：`cd /Users/pray/project/Sage_hub/kb-nativo && devin -p -- "$(cat briefs/patrol-brain-consistency.md)"`
+  - 本地 cron/launchd：`cd <kb-nativo 仓库根> && devin -p -- "$(cat briefs/patrol-brain-consistency.md)"`
 - **权限边界**：只写 `brain/proposed/` 与 `brain/inbox.md`；不改 facts/decisions/taste 本体，不 commit、不 push、不部署
 
 ## Goal
@@ -13,11 +13,10 @@
 
 ## Context
 
-- 仓库：`/Users/pray/project/Sage_hub/kb-nativo`（origin: github.com/zjgulai/kb-nativo）
+- 仓库：本仓（origin: github.com/zjgulai/kb-nativo）
 - 必读：`AGENTS.md` → `brain/facts.md` → `brain/decisions.md` → `brain/taste.md`
   → `brain/projects/kb-nativo.md` → `brain/proposed/` 现有提案（避免重复）
-- 服务器侧只读核验：`ssh -i ../Native-ai-organ/key_20261027.pem root@81.68.192.59`
-  （logs 在 `/data/kb-nativo/logs/`，EXP 草稿在 `/data/kb-nativo/experience/`）
+- 服务器侧只读核验：登录方式见内部部署说明（密钥与地址不进仓）；logs 在 `/data/kb-nativo/logs/`，EXP 草稿在 `/data/kb-nativo/experience/`
 
 ## 每次巡逻做三件事
 

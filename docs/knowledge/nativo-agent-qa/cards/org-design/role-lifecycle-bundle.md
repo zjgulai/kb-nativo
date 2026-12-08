@@ -52,4 +52,4 @@ source: human+ai
 - 「Bundle什么状态算上线」→ Draft→Evaluated→Shadow→Limited→Production
 - 「运行中的Case会跟新版本吗」→ 不会，固定启动时Bundle
 
-> 溯源：`raw/n7-org-layer.md`、`raw/n4-role-presets.md`；原文 `docs/05-agents/AGENT-LIFECYCLE.md`、`AGENT-MANAGEMENT-GRAPH.md`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/05-agents/AGENT-LIFECYCLE.md`、`AGENT-MANAGEMENT-GRAPH.md`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`

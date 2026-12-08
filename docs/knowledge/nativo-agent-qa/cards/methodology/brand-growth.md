@@ -46,4 +46,4 @@ FLOW-09 品牌资产经营流用什么方法论？品牌和 GMV 怎么算账？
 - 「品牌投放ROI怎么算」→ 品牌广告复利/效果广告衰减，禁混算
 - 「书中2.5倍/3倍结论可信吗」→ 仅方向判断不作考核承诺
 
-> 溯源：`raw/n7-org-layer.md`、`raw/n8-orchestration-playbook.md`；原文 `docs/06-playbooks/BRAND-GROWTH-METHODOLOGY.md`、`docs/03-scenarios/FLOW-CATALOG.md` FLOW-09 节、D-078
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/06-playbooks/BRAND-GROWTH-METHODOLOGY.md`、`docs/03-scenarios/FLOW-CATALOG.md` FLOW-09 节、D-078

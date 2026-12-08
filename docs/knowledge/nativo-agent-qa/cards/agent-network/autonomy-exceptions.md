@@ -52,4 +52,4 @@ AI 岗位出错/缺数据/工具失败时怎么办？AI 能不能自己执行资
 - 「回执丢了怎么办」→ 先查外部状态按幂等键，禁整单重跑
 - 「Emergency Guard能做什么」→ 只许最小可逆暴露控制，禁恢复/扩围
 
-> 溯源：`raw/n8-orchestration-playbook.md`、`raw/n1-project-decisions.md`；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md`、`docs/06-playbooks/PLAYBOOKS.md`、D-016/D-020/D-024/D-026
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md`、`docs/06-playbooks/PLAYBOOKS.md`、D-016/D-020/D-024/D-026

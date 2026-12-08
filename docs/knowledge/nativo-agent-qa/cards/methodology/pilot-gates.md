@@ -62,4 +62,4 @@ FLOW-09 首个 Case（覆盖缺口诊断）现在各道门禁过没过？卡在�
 - 「数据缺了怎么办」→ 不阻塞文档，按降级路径标 proxy_only/low confidence/unknown
 - 「Amazon 数据拿不到影响什么」→ 品牌分析指标走代理，L2 置信度 low，覆盖矩阵标 manual_snapshot
 
-> 溯源：`raw/n12-rollout-implementation.md`；原文 `docs/12-rollout/FLOW-09-PILOT-GATE-REVIEW.md`、`FLOW-09-PILOT-DATA-READINESS-CHECKLIST.md`、`FLOW-09-BRAND-PILOT-CHARTER.md`
+> 溯源：［内部快照已移出仓］；原文 `docs/12-rollout/FLOW-09-PILOT-GATE-REVIEW.md`、`FLOW-09-PILOT-DATA-READINESS-CHECKLIST.md`、`FLOW-09-BRAND-PILOT-CHARTER.md`

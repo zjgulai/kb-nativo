@@ -51,4 +51,4 @@ source: human+ai
 - 「FLOW-09是什么」→ 品牌资产经营（D-078新增，双层KPI）
 - 「谁负责存量GMV/新品/数据工具」→ AGT-021/023、AGT-008、AGT-047
 
-> 溯源：`raw/n8-orchestration-playbook.md`、`raw/n3-scenario-catalog.md`；原文 `docs/03-scenarios/END-TO-END-VALUE-STREAMS.md`、`FLOW-CATALOG.md`、D-031/D-078
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/03-scenarios/END-TO-END-VALUE-STREAMS.md`、`FLOW-CATALOG.md`、D-031/D-078

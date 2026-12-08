@@ -56,4 +56,4 @@ source: human+ai
 - 「Playbook 什么时候算完成」→ 第10节6项验收清单逐项核对 + Bundle 版本固定
 - 「DSH preset 真实形态什么样」→ 见 [Sage 对照案例卡](sage-agentic-os-case.md)：patch.yml preset 实例+owner 签认+remint 代际+roster 校验（截至 0.2.2）；本库 50 岗仍 blueprint_only
 
-> 溯源：`raw/n11-contract-assets.md`、`raw/n14-sage-product.md`；原文 `docs/06-playbooks/role-playbooks/AGT-023.md`（十节样例）、`docs/06-playbooks/PLAYBOOKS.md`（PB-001~009）
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/06-playbooks/role-playbooks/AGT-023.md`（十节样例）、`docs/06-playbooks/PLAYBOOKS.md`（PB-001~009）

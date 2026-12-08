@@ -71,4 +71,4 @@ Sage = 方法论独立验证场（同一套岗位语义的第二产品级实现�
 - 「mas_router 怎么测 Agent 好不好」→ 两级测试：pnpm test 验代码（禁调模型）、pnpm eval 验判断（150 例真实模型）；诊断顺序 eval→data→tool→prompt；@962e064
 - 「capability-graph 实际多少路由」→ 实测 15 路由（文档曾写 17，属已管理的文档漂移）；20 节点/grounded answer/BM25 检索；@962e064
 
-> 溯源：`raw/n15-mas-router-product.md`；源仓 `mas_router_method@962e064`（`/tmp/mas_router_method`），公开站 N5/N6
+> 溯源：［内部快照已移出仓］；源仓 `mas_router_method@962e064`（`/tmp/mas_router_method`），公开站 N5/N6

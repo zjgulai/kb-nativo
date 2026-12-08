@@ -50,4 +50,4 @@ source: human+ai
 - [Role Playbook 十节契约解剖](role-playbook-anatomy.md)
 - [Preset 注入流水线](preset-pipeline.md)
 
-> 溯源：`raw/n5-agent-field.md`、`raw/n6-agent-playbook.md`（源仓 mas_router_method@962e064）；产品级实证 `raw/n14-sage-product.md`、`raw/n15-mas-router-product.md`
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］（源仓 mas_router_method@962e064）；产品级实证 ［内部快照已移出仓］、［内部快照已移出仓］

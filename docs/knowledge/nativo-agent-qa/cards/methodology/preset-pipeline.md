@@ -37,7 +37,7 @@ Preset 注入是把设计资产（Soul/Playbook/Blueprint/Bundle）编译为**�
 
 ### Sage 实证参照（2026-11-28 案例）
 
-M3 卡点「目标 DSH schema 未核实」已有产品级实证参照——Sage 仓（0.2.2-rc.5(seed)/0.2.2 build 1）落地了整套 preset 物化机制：`sage-expert-presets.patch.yml`（53 行 dsh-agent-preset 实例，3MGT+50AGT）/ `runtime-authorization.json`（owner 签认授权层）/ `cordis.local.patch.yml`（挂载+remint 代际）/ session-channel preset 推断 + live roster 校验（unknown 按名拒绝）。证据见 `raw/n14-sage-product.md` 与 [Sage 对照案例卡](sage-agentic-os-case.md)。
+M3 卡点「目标 DSH schema 未核实」已有产品级实证参照——Sage 仓（0.2.2-rc.5(seed)/0.2.2 build 1）落地了整套 preset 物化机制：`sage-expert-presets.patch.yml`（53 行 dsh-agent-preset 实例，3MGT+50AGT）/ `runtime-authorization.json`（owner 签认授权层）/ `cordis.local.patch.yml`（挂载+remint 代际）/ session-channel preset 推断 + live roster 校验（unknown 按名拒绝）。证据见 ［内部快照已移出仓］ 与 [Sage 对照案例卡](sage-agentic-os-case.md)。
 
 **注意**：Sage 侧 preset 仅物化 `dsh-persona` 前缀，十节契约内容未编译——**schema 已核实 ≠ 契约已注入**。M3 语义需细化为「schema 参照已获，契约编译内容待 RP-M4 投影」。
 
@@ -62,4 +62,4 @@ M3 卡点「目标 DSH schema 未核实」已有产品级实证参照——Sage 
 - 「50 岗 preset 能直接用吗」→ 不能，设计资产≠部署状态，要等 M5/M6 运行证据
 - 「DSH preset 真实形态有实证吗」→ 有，Sage 案例（0.2.2）：patch.yml 53 行 preset 实例+owner 签认授权+remint 代际+roster 校验；但仅物化 persona 前缀，十节契约未编译（见 Sage 对照案例卡）
 
-> 溯源：`raw/n11-contract-assets.md`、`raw/n12-rollout-implementation.md`、`raw/n14-sage-product.md`；原文 `docs/12-rollout/MAGPIE-HORCH-ROLE-PRESET-INJECTION-PLAN.md`、`MAGPIE-RP-M2-COMPILER-INJECTION-SPEC.md`、`ROLE-PRESET-IMPLEMENTATION-TODO.md`
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/12-rollout/MAGPIE-HORCH-ROLE-PRESET-INJECTION-PLAN.md`、`MAGPIE-RP-M2-COMPILER-INJECTION-SPEC.md`、`ROLE-PRESET-IMPLEMENTATION-TODO.md`

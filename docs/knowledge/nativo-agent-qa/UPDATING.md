@@ -25,7 +25,7 @@ source: human+ai
 
 ## 规则
 
-1. **先快照后蒸馏**：raw/ 存源快照（或摘要+来源指针），卡片必须可溯源到 SOURCES.md 的 ID。
+1. **先快照后蒸馏**：源快照（或摘要+来源指针）存仓外私有存储，卡片必须可溯源到 SOURCES.md 的 ID。
 2. **卡片结构**：核心问题 → 系统解答 → 高频问答索引；每卡 frontmatter 含 status。
 3. **QA 自包含**：答案不依赖卡片上下文；标注 `source_card` 溯源。
 4. **冲突不静默**：多源口径不一致 → CONFLICTS.md 登记 + `nao:conflicts_with` 边 + 卡片并列呈现。

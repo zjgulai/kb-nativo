@@ -13,7 +13,7 @@ source: human+ai
 # Native Agent 知识库 · INDEX
 
 > AI Native 组织 / 50 Agent 网络 / Native Agent 0→1 搭建 · 飞书全员问答知识库。
-> 源文档见 [SOURCES.md](SOURCES.md)，术语见 [glossary.md](glossary.md)，原始快照见 [raw/](raw/)，增量更新流程见 [UPDATING.md](UPDATING.md)，跨源矛盾登记见 [CONFLICTS.md](CONFLICTS.md)。
+> 源文档见 [SOURCES.md](SOURCES.md)，术语见 [glossary.md](glossary.md)，原始快照为内部资料、已移出仓存私有存储，增量更新流程见 [UPDATING.md](UPDATING.md)，跨源矛盾登记见 [CONFLICTS.md](CONFLICTS.md)。
 
 ## 知识域
 

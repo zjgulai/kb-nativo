@@ -61,4 +61,4 @@ source: human+ai
 - 「一个场景能跑几条流吗」→ 兼容多流但Case只绑一个主场景+主流
 - 「20个场景都已上线吗」→ 否，候选分类待访谈验证
 
-> 溯源：`raw/n8-orchestration-playbook.md`、`raw/n3-scenario-catalog.md`；原文 `docs/03-scenarios/CATALOG.md`、`COLLABORATION-GRAPH.md` 场景入口表
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/03-scenarios/CATALOG.md`、`COLLABORATION-GRAPH.md` 场景入口表

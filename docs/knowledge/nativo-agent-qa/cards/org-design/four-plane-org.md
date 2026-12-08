@@ -50,4 +50,4 @@ source: human+ai
 - 「AI之间有上级管理吗」→ 管理层v2是决策权平面非Agent层级
 - 「治理官为什么只能提案」→ 三条承重机制须模型外保障
 
-> 溯源：`raw/n7-org-layer.md`；原文 `AI组织变革/docs/04-organization/AI-ORGANIZATION-MAP.md`、`MANAGEMENT-LAYER.md`、D-021/D-062/D-065
+> 溯源：［内部快照已移出仓］；原文 `AI组织变革/docs/04-organization/AI-ORGANIZATION-MAP.md`、`MANAGEMENT-LAYER.md`、D-021/D-062/D-065

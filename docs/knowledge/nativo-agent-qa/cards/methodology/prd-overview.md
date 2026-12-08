@@ -59,4 +59,4 @@ source: human+ai
 - 「PRD 和 STATUS 区别」→ PRD 是需求定义，STATUS 是进度快照
 - 「PRD 批准上线了吗」→ 没有，方案公开≠生产授权，全部 50 岗 production_authorized=false
 
-> 溯源：`raw/n13-prd-operating-model.md`；原文 `docs/13-prd/PRD.md` v2.3
+> 溯源：［内部快照已移出仓］；原文 `docs/13-prd/PRD.md` v2.3

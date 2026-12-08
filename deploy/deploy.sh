@@ -11,7 +11,7 @@
 set -euo pipefail
 
 REPO_ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-SERVER="${SERVER:-root@81.68.192.59}"
+SERVER="${SERVER:?请设置 SERVER（生产服务器地址见内部部署说明、不进仓）}"
 KEY="${KEY:-}"
 if [ -z "$KEY" ]; then
   for cand in "$REPO_ROOT/key_20261027.pem" "$REPO_ROOT/../Native-ai-organ/key_20261027.pem" \

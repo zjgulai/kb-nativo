@@ -55,4 +55,4 @@ source: human+ai
 - 「什么算50岗完成」→ RP-G0~G8全门禁+Shadow/Limited/Production证据
 - 「Shopify试点下一步」→ 现只做治理方案，授权后G2~G5再30天Shadow
 
-> 溯源：`raw/n8-orchestration-playbook.md`、`raw/n4-role-presets.md`、`raw/n7-org-layer.md`；原文 `docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、`IMPLEMENTATION-CHARTER.md`、`SHOPIFY-GREENFIELD-ROADMAP.md`、STATUS.md
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、`IMPLEMENTATION-CHARTER.md`、`SHOPIFY-GREENFIELD-ROADMAP.md`、STATUS.md

@@ -56,4 +56,4 @@ source: human+ai
 - 「PILOT-G3 怎么触发」→ 不自动触发，需 G2 证据+评审+授权位翻转
 - 「193/46 是什么」→ 能力盘点数，归并为能力包不删既有能力
 
-> 溯源：`raw/n12-rollout-implementation.md`；原文 `docs/12-rollout/IMPLEMENTATION-CHARTER.md`
+> 溯源：［内部快照已移出仓］；原文 `docs/12-rollout/IMPLEMENTATION-CHARTER.md`

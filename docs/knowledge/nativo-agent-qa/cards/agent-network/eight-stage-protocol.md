@@ -52,4 +52,4 @@ source: human+ai
 - 「没有外部动作也走七阶段吗」→ 走，STG-07产生NoActionRecord
 - 「阶段之间能跳吗」→ 每阶段须Acceptance Record，不静默跳过
 
-> 溯源：`raw/n8-orchestration-playbook.md`；原文 `docs/07-orchestration/COLLABORATION-GRAPH.md`、ADR-0006/0007/0008
+> 溯源：［内部快照已移出仓］；原文 `docs/07-orchestration/COLLABORATION-GRAPH.md`、ADR-0006/0007/0008

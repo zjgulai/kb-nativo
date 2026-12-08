@@ -62,4 +62,4 @@ Shopify 绿地店铺在 AI 组织接管前要先立什么治理底座？六个�
 - 「SHOP-G6 是什么」→ 数据基线与 Agent 连接门，之后才允许重启登录取证
 - 「未来怎么上线」→ 授权后 FLOW-04 建店+FLOW-02 产品+FLOW-06 数据三 Case 并行，30 天后 FLOW-01 Shadow
 
-> 溯源：`raw/n12-rollout-implementation.md`；原文 `docs/12-rollout/SHOPIFY-STORE-GOVERNANCE-FOUNDATION.md`、`SHOPIFY-GREENFIELD-ROADMAP.md`、`BVS-01-SHOPIFY-DTC-PILOT-CHARTER.md`
+> 溯源：［内部快照已移出仓］；原文 `docs/12-rollout/SHOPIFY-STORE-GOVERNANCE-FOUNDATION.md`、`SHOPIFY-GREENFIELD-ROADMAP.md`、`BVS-01-SHOPIFY-DTC-PILOT-CHARTER.md`

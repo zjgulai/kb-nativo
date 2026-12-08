@@ -90,4 +90,4 @@ mas_router = 方法论发源地自证（n5/n6 蒸馏源仓）；Sage = 方法论
 - 「Sage 有 50 个岗位分身吗」→ 53 个专家 preset（3MGT+50AGT）已物化，但只含 persona 前缀、十节契约未编译；截至 0.2.2
 - 「Sage 哪些是已实现、哪些只是文档声明」→ 已实现含 Electron 三层/Cordis Host/Playbook 剧本/MCP/审批瀑布/Matter 状态机/状态矩阵回归（206→237 行）；声明未实施含 billing-accounts/seat-runtime-registry/settings 7 项 provider-not-wired；截至 0.2.2
 
-> 溯源：`raw/n14-sage-product.md`；Sage 仓 `/Users/pray/project/Sage_hub/Sage`
+> 溯源：内部快照 n14（已移出仓）；内部产品仓 Sage（路径略）

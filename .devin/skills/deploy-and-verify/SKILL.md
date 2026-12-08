@@ -5,7 +5,7 @@ description: kb-nativo 生产部署与上线验证 SOP。当用户说「部署�
 
 # deploy-and-verify
 
-把已提交的代码发布到生产服务器 `root@81.68.192.59`，并完成部署后实测。
+把已提交的代码发布到生产服务器（地址见内部部署说明、不进仓），并完成部署后实测。
 
 ## 前置检查（不满足先停下来）
 
@@ -42,7 +42,7 @@ description: kb-nativo 生产部署与上线验证 SOP。当用户说「部署�
 ## 回滚
 
 ```bash
-ssh -i <key> root@81.68.192.59 \
+ssh -i <key> root@<生产服务器地址> \
   'cd /opt/kb-nativo && KB_TAG=<旧tag> docker compose up -d'
 ```
 

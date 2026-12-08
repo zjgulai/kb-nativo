@@ -59,4 +59,4 @@ FLOW-09 是「品牌资产经营」价值流——把品牌认知、内容资产
 - 「P2/P3 区别」→ P2 影子产方案不执行；P3 开 Action Intent 通道做受控动作
 - 「双层 KPI 是什么」→ L1 当期 GMV 实测 + L2 品牌资产 proxy_only，冲突时 AGT-005 复核不取平均
 
-> 溯源：`raw/n12-rollout-implementation.md`；原文 `docs/12-rollout/FLOW-09-ROLLOUT-ROADMAP.md`、`FLOW-09-BRAND-PILOT-CHARTER.md`、`IMPLEMENTATION-CHARTER.md`
+> 溯源：［内部快照已移出仓］；原文 `docs/12-rollout/FLOW-09-ROLLOUT-ROADMAP.md`、`FLOW-09-BRAND-PILOT-CHARTER.md`、`IMPLEMENTATION-CHARTER.md`

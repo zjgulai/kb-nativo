@@ -14,7 +14,7 @@ source: human+ai
 
 ### Q1. 每个 AI 岗位由哪些资产组成？
 **A**：四类设计资产——岗位规格（`roles/AGT-xxx.md`）、Soul Contract（人格判断原则）、Role Playbook（十节执行契约）、Preset Blueprint（DSH 装配蓝图）——加五份版本化契约（Business/Skill/Runtime/Access/Assurance）绑定的不可变 Role Release Bundle。50 岗全部设计完成（RP-G0）。
-> 溯源：`cards/org-design/role-asset-triad.md`、`raw/n11-contract-assets.md`
+> 溯源：`cards/org-design/role-asset-triad.md`、［内部快照已移出仓］
 
 ### Q2. Soul Contract 和 Role Playbook 有什么区别？
 **A**：Soul 管「我是谁」——人格、灵魂原则、停止信号，不授予任何权限；Playbook 管「我怎么做」——十节契约覆盖使命/触发/六步执行/产物/协同/Skills/评估/验收。两者与 Preset Blueprint 一起由 Bundle 版本绑定。
@@ -34,7 +34,7 @@ source: human+ai
 
 ### Q6. Preset Blueprint 现在能直接导入 DSH 运行吗？
 **A**：不能。Blueprint 状态是 `blueprint_only_not_importable`；目标 DSH 版本/schema 未核实（RP-M3/M4 未开始），未核实前不生成可导入 JSON。本地 `.agent-presets/` 输出只是中间产物非生产证据。
-> 溯源：`cards/methodology/preset-pipeline.md`、`raw/n11-contract-assets.md`
+> 溯源：`cards/methodology/preset-pipeline.md`、［内部快照已移出仓］
 
 ### Q7. Role Playbook 的十节分别管什么？
 **A**：①独立使命与完成定义 ②人格灵魂与判断原则 ③触发输入与边界 ④六步执行 Playbook ⑤产物合同 ⑥协同方法（Lead/Worker+Envelope）⑦Skills/工具/记忆 ⑧评估与晋级 ⑨DSH Preset 映射 ⑩验收清单。动作只声明 Intent 不直接执行。

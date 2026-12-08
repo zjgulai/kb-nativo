@@ -68,4 +68,4 @@ Business（使命/人格/目标/KPI/产物/边界）· Skill（能力/Playbook/�
 - 「岗位能自己改契约吗」→ 不能，只能提 Change Proposal；048/049/050/005 有建议权无发布权
 - 「standalone 和组队模式区别」→ 同一 Bundle 下独立对产物负责 vs Lead/Worker 受控组队，Worker 只吃已验收 Artifact
 
-> 溯源：`raw/n11-contract-assets.md`；原文 `docs/05-agents/roles/`、`docs/06-playbooks/role-playbooks/`、`docs/10-platform/deepseek-harness/preset-blueprints/`、`docs/adr/0004`、`docs/adr/0005`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、`docs/05-agents/AGENT-LIFECYCLE.md`
+> 溯源：［内部快照已移出仓］；原文 `docs/05-agents/roles/`、`docs/06-playbooks/role-playbooks/`、`docs/10-platform/deepseek-harness/preset-blueprints/`、`docs/adr/0004`、`docs/adr/0005`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、`docs/05-agents/AGENT-LIFECYCLE.md`

@@ -15,10 +15,10 @@ description: 为消费方开通 kb-nativo MCP 接入并验收。当用户说「�
 # 本地生成 48-hex token
 TOKEN=$(openssl rand -hex 24)
 # 服务器追加到 /data/kb-nativo/mcp.env 的 KB_MCP_TOKENS（格式 name=token 逗号分隔）
-ssh -i <key> root@81.68.192.59 \
+ssh -i <key> root@<生产服务器地址> \
   'grep KB_MCP_TOKENS /data/kb-nativo/mcp.env'
 # 改为 KB_MCP_TOKENS="sage=<旧>,dsh=<旧>,<新name>=$TOKEN" 后：
-ssh -i <key> root@81.68.192.59 \
+ssh -i <key> root@<生产服务器地址> \
   'cd /opt/kb-nativo && docker compose up -d mcp'
 ```
 

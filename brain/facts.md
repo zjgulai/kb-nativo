@@ -4,7 +4,7 @@
 
 ## 部署与基础设施
 
-- [2026-12-07] 生产服务器 `root@81.68.192.59`（腾讯云）。部署：`./deploy/deploy.sh` —— git archive **HEAD** → scp → 服务器侧 docker build → compose up。未提交的代码不会被部署。
+- [2026-12-07] 生产服务器（腾讯云，地址见内部部署说明、不进仓）。部署：`./deploy/deploy.sh` —— git archive **HEAD** → scp → 服务器侧 docker build → compose up。未提交的代码不会被部署。
 - [2026-12-07] 容器：`kb-nativo-workbench`（内网 8011）、`kb-nativo-mcp`（uvicorn :8000）、`kb-nativo-bot`（无端口，飞书 WS 长连接出站）。镜像 tag = `<sha>-<yyyymmdd>`。
 - [2026-12-07] nginx：`agent.sagegogo.com/kb/` → workbench；`agent.sagegogo.com/kb/mcp/` → MCP（127.0.0.1:8012）。
 - [2026-12-07] 服务器路径：`/opt/kb-nativo`（compose/构建）、`/data/kb-nativo/logs/`（qa-*/fb-*/learn-*/mcp-*/drafter-cron .jsonl）、`/data/kb-nativo/bot.env`、`kb_root` 挂 `/app/docs/knowledge/nativo-agent-qa`。

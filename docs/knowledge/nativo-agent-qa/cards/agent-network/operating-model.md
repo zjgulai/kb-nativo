@@ -64,4 +64,4 @@ Worker 不能自行增加角色/Skill/工具/范围/权限；需要新能力时�
 - 「一个信号跨多条价值流怎么办」→ 拆 correlation_id 状态独立的多 Case
 - 「八流程各是谁负责」→ AGT-021/008/016/024/034/047/018/001 分别主导 FLOW-01~08
 
-> 溯源：`raw/n13-prd-operating-model.md`；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md` v2.3
+> 溯源：［内部快照已移出仓］；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md` v2.3

@@ -3,7 +3,7 @@
 # 产出只落 brain/proposed/ 与 brain/inbox.md（提案制，见 brief 权限边界）。
 set -uo pipefail
 
-REPO="/Users/pray/project/Sage_hub/kb-nativo"
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 LOG_DIR="$HOME/Library/Logs/kb-nativo-patrol"
 mkdir -p "$LOG_DIR"
 LOG="$LOG_DIR/patrol-$(date +%Y%m%d-%H%M%S).log"

@@ -55,4 +55,4 @@ source: human+ai
 - 「谁负责Case结果」→ Lead；Worker只交ArtifactEnvelope
 - 「Worker能自己加权限吗」→ 不能，缺口返回HOLD
 
-> 溯源：`raw/n7-org-layer.md`、`raw/n8-orchestration-playbook.md`；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、ADR-0012
+> 溯源：［内部快照已移出仓］、［内部快照已移出仓］；原文 `docs/07-orchestration/AUTONOMOUS-OPERATING-MODEL.md`、`docs/12-rollout/ROLE-PRESET-IMPLEMENTATION-TODO.md`、ADR-0012
